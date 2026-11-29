@@ -1,29 +1,29 @@
 {
   "schema_version": "earnings-health-v1",
-  "generated_at": "2026-11-27T00:05:58.137Z",
+  "generated_at": "2026-11-29T01:00:51.831Z",
   "resolved": {
     "count": 1699,
-    "delta_vs_prior": 1,
-    "prior_count": 1698
+    "delta_vs_prior": 0,
+    "prior_count": 1699
   },
   "llm_providers": {
     "groq": 0,
     "gemini": 0,
-    "heuristic": 4,
+    "heuristic": 2,
     "none": 1,
-    "total": 5
+    "total": 3
   },
   "llm_offline": false,
   "llm_heuristic_share_pct": 0,
   "llm_stats": {
-    "total": 5,
-    "classified": 4,
-    "cache_hits": 1,
+    "total": 3,
+    "classified": 2,
+    "cache_hits": 2,
     "llm_calls": 0,
-    "heuristic": 3,
+    "heuristic": 0,
     "heuristic_cache_invalidations": 0,
     "cross_floor_invalidations": 0,
-    "below_v3_floor": 3,
+    "below_v3_floor": 0,
     "composite_floor": 47,
     "llm_available": true,
     "skip_llm": false
@@ -31,7 +31,7 @@
   "cap_lift_gate": {
     "state": false,
     "enough_data_to_lift_cap": false,
-    "days_in_current_state": 158,
+    "days_in_current_state": 159,
     "current_resolved": 0,
     "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1699 across all versions)",
     "detail": {
@@ -97,7 +97,7 @@
       "gate": {
         "state": false,
         "enough_data_to_lift_cap": false,
-        "days_in_current_state": 158,
+        "days_in_current_state": 159,
         "current_resolved": 0,
         "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1699 across all versions)",
         "detail": {
@@ -172,10 +172,10 @@
     }
   },
   "archive_schema": {
-    "earnings-history-v5": 139
+    "earnings-history-v5": 140
   },
   "predictor_versions": {
-    "earnings-predict-v3-2026-05": 5
+    "earnings-predict-v3-2026-05": 3
   },
   "restatements": {
     "count": 0,
@@ -189,47 +189,47 @@
   },
   "insufficient_data": {
     "count_total": 233,
-    "count_7d": 2,
-    "count_30d": 83,
-    "count_prior_30d": 29,
-    "trend_pct_30d_vs_prior": 186.2
+    "count_7d": 1,
+    "count_30d": 77,
+    "count_prior_30d": 35,
+    "trend_pct_30d_vs_prior": 120
   },
   "macro_regime": {
     "present": true,
-    "generated_at": "2026-11-26T10:51:15.339Z",
-    "age_hours": 13,
-    "classifier_provider": "groq",
+    "generated_at": "2026-11-27T00:30:32.510Z",
+    "age_hours": 49,
+    "classifier_provider": "gemini",
     "regime": "OIL_SHOCK",
-    "stale": false,
-    "alert": null
+    "stale": true,
+    "alert": "Macro regime is 49h old (threshold 18h) — com.starbhai.macro-only cron is unhealthy; check data/macroRegime-refresh.log"
   },
   "picks_snapshot_fv_drift": {
     "pipeline": null,
     "runtime_24h": null,
     "alert": null
   },
-  "history_files": 139,
+  "history_files": 140,
   "hit_rate_summary": {
     "schema_version": "hit-rate-summary-v1",
-    "generated_at": "2026-11-27T00:05:58.812Z",
+    "generated_at": "2026-11-29T01:00:52.598Z",
     "resolved_count": 1576,
     "unresolved_count": 4945,
     "strict": {
       "hit_rate_pct": 39.7,
-      "ci_low_pct": 37.1,
-      "ci_high_pct": 42.1,
+      "ci_low_pct": 37.2,
+      "ci_high_pct": 42,
       "sample_size": 1576
     },
     "lenient": {
       "hit_rate_pct": 77.4,
-      "ci_low_pct": 75,
+      "ci_low_pct": 75.4,
       "ci_high_pct": 79.4,
       "sample_size": 1570
     },
     "catastrophic": {
       "rate_pct": 22.6,
       "ci_low_pct": 20.6,
-      "ci_high_pct": 24.6,
+      "ci_high_pct": 24.8,
       "sample_size": 1570
     },
     "rolling_30": {
@@ -241,8 +241,9 @@
     "catastrophic_alert_threshold_pct": 12
   },
   "alerts": [
-    "LLM signal is 100% heuristic (4/5) — GROQ_API_KEY / GEMINI_API_KEY likely not configured on the refresh host, OR every cached entry is from a no-keys run and the cache hasn't been re-classified (try `node scripts/refresh-earnings.mjs --purge-heuristic-cache --yes` followed by a refresh)",
-    "INSUFFICIENT_DATA predictions trending UP: 83 in last 30d vs 29 prior 30d (+186.2%) — predictor coverage may be degrading",
+    "LLM signal is 100% heuristic (2/3) — GROQ_API_KEY / GEMINI_API_KEY likely not configured on the refresh host, OR every cached entry is from a no-keys run and the cache hasn't been re-classified (try `node scripts/refresh-earnings.mjs --purge-heuristic-cache --yes` followed by a refresh)",
+    "INSUFFICIENT_DATA predictions trending UP: 77 in last 30d vs 35 prior 30d (+120%) — predictor coverage may be degrading",
+    "Macro regime is 49h old (threshold 18h) — com.starbhai.macro-only cron is unhealthy; check data/macroRegime-refresh.log",
     "Catastrophic rate alert: rolling-30 23.3% (7/30) exceeds 12% threshold — Risk Lab promotion gate cannot clear"
   ],
   "healthy": false

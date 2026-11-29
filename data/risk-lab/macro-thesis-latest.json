@@ -1,21 +1,22 @@
 {
   "schema_version": "macro-thesis-v1",
-  "generated_at": "2026-11-27T00:06:12.210Z",
+  "generated_at": "2026-11-29T01:01:03.694Z",
   "regime": {
     "regime": "OIL_SHOCK",
     "severity": 3,
-    "confidence": 0.73,
+    "confidence": 0.8,
     "label": "Oil Shock",
-    "generated_at": "2026-11-26T10:51:15.339Z",
-    "days_in_state": 0,
+    "generated_at": "2026-11-27T00:30:32.510Z",
+    "days_in_state": 2,
     "stale": false,
-    "reasoning": "Rising Brent above $95 pressures rupee and bonds, driving market focus on oil price dynamics.",
+    "reasoning": "Rising Brent crude prices and RBI's inflation concerns are driving bond market volatility and rupee weakness, indicating an oil shock.",
     "key_events": [
-      "Spike in oil prices partly reverses rupee rally, forward premiums surge (Economic Times)",
       "India bonds tumble as Brent tops $95 per barrel, RBI flags food inflation risks (Economic Times)",
-      "Rupee falls 20 paise to 92.40 against US dollar in early trade (Economic Times)"
+      "Spike in oil prices partly reverses rupee rally, forward premiums surge (Economic Times)",
+      "Rupee falls 20 paise to 92.40 against US dollar in early trade (Economic Times)",
+      "Hawkish Fed poised to raise rates despite stock market turmoil (FT Markets)"
     ],
-    "classifier_provider": "groq",
+    "classifier_provider": "gemini",
     "source_health": {
       "RBI Press": "blocked",
       "SEBI Press": "ok",
@@ -42,45 +43,45 @@
       {
         "sector": "Oil & Gas",
         "impact": 2,
-        "reason": "Higher oil prices boost earnings outlook"
+        "reason": "Rising crude prices generally benefit upstream oil and gas companies."
       },
       {
-        "sector": "Energy",
-        "impact": 2,
-        "reason": "Oil price surge lifts sector sentiment"
+        "sector": "Aviation",
+        "impact": -2,
+        "reason": "Higher crude prices increase fuel costs, negatively impacting airline profitability."
       },
       {
         "sector": "IT Services",
-        "impact": -2,
-        "reason": "Rupee weakness squeezes margins"
-      },
-      {
-        "sector": "Banking",
-        "impact": 1,
-        "reason": "Higher oil-driven inflation may support rate outlook"
-      },
-      {
-        "sector": "Power",
         "impact": -1,
-        "reason": "Rising fuel costs pressure generation margins"
+        "reason": "Rupee depreciation due to oil prices can erode margins for IT exporters, though some may benefit from dollar strength."
+      },
+      {
+        "sector": "Automobile",
+        "impact": -1,
+        "reason": "Higher fuel costs can dampen consumer demand for vehicles and increase input costs."
+      },
+      {
+        "sector": "Chemicals",
+        "impact": -1,
+        "reason": "Many chemical companies use crude derivatives as raw materials, leading to higher input costs."
       }
     ]
   },
-  "catalyst_proximity_days": 13,
+  "catalyst_proximity_days": 11,
   "upcoming_catalysts": [
     {
       "date": "2026-12-10",
       "kind": "RBI_MPC",
       "label": "RBI Monetary Policy Committee — December 2026",
       "severity_potential": 3,
-      "days_until": 13
+      "days_until": 11
     },
     {
       "date": "2026-12-17",
       "kind": "FOMC",
       "label": "US FOMC Meeting — December 2026",
       "severity_potential": 3,
-      "days_until": 20
+      "days_until": 18
     }
   ],
   "position_cap_pct": 10,
@@ -429,8 +430,8 @@
   "indeterminate": false,
   "audit": {
     "thesis_schema": "macro-thesis-v1",
-    "regime_generated_at": "2026-11-26T10:51:15.339Z",
-    "regime_classifier": "groq",
+    "regime_generated_at": "2026-11-27T00:30:32.510Z",
+    "regime_classifier": "gemini",
     "scenario_engine_version": "scenario-prob-v1"
   }
 }
