@@ -1,7 +1,7 @@
 {
   "schemaVersion": "fo-screener-v1",
   "asOf": "2026-11-27",
-  "fetchedAt": "2026-11-28T19:22:11.479Z",
+  "fetchedAt": "2026-11-29T19:02:03.289Z",
   "urlUsed": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261127_F_0000.csv.zip",
   "methodology": "OI aggregated across all stock-futures expiries (avoids rollover-Thursday phantoms); Δ vs prior session = ChngInOpnIntrst / (OI − ChngInOpnIntrst). Volume confirmation: today's vol vs 20-session mean. Decoupling co-flag: |OI Δ| ≥ 20% with |price Δ| < 0.5%. Score 0–100 = scaled OI move × volume confirmation × decouple boost × direction consistency. Educational content only.",
   "stats": {
@@ -13,7 +13,7 @@
     "broaderCount": 15,
     "historyPointsAppended": 224,
     "historyRestoredFromKV": 16,
-    "walkedBack": 0
+    "walkedBack": 1
   },
   "sections": {
     "inBook": [],
@@ -152,25 +152,6 @@
         "interpretation": "Bulls adding fresh longs — OI up with price."
       },
       {
-        "underlying": "ASHOKLEY",
-        "instrumentType": "STF",
-        "expiryCount": 3,
-        "nearMonthExpiry": "2026-12-29",
-        "nearMonthSettle": 151.53,
-        "underlyingPrice": 151.43,
-        "oiTotal": 172195000,
-        "oiChangeTotal": 13205000,
-        "volumeTotal": 12068,
-        "oiDeltaPct": 8.305553808415624,
-        "priceDeltaPct": -3.342476239076359,
-        "volumeRatio": null,
-        "volumeBucket": "unknown",
-        "signal": "short_buildup",
-        "decoupled": false,
-        "score": 8,
-        "interpretation": "Bears adding fresh shorts — OI up while price drops."
-      },
-      {
         "underlying": "ENRIN",
         "instrumentType": "STF",
         "expiryCount": 3,
@@ -207,25 +188,6 @@
         "decoupled": false,
         "score": 5,
         "interpretation": "Longs being booked — OI falling with price."
-      },
-      {
-        "underlying": "HAL",
-        "instrumentType": "STF",
-        "expiryCount": 3,
-        "nearMonthExpiry": "2026-12-29",
-        "nearMonthSettle": 5101.5,
-        "underlyingPrice": 5074,
-        "oiTotal": 6084750,
-        "oiChangeTotal": 181050,
-        "volumeTotal": 13627,
-        "oiDeltaPct": 3.0667208699629045,
-        "priceDeltaPct": 3.0439524925264565,
-        "volumeRatio": null,
-        "volumeBucket": "unknown",
-        "signal": "long_buildup",
-        "decoupled": false,
-        "score": 4,
-        "interpretation": "Bulls adding fresh longs — OI up with price."
       },
       {
         "underlying": "GVT&D",
@@ -296,6 +258,44 @@
         "volumeTotal": 3950,
         "oiDeltaPct": -2.22809263916749,
         "priceDeltaPct": -0.17905102954341698,
+        "volumeRatio": null,
+        "volumeBucket": "unknown",
+        "signal": "neutral",
+        "decoupled": false,
+        "score": 3,
+        "interpretation": "No meaningful conviction — OI/price moves both within noise."
+      },
+      {
+        "underlying": "SYRMA",
+        "instrumentType": "STF",
+        "expiryCount": 3,
+        "nearMonthExpiry": "2026-12-29",
+        "nearMonthSettle": 1511.8,
+        "underlyingPrice": 1501.94,
+        "oiTotal": 1993875,
+        "oiChangeTotal": -60450,
+        "volumeTotal": 1304,
+        "oiDeltaPct": -2.9425723777883244,
+        "priceDeltaPct": 1.449469869816126,
+        "volumeRatio": 0.386747849753136,
+        "volumeBucket": "thin",
+        "signal": "short_covering",
+        "decoupled": false,
+        "score": 3,
+        "interpretation": "Shorts covering — OI falling as price recovers."
+      },
+      {
+        "underlying": "APLAPOLLO",
+        "instrumentType": "STF",
+        "expiryCount": 3,
+        "nearMonthExpiry": "2026-12-29",
+        "nearMonthSettle": 1507,
+        "underlyingPrice": 1509.39,
+        "oiTotal": 22029000,
+        "oiChangeTotal": -598500,
+        "volumeTotal": 3719,
+        "oiDeltaPct": -2.645011600928074,
+        "priceDeltaPct": 0.039830058417412974,
         "volumeRatio": null,
         "volumeBucket": "unknown",
         "signal": "neutral",
@@ -399,6 +399,25 @@
         "decoupled": false,
         "score": 8,
         "interpretation": "Longs being booked — OI falling with price."
+      },
+      {
+        "underlying": "ASHOKLEY",
+        "instrumentType": "STF",
+        "expiryCount": 3,
+        "nearMonthExpiry": "2026-12-29",
+        "nearMonthSettle": 151.53,
+        "underlyingPrice": 151.43,
+        "oiTotal": 172195000,
+        "oiChangeTotal": 13205000,
+        "volumeTotal": 12068,
+        "oiDeltaPct": 8.305553808415624,
+        "priceDeltaPct": -3.342476239076359,
+        "volumeRatio": null,
+        "volumeBucket": "unknown",
+        "signal": "short_buildup",
+        "decoupled": false,
+        "score": 8,
+        "interpretation": "Bears adding fresh shorts — OI up while price drops."
       },
       {
         "underlying": "LTF",
@@ -570,25 +589,6 @@
         "decoupled": false,
         "score": 4,
         "interpretation": "Bears adding fresh shorts — OI up while price drops."
-      },
-      {
-        "underlying": "INDIGO",
-        "instrumentType": "STF",
-        "expiryCount": 3,
-        "nearMonthExpiry": "2026-12-29",
-        "nearMonthSettle": 5652.9,
-        "underlyingPrice": 5659.47,
-        "oiTotal": 4074750,
-        "oiChangeTotal": -143250,
-        "volumeTotal": 4735,
-        "oiDeltaPct": -3.396159317211949,
-        "priceDeltaPct": -0.19597457627119286,
-        "volumeRatio": null,
-        "volumeBucket": "unknown",
-        "signal": "neutral",
-        "decoupled": false,
-        "score": 4,
-        "interpretation": "No meaningful conviction — OI/price moves both within noise."
       }
     ]
   }
