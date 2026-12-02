@@ -1,12 +1,12 @@
 {
-  "run_id": "2026-11-29T23-07-35-442Z",
-  "generated_at": "2026-11-30T00:35:57.182Z",
+  "run_id": "2026-12-02T01-07-46-413Z",
+  "generated_at": "2026-12-02T02:11:11.174Z",
   "verdict": "WARN",
   "block_count": 0,
-  "warn_count": 5,
-  "pass_count": 52,
+  "warn_count": 6,
+  "pass_count": 51,
   "total_checks": 57,
-  "summary_line": "verdict=WARN · scored=6427 · top30=30 · warns=5",
+  "summary_line": "verdict=WARN · scored=6427 · top30=30 · warns=6",
   "layers": {
     "L1_run_integrity": {
       "pass": 19,
@@ -64,7 +64,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "duration_seconds": 13146,
+            "duration_seconds": 20459,
             "max": 21600
           }
         },
@@ -81,7 +81,7 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "news_populated_count": 6210,
+            "news_populated_count": 6204,
             "threshold": 1000
           }
         },
@@ -91,7 +91,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "news_populated_count": 6210,
+            "news_populated_count": 6204,
             "threshold": 1500
           }
         },
@@ -101,8 +101,8 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "rewards_populated_count": 5387,
-            "risks_populated_count": 6051,
+            "rewards_populated_count": 5380,
+            "risks_populated_count": 6048,
             "threshold": 1000
           }
         },
@@ -112,7 +112,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "rewards_populated_count": 5387,
+            "rewards_populated_count": 5380,
             "threshold": 4500
           }
         },
@@ -122,7 +122,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "risks_populated_count": 6051,
+            "risks_populated_count": 6048,
             "threshold": 500
           }
         },
@@ -132,7 +132,7 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "age_hours": 1.59,
+            "age_hours": 1.18,
             "threshold": 20
           }
         },
@@ -142,9 +142,9 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "picks_scanned_at": "2026-11-29T22:59:35.498Z",
-            "lr_started_at": "2026-11-29T19:00:29.000Z",
-            "lr_finished_at": "2026-11-29T23:07:35.442Z",
+            "picks_scanned_at": "2026-12-02T00:58:51.027Z",
+            "lr_started_at": "2026-12-01T19:00:27.000Z",
+            "lr_finished_at": "2026-12-02T01:07:46.413Z",
             "drift_outside_run_seconds": 0,
             "slack_seconds": 60
           }
@@ -207,11 +207,11 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "count": 2,
+            "count": 4,
             "threshold": 25,
-            "nse_calendar_event_count": 3,
-            "nse_calendar_raw_event_count": 22,
-            "nse_calendar_fetched_at": "2026-11-29T22:39:37.385Z",
+            "nse_calendar_event_count": 5,
+            "nse_calendar_raw_event_count": 25,
+            "nse_calendar_fetched_at": "2026-12-02T00:41:29.825Z",
             "nse_calendar_window_days": 60,
             "severity_reason": "NSE 60-day Financial Results calendar is itself below the fixed threshold"
           }
@@ -222,15 +222,15 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "count": 2,
+            "count": 4,
             "threshold": 50
           }
         }
       ]
     },
     "L2_coverage_audit": {
-      "pass": 16,
-      "warn": 2,
+      "pass": 15,
+      "warn": 3,
       "block": 0,
       "checks": [
         {
@@ -246,13 +246,13 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "coverage_pct": 84.86,
+            "coverage_pct": 84.82,
             "warn_at": 85,
-            "usable_count": 4803,
-            "target_count": 5660,
-            "pe_coverage_pct": 64.4,
-            "fetched_at": "2026-11-29T22:39:38.248Z",
-            "age_days": 0.08
+            "usable_count": 4805,
+            "target_count": 5665,
+            "pe_coverage_pct": 64.31,
+            "fetched_at": "2026-12-02T00:41:30.829Z",
+            "age_days": 0.06
           }
         },
         {
@@ -261,14 +261,14 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "coverage_pct": 84.86,
+            "coverage_pct": 84.82,
             "block_at": 70,
             "stale_grace_days": 3,
             "stale_fallback_usable": true,
-            "usable_count": 4803,
-            "target_count": 5660,
-            "fetched_at": "2026-11-29T22:39:38.248Z",
-            "age_days": 0.08
+            "usable_count": 4805,
+            "target_count": 5665,
+            "fetched_at": "2026-12-02T00:41:30.829Z",
+            "age_days": 0.06
           }
         },
         {
@@ -277,7 +277,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "age_days": 0.08,
+            "age_days": 0.06,
             "stale_grace_days": 3
           }
         },
@@ -294,12 +294,12 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "coverage_pct": 64.4,
+            "coverage_pct": 64.31,
             "warn_at": 85,
-            "usable_count": 3645,
-            "target_count": 5660,
-            "fetched_at": "2026-11-29T22:39:38.248Z",
-            "age_days": 0.08
+            "usable_count": 3643,
+            "target_count": 5665,
+            "fetched_at": "2026-12-02T00:41:30.829Z",
+            "age_days": 0.06
           }
         },
         {
@@ -308,14 +308,14 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "coverage_pct": 64.4,
+            "coverage_pct": 64.31,
             "block_at": 70,
             "stale_grace_days": 21,
             "stale_fallback_usable": true,
-            "usable_count": 3645,
-            "target_count": 5660,
-            "fetched_at": "2026-11-29T22:39:38.248Z",
-            "age_days": 0.08
+            "usable_count": 3643,
+            "target_count": 5665,
+            "fetched_at": "2026-12-02T00:41:30.829Z",
+            "age_days": 0.06
           }
         },
         {
@@ -324,7 +324,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "age_days": 0.08,
+            "age_days": 0.06,
             "stale_grace_days": 21
           }
         },
@@ -342,8 +342,8 @@
           "ok": true,
           "detail": {
             "dupes_count": 0,
-            "universe_size": 5660,
-            "distinct_companies": 5660,
+            "universe_size": 5665,
+            "distinct_companies": 5665,
             "sample": []
           }
         },
@@ -351,11 +351,18 @@
           "layer": "L2_coverage_audit",
           "name": "coverage_within_tolerance",
           "severity": "WARN",
-          "ok": true,
+          "ok": false,
           "detail": {
-            "missing_count": 0,
+            "missing_count": 6,
             "tolerance": 5,
-            "sample": []
+            "sample": [
+              "BONDADA",
+              "HEGRAPHITE",
+              "JKSHAH",
+              "MAHACOAL",
+              "WATRANA",
+              "BSE_545009"
+            ]
           }
         },
         {
@@ -364,12 +371,12 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "fresh_pct": 99.01,
+            "fresh_pct": 98.94,
             "threshold": 85,
-            "fresh_count": 5604,
-            "total": 5660,
+            "fresh_count": 5599,
+            "total": 5659,
             "scope": "universe_members",
-            "orphans_excluded": 767
+            "orphans_excluded": 768
           }
         },
         {
@@ -378,12 +385,12 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "fresh_pct": 99.01,
+            "fresh_pct": 98.94,
             "threshold": 95,
-            "fresh_count": 5604,
-            "total": 5660,
+            "fresh_count": 5599,
+            "total": 5659,
             "scope": "universe_members",
-            "orphans_excluded": 767
+            "orphans_excluded": 768
           }
         },
         {
@@ -392,7 +399,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "stale_pct": 0.99,
+            "stale_pct": 1.01,
             "warn_at": 5,
             "sample": [
               "507968",
@@ -414,10 +421,10 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "orphan_count": 767,
+            "orphan_count": 768,
             "warn_at": 800,
             "deep_files": 6427,
-            "universe_size": 5660
+            "universe_size": 5665
           }
         },
         {
@@ -489,22 +496,22 @@
               {
                 "ticker": "524727",
                 "field": "upside_pct",
-                "value": 35190.7
+                "value": 33515
               },
               {
                 "ticker": "ALEMBICLTD",
                 "field": "upside_pct",
-                "value": 604
+                "value": 569.8
               },
               {
                 "ticker": "GFLLIMITED",
                 "field": "upside_pct",
-                "value": 5695.9
+                "value": 5511.8
               },
               {
                 "ticker": "SPARC",
                 "field": "upside_pct",
-                "value": 969.6
+                "value": 979.6
               },
               {
                 "ticker": "509910",
@@ -549,9 +556,9 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "current_count": 1015,
+            "current_count": 1019,
             "current_total": 5670,
-            "current_pct": 17.9,
+            "current_pct": 18,
             "baseline_count": 1015,
             "baseline_total": 5670,
             "baseline_pct": 17.9,
@@ -666,13 +673,13 @@
             "stats": {
               "source": "loose",
               "raw_files": 6314,
-              "raw_with_price": 6259,
+              "raw_with_price": 6258,
               "deep_files": 6427,
               "raw_newer_than_deep": 0,
-              "raw_deep_checked": 6259,
-              "picks_cards_checked": 2224,
-              "raw_latest_fetched_at": "2026-11-29T22:39:31.641Z",
-              "raw_latest_price_as_of": "2026-11-27T00:00:00.000Z"
+              "raw_deep_checked": 6258,
+              "picks_cards_checked": 2219,
+              "raw_latest_fetched_at": "2026-12-02T00:41:21.101Z",
+              "raw_latest_price_as_of": "2026-12-01T00:00:00.000Z"
             },
             "sample": [],
             "finding_count": 0
@@ -715,11 +722,11 @@
             "abs_floor": 10,
             "baseline_evidence_sectors_90d": 17,
             "floor": 9,
-            "tailwind_3_12m": 14,
-            "baseline_tailwind_3_12m": 15,
-            "total_entries": 18073,
-            "baseline_total_entries": 18185,
-            "generated_at": "2026-11-29T22:59:12.569Z"
+            "tailwind_3_12m": 13,
+            "baseline_tailwind_3_12m": 14,
+            "total_entries": 17909,
+            "baseline_total_entries": 18073,
+            "generated_at": "2026-12-02T00:58:27.174Z"
           }
         },
         {
@@ -731,9 +738,9 @@
             "served": 100,
             "baseline_served": 100,
             "floor": 25,
-            "future_growth_candidate_count": 259,
-            "baseline_future_growth_candidate_count": 329,
-            "base_eligible_count": 345,
+            "future_growth_candidate_count": 279,
+            "baseline_future_growth_candidate_count": 259,
+            "base_eligible_count": 324,
             "audit_reason": "ok",
             "evidence_sectors_90d": 17,
             "baseline_evidence_sectors_90d": 17
@@ -745,9 +752,9 @@
   "inputs": {
     "scored_count": 6427,
     "universe_size": 6427,
-    "started_at": "2026-11-29T19:00:29.000Z",
-    "finished_at": "2026-11-29T23:07:35.442Z",
-    "picks_scanned_at": "2026-11-29T22:59:35.498Z",
+    "started_at": "2026-12-01T19:00:27.000Z",
+    "finished_at": "2026-12-02T01:07:46.413Z",
+    "picks_scanned_at": "2026-12-02T00:58:51.027Z",
     "pipeline_status": "success"
   }
 }
