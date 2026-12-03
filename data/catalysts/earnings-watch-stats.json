@@ -1,16 +1,16 @@
 {
   "schema_version": "earnings-watch-stats-v4",
-  "built_at": "2026-12-02T02:06:12.136Z",
-  "today_iso": "2026-12-02",
+  "built_at": "2026-12-03T00:06:53.162Z",
+  "today_iso": "2026-12-03",
   "window_days": 60,
-  "upstream_event_count": 25,
-  "upstream_fetched_at": "2026-12-01T19:00:28.010Z",
+  "upstream_event_count": 24,
+  "upstream_fetched_at": "2026-12-02T19:00:31.265Z",
   "event_count": 5,
-  "recent_results_count": 17,
+  "recent_results_count": 14,
   "past_window_days": 14,
   "bucket_by_days": {
-    "d0": 0,
-    "d1to3": 3,
+    "d0": 1,
+    "d1to3": 2,
     "d4to7": 0,
     "d8to14": 0,
     "d15to30": 0,
@@ -23,10 +23,10 @@
       "LOW": 1
     },
     "by_pre_runup": {
-      "spike": 1,
-      "smooth": 0,
-      "lagging": 2,
-      "neutral": 2
+      "spike": 0,
+      "smooth": 1,
+      "lagging": 1,
+      "neutral": 3
     },
     "sector_count": 3,
     "top_sectors": [
@@ -46,12 +46,12 @@
   },
   "predictions": {
     "by_verdict": {
-      "BEAT": 0,
-      "INLINE": 3,
+      "BEAT": 1,
+      "INLINE": 2,
       "MISS": 1,
       "INSUFFICIENT_DATA": 1
     },
-    "avg_confidence_pct": 55,
+    "avg_confidence_pct": 54,
     "confidence_cap_pct": 65,
     "predictor_version": "earnings-predict-v3-2026-05"
   },
@@ -59,21 +59,21 @@
     "tradable_count": 4,
     "by_highlighted_branch": {
       "RAISE": 2,
-      "MAINTAIN": 1,
-      "CUT": 1,
+      "MAINTAIN": 2,
+      "CUT": 0,
       "none": 1
     },
     "playbook_version": "earnings-playbook-v1-2026-05"
   },
   "llm_stats": {
     "total": 5,
-    "classified": 4,
-    "cache_hits": 0,
+    "classified": 5,
+    "cache_hits": 2,
     "llm_calls": 1,
-    "heuristic": 2,
+    "heuristic": 1,
     "heuristic_cache_invalidations": 0,
     "cross_floor_invalidations": 0,
-    "below_v3_floor": 2,
+    "below_v3_floor": 1,
     "composite_floor": 47,
     "llm_available": true,
     "skip_llm": false

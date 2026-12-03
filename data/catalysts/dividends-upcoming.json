@@ -1,25 +1,25 @@
 {
   "schema_version": "dividends-upcoming-v2",
-  "built_at": "2026-12-01T19:00:46.824Z",
-  "today_iso": "2026-12-02",
+  "built_at": "2026-12-02T19:01:04.511Z",
+  "today_iso": "2026-12-03",
   "window_days": 30,
   "source_counts": {
     "groww_events": 0,
     "nse_actions": 1,
-    "bse_actions": 0,
+    "bse_actions": 2,
     "sws_news_confirmed": 0,
-    "awaiting_ex_date": 660,
+    "awaiting_ex_date": 656,
     "nse_live_fetch_ok": true,
-    "bse_live_fetch_ok": false
+    "bse_live_fetch_ok": true
   },
   "groww_status": {
     "fetched_at": "2026-06-11T22:42:15.049Z",
-    "age_days": 172.85,
+    "age_days": 173.85,
     "max_age_days": 3,
     "usable": false,
     "reason": "stale"
   },
-  "dividend_count": 1,
+  "dividend_count": 2,
   "dividends": [
     {
       "symbol": "PATANJALI",
@@ -33,11 +33,27 @@
       "source_priority": 2,
       "source_detail": "Interim Dividend - Rs 1.25 Per Share",
       "sources": [
-        "nse-actions"
+        "nse-actions",
+        "bse-actions"
+      ]
+    },
+    {
+      "symbol": "BAMBINO",
+      "ex_date": "2026-12-23",
+      "record_date": "2026-12-23",
+      "pay_date": null,
+      "dps": 1.6,
+      "dividend_type": "final",
+      "announced_at_iso": null,
+      "source": "bse-actions",
+      "source_priority": 3,
+      "source_detail": "Final Dividend - Rs. - 1.6000",
+      "sources": [
+        "bse-actions"
       ]
     }
   ],
-  "awaiting_ex_date_count": 660,
+  "awaiting_ex_date_count": 656,
   "awaiting_ex_date": [
     {
       "symbol": "ASTAR",
@@ -900,16 +916,6 @@
       "source_detail": "DCBBANK: Upcoming Results And Governance Changes Will Support More Optimistic Medium Term View"
     },
     {
-      "symbol": "GUJENERGY",
-      "announced_at_iso": "2026-06-05",
-      "dps": 418.11,
-      "dividend_type": "final",
-      "status": "awaiting_ex_date",
-      "awaiting_type": "recommended",
-      "source": "sws-news",
-      "source_detail": "GUJGASLTD: Higher Revenue Outlook And Dividend Support Measured Future Returns"
-    },
-    {
       "symbol": "GUJGASLTD",
       "announced_at_iso": "2026-06-05",
       "dps": 418.11,
@@ -1008,36 +1014,6 @@
       "awaiting_type": "recommended",
       "source": "sws-news",
       "source_detail": "ACI: Fair Outlook Will Reflect Board Decisions And Dividend Policy"
-    },
-    {
-      "symbol": "BSE_500101",
-      "announced_at_iso": "2026-06-04",
-      "dps": 482,
-      "dividend_type": "final",
-      "status": "awaiting_ex_date",
-      "awaiting_type": "recommended",
-      "source": "sws-news",
-      "source_detail": "500101: UAE License And Dividend Decision Will Shape Future Repricing View"
-    },
-    {
-      "symbol": "BSE_532859",
-      "announced_at_iso": "2026-06-04",
-      "dps": 5,
-      "dividend_type": "final",
-      "status": "awaiting_ex_date",
-      "awaiting_type": "recommended",
-      "source": "sws-news",
-      "source_detail": "Hinduja Global Solutions Limited Recommends Final Dividend for the Fiscal Year 2025-26"
-    },
-    {
-      "symbol": "BSE_539883",
-      "announced_at_iso": "2026-06-04",
-      "dps": 9,
-      "dividend_type": "annual",
-      "status": "awaiting_ex_date",
-      "awaiting_type": "recommended",
-      "source": "sws-news",
-      "source_detail": "Pilani Investment and Industries Corporation Limited Recommends Dividend for the Financial Year Ended 31 March, 2026"
     },
     {
       "symbol": "DALBHARAT",
