@@ -1,236 +1,17 @@
 {
   "schema_version": "earnings-watch-v4",
-  "built_at": "2026-12-03T00:06:53.162Z",
-  "upstream_fetched_at": "2026-12-02T19:00:31.265Z",
-  "upstream_event_count": 24,
+  "built_at": "2026-12-04T10:06:09.695Z",
+  "upstream_fetched_at": "2026-12-03T19:00:31.402Z",
+  "upstream_event_count": 23,
   "window_days": 60,
-  "today_iso": "2026-12-03",
+  "today_iso": "2026-12-04",
   "event_count": 5,
   "events": [
-    {
-      "symbol": "JKSHAH",
-      "company": "J.K.Shah Commerce Education Limited",
-      "event_iso_date": "2026-12-03",
-      "days_until": 0,
-      "fiscal_quarter": "Q2 FY27",
-      "fiscal_quarter_meta": {
-        "quarter": "Q2",
-        "fiscal_year": 2027,
-        "label": "Q2 FY27"
-      },
-      "tags": [],
-      "description": "To consider and approve the financial results for the period ended September 30, 2026",
-      "source": "nse-event-calendar",
-      "signals": {
-        "data_quality": "LOW",
-        "data_quality_flags": {
-          "trajectory": "absent",
-          "sector_vol": "unscaled"
-        },
-        "data_quality_inputs": {
-          "sws_deep": true,
-          "quarters_with_eps": 0,
-          "total_quarters": 0,
-          "has_returns": true,
-          "has_sector": true,
-          "in_picks_universe": true,
-          "trajectory_coverage": "absent",
-          "sector_volatility_known": false
-        },
-        "sector": null,
-        "market_cap_inr": null,
-        "market_cap_band": null,
-        "snowflake_total": null,
-        "multiples": {
-          "pe": null,
-          "pb": 19.78,
-          "ps": 0,
-          "ev_ebitda": 0
-        },
-        "upside_pct": null,
-        "momentum": {
-          "ret_1m_pct": null,
-          "ret_3m_pct": null,
-          "ret_6m_pct": null,
-          "ret_1y_pct": null,
-          "sector_avg_1m_pct": null,
-          "sector_sample_size": null,
-          "sector_volatility_1m_pct": null,
-          "pre_runup_signal": "neutral",
-          "runup_vs_sector_pct": null
-        },
-        "trajectory": {
-          "latest_end": null,
-          "eps_yoy_pct": null,
-          "revenue_yoy_pct": null,
-          "quarters_count": 0
-        },
-        "picks_universe": {
-          "v4_score_100": 10.2,
-          "v4_verdict": "AVOID",
-          "v3_score_100": 10.2,
-          "v3_verdict": "AVOID",
-          "composite_verdict": "AVOID",
-          "categories": [
-            "upcoming_earnings",
-            "avoid"
-          ]
-        },
-        "v4": {
-          "v4_score_100": 10.2,
-          "v4_verdict": "AVOID",
-          "source": "upcoming",
-          "breakdown": {
-            "pts_health": 0,
-            "pts_future": 0,
-            "pts_valuation": 0,
-            "pts_past": 0,
-            "pts_fv_total": 4.4,
-            "fv_imputed": true,
-            "fv_industry_imputed": true,
-            "fv_industry_average_pts": 4.4,
-            "fv_industry_average_count": 6,
-            "fv_industry_average_key": "industry_code:9551701",
-            "fv_industry_average_label": "Consumer Services",
-            "fv_max_inflation_haircut": false,
-            "upside_haircut_factor": 1,
-            "upside_display_basis": null,
-            "fv_subsignals_present": 0,
-            "fv_benchmark_used": false,
-            "pts_fv_upside_effective": null,
-            "pts_fv_pe_effective": null,
-            "fv_upside_relative_pts": null,
-            "fv_upside_rz": null,
-            "fv_pe_ratio": null,
-            "fv_pe_bucket": null,
-            "fv_pe_source": "groww_refinitiv",
-            "fv_pe_source_label": "Groww/Refinitiv",
-            "fv_pe_industry_name": null,
-            "fv_pe_company_pe": null,
-            "fv_pe_industry_pe": 95.92,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
-            "fv_pe_source_url": "https://groww.in/stocks/jk-shah-commerce-education-ltd",
-            "pts_mom_1y": 4,
-            "pts_mom_3m": 1.4,
-            "pts_mom_1m": 0.5,
-            "momentum_imputed": false,
-            "pts_overlay": 0,
-            "overlay_reasons": [],
-            "surveillance": null
-          }
-        },
-        "v3": null,
-        "announcements": {
-          "top3": []
-        },
-        "deals_7d": null,
-        "sws_upcoming_earnings": {
-          "v3_verdict": "AVOID",
-          "composite_verdict": "AVOID",
-          "v3_score_100": 10.2,
-          "snowflake_total": 0,
-          "fair_value_inr": null,
-          "current_price_inr": 194.61,
-          "upside_pct": null,
-          "one_line": "snow 0/30",
-          "data_completeness_pct": 85,
-          "counter_thesis": {
-            "verdict_bias": "bearish",
-            "text": "No strong opposing signal in the layer outputs — single-source view; verify thesis independently before acting.",
-            "falsification_trigger": [
-              "next quarterly result beats consensus by ≥ 10%",
-              "a new analyst PT is raised by ≥ 15%",
-              "snowflake total rebounds above 22 on next refresh"
-            ]
-          },
-          "last_quarter_result": null,
-          "recent_analyst_revisions": [],
-          "sws_audit_trail": {
-            "scoring_version": "sws-v4.1-100pt-2026-07",
-            "inputs_used": {
-              "snowflake_total": 0,
-              "upside_pct": null,
-              "returns_1y": -6.433001586614738,
-              "returns_3m": -6.433001586614738,
-              "returns_1m": -6.433001586614738,
-              "risks_count": 2,
-              "surveillance": null,
-              "market_cap_inr": 19090000000
-            },
-            "imputations": {
-              "fv_imputed": true,
-              "momentum_imputed": false
-            },
-            "categories_assigned": [
-              "upcoming_earnings",
-              "avoid"
-            ]
-          }
-        },
-        "llm_signal": {
-          "bias": "lean_miss",
-          "confidence_delta_pct": -4,
-          "top_reason": "no clear qualitative catalyst",
-          "top_risk": "SWS counter-thesis leans bearish",
-          "classifier_provider": "heuristic",
-          "model_id": "heuristic-v2",
-          "signal_version": "earnings-llm-v2-2026-05",
-          "generated_at": "2026-12-03T00:07:04.802Z"
-        }
-      },
-      "prediction": {
-        "verdict": "INSUFFICIENT_DATA",
-        "confidence_pct": null,
-        "score_100": null,
-        "score_breakdown": {
-          "reason": "data_quality:LOW"
-        },
-        "reasons_top": [],
-        "reasons_against": [],
-        "predictor_version": "earnings-predict-v3-2026-05",
-        "freeze": {
-          "frozen": true,
-          "source": "display_snapshot",
-          "archive_today_iso": "2026-12-02"
-        }
-      },
-      "prediction_freeze": {
-        "frozen": true,
-        "source": "display_snapshot",
-        "archive_today_iso": "2026-12-02"
-      },
-      "price_band": {
-        "anchored": false,
-        "basis": "insufficient_data",
-        "bull": null,
-        "base": null,
-        "bear": null,
-        "version": "earnings-bands-v1-2026-05"
-      },
-      "rationale": {
-        "headline": "Calendar event only — insufficient signal coverage to predict outcome.",
-        "paragraphs": [
-          "This stock isn't covered in the SWS deep-scrape, has no fundamentalsHistory entry, or both. We can confirm the board meeting is scheduled but cannot score directional risk.",
-          "Watch the actual print for direction — we'll re-score the post-result T+1 playbook once outcome data lands.",
-          "Position sizing should reflect this opacity: treat as a binary unknown, not a directional bet."
-        ],
-        "falsification_triggers": [],
-        "version": "earnings-narrate-v1-2026-05"
-      },
-      "playbook": {
-        "mode": "preview",
-        "tradable": false,
-        "primary": null,
-        "branches": [],
-        "headline": "Insufficient data — no playbook.",
-        "version": "earnings-playbook-v1-2026-05"
-      }
-    },
     {
       "symbol": "LATTEYS",
       "company": "Latteys Industries Limited",
       "event_iso_date": "2026-12-05",
-      "days_until": 2,
+      "days_until": 1,
       "fiscal_quarter": "Q2 FY27",
       "fiscal_quarter_meta": {
         "quarter": "Q2",
@@ -268,15 +49,15 @@
         },
         "upside_pct": null,
         "momentum": {
-          "ret_1m_pct": -2.02,
-          "ret_3m_pct": -16.87,
-          "ret_6m_pct": -22,
-          "ret_1y_pct": -32.56,
-          "sector_avg_1m_pct": 1.92,
-          "sector_sample_size": 1238,
+          "ret_1m_pct": -5.25,
+          "ret_3m_pct": -15.56,
+          "ret_6m_pct": -22.58,
+          "ret_1y_pct": -31.69,
+          "sector_avg_1m_pct": 1.64,
+          "sector_sample_size": 1236,
           "sector_volatility_1m_pct": null,
-          "pre_runup_signal": "neutral",
-          "runup_vs_sector_pct": -3.94
+          "pre_runup_signal": "lagging",
+          "runup_vs_sector_pct": -6.89
         },
         "trajectory": {
           "latest_end": "2026-03-31",
@@ -286,9 +67,9 @@
           "quarters_count": 5
         },
         "picks_universe": {
-          "v4_score_100": 31.5,
+          "v4_score_100": 31.3,
           "v4_verdict": "WATCH",
-          "v3_score_100": 31.5,
+          "v3_score_100": 31.3,
           "v3_verdict": "WATCH",
           "composite_verdict": "WATCH",
           "categories": [
@@ -297,7 +78,7 @@
           ]
         },
         "v4": {
-          "v4_score_100": 31.5,
+          "v4_score_100": 31.3,
           "v4_verdict": "WATCH",
           "source": "upcoming",
           "breakdown": {
@@ -305,10 +86,10 @@
             "pts_future": 0,
             "pts_valuation": 3,
             "pts_past": 10.7,
-            "pts_fv_total": 4.9,
+            "pts_fv_total": 4.8,
             "fv_imputed": true,
             "fv_industry_imputed": true,
-            "fv_industry_average_pts": 4.9,
+            "fv_industry_average_pts": 4.8,
             "fv_industry_average_count": 80,
             "fv_industry_average_key": "industry_code:3070000",
             "fv_industry_average_label": "Capital Goods",
@@ -321,18 +102,18 @@
             "pts_fv_pe_effective": null,
             "fv_upside_relative_pts": null,
             "fv_upside_rz": null,
-            "fv_pe_ratio": 0.65,
+            "fv_pe_ratio": 0.647,
             "fv_pe_bucket": "cheap",
             "fv_pe_source": "groww_refinitiv",
             "fv_pe_source_label": "Groww/Refinitiv",
             "fv_pe_industry_name": "Engineering",
             "fv_pe_company_pe": 27.92,
-            "fv_pe_industry_pe": 42.94,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
+            "fv_pe_industry_pe": 43.18,
+            "fv_pe_fetched_at": "2026-12-04T07:01:07.951Z",
             "fv_pe_source_url": "https://groww.in/stocks/latteys-industries-ltd",
             "pts_mom_1y": 1.6,
-            "pts_mom_3m": 0.6,
-            "pts_mom_1m": 0.8,
+            "pts_mom_3m": 0.7,
+            "pts_mom_1m": 0.5,
             "momentum_imputed": false,
             "pts_overlay": 0,
             "overlay_reasons": [],
@@ -340,7 +121,7 @@
           }
         },
         "v3": {
-          "v3_score_100": 31.5,
+          "v3_score_100": 31.3,
           "v3_verdict": "WATCH",
           "source": "upcoming",
           "breakdown": {
@@ -348,10 +129,10 @@
             "pts_future": 0,
             "pts_valuation": 3,
             "pts_past": 10.7,
-            "pts_fv_total": 4.9,
+            "pts_fv_total": 4.8,
             "fv_imputed": true,
             "fv_industry_imputed": true,
-            "fv_industry_average_pts": 4.9,
+            "fv_industry_average_pts": 4.8,
             "fv_industry_average_count": 80,
             "fv_industry_average_key": "industry_code:3070000",
             "fv_industry_average_label": "Capital Goods",
@@ -364,18 +145,18 @@
             "pts_fv_pe_effective": null,
             "fv_upside_relative_pts": null,
             "fv_upside_rz": null,
-            "fv_pe_ratio": 0.65,
+            "fv_pe_ratio": 0.647,
             "fv_pe_bucket": "cheap",
             "fv_pe_source": "groww_refinitiv",
             "fv_pe_source_label": "Groww/Refinitiv",
             "fv_pe_industry_name": "Engineering",
             "fv_pe_company_pe": 27.92,
-            "fv_pe_industry_pe": 42.94,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
+            "fv_pe_industry_pe": 43.18,
+            "fv_pe_fetched_at": "2026-12-04T07:01:07.951Z",
             "fv_pe_source_url": "https://groww.in/stocks/latteys-industries-ltd",
             "pts_mom_1y": 1.6,
-            "pts_mom_3m": 0.6,
-            "pts_mom_1m": 0.8,
+            "pts_mom_3m": 0.7,
+            "pts_mom_1m": 0.5,
             "momentum_imputed": false,
             "pts_overlay": 0,
             "overlay_reasons": [],
@@ -393,10 +174,10 @@
         "sws_upcoming_earnings": {
           "v3_verdict": "WATCH",
           "composite_verdict": "WATCH",
-          "v3_score_100": 31.5,
+          "v3_score_100": 31.3,
           "snowflake_total": 8,
           "fair_value_inr": null,
-          "current_price_inr": 17.44,
+          "current_price_inr": 17.31,
           "upside_pct": null,
           "one_line": "P/E 27.9x · snow 8/30",
           "data_completeness_pct": 92,
@@ -415,9 +196,9 @@
             "inputs_used": {
               "snowflake_total": 8,
               "upside_pct": null,
-              "returns_1y": -32.5599381283836,
-              "returns_3m": -16.87321258341277,
-              "returns_1m": -2.0224719101123565,
+              "returns_1y": -31.68902920284136,
+              "returns_3m": -15.560975609756103,
+              "returns_1m": -5.25451559934319,
               "risks_count": 3,
               "surveillance": null,
               "market_cap_inr": 1000000000
@@ -445,14 +226,14 @@
       },
       "prediction": {
         "verdict": "INLINE",
-        "confidence_pct": 51,
-        "score_100": 35.3,
+        "confidence_pct": 54,
+        "score_100": 40,
         "score_breakdown": {
           "v3_future_past": -11,
-          "v3_valuation": -0.7,
+          "v3_valuation": -0.8,
           "v3_overlay": 0,
-          "runup": 0,
-          "sector_momentum": 1,
+          "runup": 5,
+          "sector_momentum": 0.8,
           "trajectory": 0,
           "last_quarter_echo": 0,
           "announcements": 0,
@@ -463,17 +244,17 @@
             "trajectory",
             "announcements"
           ],
-          "raw_sum": -14.7,
+          "raw_sum": -10,
           "sws_quality": -11,
-          "fv_upside": -0.7,
+          "fv_upside": -0.8,
           "threshold_version": "v3-2026-05",
           "threshold_source": "empirical",
           "miss_cut": 34,
           "beat_cut": 56
         },
         "reasons_top": [
-          "sector Capital Goods +1.9% over 1M",
           "V4 valuation: fair-value imputed (no FV anchor)",
+          "sector Capital Goods +1.6% over 1M",
           "no V4 risk flags"
         ],
         "reasons_against": [],
@@ -484,29 +265,29 @@
             "why": "V4 future 0/22 · past 11/16 (WATCH)"
           },
           {
+            "name": "runup",
+            "pts": 5,
+            "why": "lagging sector (-6.9% vs sector — room to surprise)"
+          },
+          {
             "name": "missing_data_penalty",
             "pts": -4,
             "why": "missing-data caution: trajectory, announcements unavailable (-4 pts, HIGH)"
           },
           {
-            "name": "sector_momentum",
-            "pts": 1,
-            "why": "sector Capital Goods +1.9% over 1M"
+            "name": "v3_valuation",
+            "pts": -0.8,
+            "why": "V4 valuation: fair-value imputed (no FV anchor)"
           },
           {
-            "name": "v3_valuation",
-            "pts": -0.7,
-            "why": "V4 valuation: fair-value imputed (no FV anchor)"
+            "name": "sector_momentum",
+            "pts": 0.8,
+            "why": "sector Capital Goods +1.6% over 1M"
           },
           {
             "name": "v3_overlay",
             "pts": 0,
             "why": "no V4 risk flags"
-          },
-          {
-            "name": "runup",
-            "pts": 0,
-            "why": "neutral runup vs sector"
           },
           {
             "name": "trajectory",
@@ -538,28 +319,28 @@
       },
       "price_band": {
         "anchored": true,
-        "basis": "anchored ₹17.44 · vol≈2.5% · conf×0.4",
-        "current_price_inr": 17.44,
+        "basis": "anchored ₹17.31 · vol≈2.6% · conf×0.6",
+        "current_price_inr": 17.31,
         "bull": {
-          "pct": 1.1,
-          "price_inr": 17.63
+          "pct": 1.5,
+          "price_inr": 17.56
         },
         "base": {
           "pct": 0,
-          "price_inr": 17.44
+          "price_inr": 17.31
         },
         "bear": {
-          "pct": -1.1,
-          "price_inr": 17.25
+          "pct": -1.5,
+          "price_inr": 17.06
         },
         "version": "earnings-bands-v1-2026-05"
       },
       "rationale": {
-        "headline": "INLINE expected (51% conf) — LATTEYS Q2 FY27 in 2d.",
+        "headline": "INLINE expected (54% conf) — LATTEYS Q2 FY27 tomorrow.",
         "paragraphs": [
-          "LATTEYS reports Q2 FY27 in 2d. Our model expects the result to land INLINE, with 51% confidence (V1 cap is 65% — see methodology). Strongest input: sector Capital Goods +1.9% over 1M; reinforced by V4 valuation: fair-value imputed (no FV anchor).",
-          "Component breakdown (35/100 composite): pulling toward INLINE: sector Capital Goods +1.9% over 1M; V4 valuation: fair-value imputed (no FV anchor); no V4 risk flags. No strong opposing signal — INLINE reflects balanced inputs, not absent ones. Sector Capital Goods momentum acts as the prevailing tide; treat any single-stock thesis as conditional on it not flipping mid-week.",
-          "1-day post-result band: Bull ₹17.63 (+1.1%) · Base ₹17.44 · Bear ₹17.25 (-1.1%). Magnitudes are confidence-scaled and capped at ±15%. Earnings are binary events — size positions to survive a Bear-case print, not to maximise the Bull case."
+          "LATTEYS reports Q2 FY27 tomorrow. Our model expects the result to land INLINE, with 54% confidence (V1 cap is 65% — see methodology). Strongest input: V4 valuation: fair-value imputed (no FV anchor); reinforced by sector Capital Goods +1.6% over 1M.",
+          "Component breakdown (40/100 composite): pulling toward INLINE: V4 valuation: fair-value imputed (no FV anchor); sector Capital Goods +1.6% over 1M; no V4 risk flags. No strong opposing signal — INLINE reflects balanced inputs, not absent ones. Sector Capital Goods momentum acts as the prevailing tide; treat any single-stock thesis as conditional on it not flipping mid-week.",
+          "1-day post-result band: Bull ₹17.56 (+1.5%) · Base ₹17.31 · Bear ₹17.06 (-1.5%). Magnitudes are confidence-scaled and capped at ±15%. Earnings are binary events — size positions to survive a Bear-case print, not to maximise the Bull case."
         ],
         "falsification_triggers": [
           "a material catalyst lands in the next 30 days (PT raise / beat / surveillance change)",
@@ -571,8 +352,8 @@
         "mode": "preview",
         "tradable": true,
         "predicted_verdict": "INLINE",
-        "highlight_branch": "MAINTAIN",
-        "pre_runup_signal": "neutral",
+        "highlight_branch": "RAISE",
+        "pre_runup_signal": "lagging",
         "primary": {
           "key": "INLINE_MAINTAIN",
           "label": "Inline + Maintain (skip)",
@@ -608,7 +389,7 @@
               ],
               "leans": "long"
             },
-            "is_highlighted": false
+            "is_highlighted": true
           },
           {
             "guidance": "MAINTAIN",
@@ -628,7 +409,7 @@
               ],
               "leans": "skip"
             },
-            "is_highlighted": true
+            "is_highlighted": false
           },
           {
             "guidance": "CUT",
@@ -651,7 +432,7 @@
             "is_highlighted": false
           }
         ],
-        "headline": "Predicted INLINE. Three guidance scenarios mapped — pick the branch after concall.",
+        "headline": "Lagging into INLINE result — INLINE_RAISE is the highest-edge cell if guidance bumps.",
         "position_size_multiplier": 0.6,
         "position_size_tier": {
           "label": "Reduced size",
@@ -664,7 +445,7 @@
       "symbol": "RNBDENIMS",
       "company": "R&B Denims Limited",
       "event_iso_date": "2026-12-05",
-      "days_until": 2,
+      "days_until": 1,
       "fiscal_quarter": "Q2 FY27",
       "fiscal_quarter_meta": {
         "quarter": "Q2",
@@ -695,22 +476,22 @@
         "market_cap_band": null,
         "snowflake_total": 8,
         "multiples": {
-          "pe": 8.68,
-          "pb": 1.03,
+          "pe": 8.7,
+          "pb": 1.04,
           "ps": 0,
           "ev_ebitda": 0
         },
         "upside_pct": null,
         "momentum": {
-          "ret_1m_pct": -3.24,
-          "ret_3m_pct": -25.44,
-          "ret_6m_pct": -20.83,
-          "ret_1y_pct": -79.04,
-          "sector_avg_1m_pct": 2.43,
-          "sector_sample_size": 592,
+          "ret_1m_pct": -3.49,
+          "ret_3m_pct": -22.01,
+          "ret_6m_pct": -21.32,
+          "ret_1y_pct": -79.92,
+          "sector_avg_1m_pct": 2.1,
+          "sector_sample_size": 591,
           "sector_volatility_1m_pct": null,
           "pre_runup_signal": "lagging",
-          "runup_vs_sector_pct": -5.67
+          "runup_vs_sector_pct": -5.59
         },
         "trajectory": {
           "latest_end": "2026-09-30",
@@ -720,9 +501,9 @@
           "quarters_count": 6
         },
         "picks_universe": {
-          "v4_score_100": 32.3,
+          "v4_score_100": 32.4,
           "v4_verdict": "WATCH",
-          "v3_score_100": 32.3,
+          "v3_score_100": 32.4,
           "v3_verdict": "WATCH",
           "composite_verdict": "WATCH",
           "categories": [
@@ -731,7 +512,7 @@
           ]
         },
         "v4": {
-          "v4_score_100": 32.3,
+          "v4_score_100": 32.4,
           "v4_verdict": "WATCH",
           "source": "upcoming",
           "breakdown": {
@@ -755,17 +536,17 @@
             "pts_fv_pe_effective": null,
             "fv_upside_relative_pts": null,
             "fv_upside_rz": null,
-            "fv_pe_ratio": 0.284,
+            "fv_pe_ratio": 0.287,
             "fv_pe_bucket": "cheap",
             "fv_pe_source": "groww_refinitiv",
             "fv_pe_source_label": "Groww/Refinitiv",
             "fv_pe_industry_name": "Textiles",
-            "fv_pe_company_pe": 8.68,
-            "fv_pe_industry_pe": 30.54,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
+            "fv_pe_company_pe": 8.7,
+            "fv_pe_industry_pe": 30.3,
+            "fv_pe_fetched_at": "2026-12-04T07:01:07.951Z",
             "fv_pe_source_url": "https://groww.in/stocks/rb-denims-ltd",
-            "pts_mom_1y": 0.1,
-            "pts_mom_3m": 0.3,
+            "pts_mom_1y": 0,
+            "pts_mom_3m": 0.4,
             "pts_mom_1m": 0.7,
             "momentum_imputed": false,
             "pts_overlay": 0,
@@ -774,7 +555,7 @@
           }
         },
         "v3": {
-          "v3_score_100": 32.3,
+          "v3_score_100": 32.4,
           "v3_verdict": "WATCH",
           "source": "upcoming",
           "breakdown": {
@@ -798,17 +579,17 @@
             "pts_fv_pe_effective": null,
             "fv_upside_relative_pts": null,
             "fv_upside_rz": null,
-            "fv_pe_ratio": 0.284,
+            "fv_pe_ratio": 0.287,
             "fv_pe_bucket": "cheap",
             "fv_pe_source": "groww_refinitiv",
             "fv_pe_source_label": "Groww/Refinitiv",
             "fv_pe_industry_name": "Textiles",
-            "fv_pe_company_pe": 8.68,
-            "fv_pe_industry_pe": 30.54,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
+            "fv_pe_company_pe": 8.7,
+            "fv_pe_industry_pe": 30.3,
+            "fv_pe_fetched_at": "2026-12-04T07:01:07.951Z",
             "fv_pe_source_url": "https://groww.in/stocks/rb-denims-ltd",
-            "pts_mom_1y": 0.1,
-            "pts_mom_3m": 0.3,
+            "pts_mom_1y": 0,
+            "pts_mom_3m": 0.4,
             "pts_mom_1m": 0.7,
             "momentum_imputed": false,
             "pts_overlay": 0,
@@ -827,10 +608,10 @@
         "sws_upcoming_earnings": {
           "v3_verdict": "WATCH",
           "composite_verdict": "WATCH",
-          "v3_score_100": 32.3,
+          "v3_score_100": 32.4,
           "snowflake_total": 8,
           "fair_value_inr": null,
-          "current_price_inr": 8.06,
+          "current_price_inr": 8.01,
           "upside_pct": null,
           "one_line": "P/E 8.7x · snow 8/30",
           "data_completeness_pct": 92,
@@ -849,9 +630,9 @@
             "inputs_used": {
               "snowflake_total": 8,
               "upside_pct": null,
-              "returns_1y": -79.04134378374577,
-              "returns_3m": -25.43940795559667,
-              "returns_1m": -3.241296518607438,
+              "returns_1y": -79.92313342288469,
+              "returns_3m": -22.005842259006812,
+              "returns_1m": -3.4939759036144684,
               "risks_count": 3,
               "surveillance": null,
               "market_cap_inr": 2180000000
@@ -880,13 +661,13 @@
       "prediction": {
         "verdict": "MISS",
         "confidence_pct": 57,
-        "score_100": 26.7,
+        "score_100": 26.6,
         "score_breakdown": {
           "v3_future_past": -17,
           "v3_valuation": -0.3,
           "v3_overlay": 0,
           "runup": 5,
-          "sector_momentum": 1.2,
+          "sector_momentum": 1.1,
           "trajectory": -6.2,
           "last_quarter_echo": 0,
           "announcements": 0,
@@ -896,7 +677,7 @@
           "missing_data_components": [
             "announcements"
           ],
-          "raw_sum": -23.3,
+          "raw_sum": -23.4,
           "sws_quality": -17,
           "fv_upside": -0.3,
           "threshold_version": "v3-2026-05",
@@ -910,8 +691,8 @@
           "LLM (heuristic): 2 SWS-vetted reward bullet(s) on file"
         ],
         "reasons_against": [
-          "lagging sector (-5.7% vs sector — room to surprise)",
-          "sector Consumer Durables +2.4% over 1M"
+          "lagging sector (-5.6% vs sector — room to surprise)",
+          "sector Consumer Durables +2.1% over 1M"
         ],
         "components_by_impact": [
           {
@@ -927,7 +708,7 @@
           {
             "name": "runup",
             "pts": 5,
-            "why": "lagging sector (-5.7% vs sector — room to surprise)"
+            "why": "lagging sector (-5.6% vs sector — room to surprise)"
           },
           {
             "name": "llm_signal",
@@ -941,8 +722,8 @@
           },
           {
             "name": "sector_momentum",
-            "pts": 1.2,
-            "why": "sector Consumer Durables +2.4% over 1M"
+            "pts": 1.1,
+            "why": "sector Consumer Durables +2.1% over 1M"
           },
           {
             "name": "v3_valuation",
@@ -974,28 +755,28 @@
       },
       "price_band": {
         "anchored": true,
-        "basis": "anchored ₹8.06 · vol≈2.5% · conf×0.7",
-        "current_price_inr": 8.06,
+        "basis": "anchored ₹8.01 · vol≈2.5% · conf×0.7",
+        "current_price_inr": 8.01,
         "bull": {
           "pct": 0.7,
-          "price_inr": 8.11
+          "price_inr": 8.06
         },
         "base": {
           "pct": -1,
-          "price_inr": 7.98
+          "price_inr": 7.93
         },
         "bear": {
           "pct": -2.7,
-          "price_inr": 7.84
+          "price_inr": 7.79
         },
         "version": "earnings-bands-v1-2026-05"
       },
       "rationale": {
-        "headline": "MISS expected (57% conf) — RNBDENIMS Q2 FY27 in 2d.",
+        "headline": "MISS expected (57% conf) — RNBDENIMS Q2 FY27 tomorrow.",
         "paragraphs": [
-          "RNBDENIMS reports Q2 FY27 in 2d. Our model expects the result to MISS, with 57% confidence (V1 cap is 65% — see methodology). Strongest input: V4 future 0/22 · past 3/16 (WATCH); reinforced by EPS YoY -15.4%.",
-          "Component breakdown (27/100 composite): pulling toward MISS: V4 future 0/22 · past 3/16 (WATCH); EPS YoY -15.4%; LLM (heuristic): 2 SWS-vetted reward bullet(s) on file. Opposing signal: lagging sector (-5.7% vs sector — room to surprise). Sector Consumer Durables momentum acts as the prevailing tide; treat any single-stock thesis as conditional on it not flipping mid-week.",
-          "1-day post-result band: Bull ₹8.11 (+0.7%) · Base ₹7.98 · Bear ₹7.84 (-2.7%). Magnitudes are confidence-scaled and capped at ±15%. Earnings are binary events — size positions to survive a Bear-case print, not to maximise the Bull case."
+          "RNBDENIMS reports Q2 FY27 tomorrow. Our model expects the result to MISS, with 57% confidence (V1 cap is 65% — see methodology). Strongest input: V4 future 0/22 · past 3/16 (WATCH); reinforced by EPS YoY -15.4%.",
+          "Component breakdown (27/100 composite): pulling toward MISS: V4 future 0/22 · past 3/16 (WATCH); EPS YoY -15.4%; LLM (heuristic): 2 SWS-vetted reward bullet(s) on file. Opposing signal: lagging sector (-5.6% vs sector — room to surprise). Sector Consumer Durables momentum acts as the prevailing tide; treat any single-stock thesis as conditional on it not flipping mid-week.",
+          "1-day post-result band: Bull ₹8.06 (+0.7%) · Base ₹7.93 · Bear ₹7.79 (-2.7%). Magnitudes are confidence-scaled and capped at ±15%. Earnings are binary events — size positions to survive a Bear-case print, not to maximise the Bull case."
         ],
         "falsification_triggers": [
           "a material catalyst lands in the next 30 days (PT raise / beat / surveillance change)",
@@ -1098,10 +879,118 @@
       }
     },
     {
+      "symbol": "CRYSTALCP",
+      "company": "Crystal Crop Protection Limited",
+      "event_iso_date": "2026-12-08",
+      "days_until": 4,
+      "fiscal_quarter": "Q2 FY27",
+      "fiscal_quarter_meta": {
+        "quarter": "Q2",
+        "fiscal_year": 2027,
+        "label": "Q2 FY27"
+      },
+      "tags": [],
+      "description": "Crystal Crop Protection Limited has informed the stock exchange that the meeting of the Board of Directors of the Company is scheduled to be held on 08/12/2026, to inter&#8208;alia consider the Unaudited Financial Results of the Company for the Second Quarter and Half Year ended September 30, 2026.",
+      "source": "nse-event-calendar",
+      "signals": {
+        "data_quality": "LOW",
+        "data_quality_flags": {
+          "trajectory": "absent",
+          "sector_vol": "unscaled"
+        },
+        "data_quality_inputs": {
+          "sws_deep": false,
+          "quarters_with_eps": 0,
+          "total_quarters": 1,
+          "has_returns": false,
+          "has_sector": false,
+          "in_picks_universe": false,
+          "trajectory_coverage": "absent",
+          "sector_volatility_known": false
+        },
+        "sector": null,
+        "market_cap_inr": null,
+        "market_cap_band": null,
+        "snowflake_total": null,
+        "multiples": {
+          "pe": null,
+          "pb": null,
+          "ps": null,
+          "ev_ebitda": null
+        },
+        "upside_pct": null,
+        "momentum": {
+          "ret_1m_pct": null,
+          "ret_3m_pct": null,
+          "ret_6m_pct": null,
+          "ret_1y_pct": null,
+          "sector_avg_1m_pct": null,
+          "sector_sample_size": null,
+          "sector_volatility_1m_pct": null,
+          "pre_runup_signal": "neutral",
+          "runup_vs_sector_pct": null
+        },
+        "trajectory": {
+          "latest_end": "2026-06-30",
+          "eps_yoy_pct": null,
+          "revenue_yoy_pct": null
+        },
+        "picks_universe": null,
+        "v4": null,
+        "v3": null,
+        "announcements": {
+          "count_30d": 0,
+          "top_classifications": [],
+          "materiality_score_top3": 0,
+          "top3": [],
+          "recent_for_ui": []
+        },
+        "deals_7d": null,
+        "sws_upcoming_earnings": null
+      },
+      "prediction": {
+        "verdict": "INSUFFICIENT_DATA",
+        "confidence_pct": null,
+        "score_100": null,
+        "score_breakdown": {
+          "reason": "data_quality:LOW"
+        },
+        "reasons_top": [],
+        "reasons_against": [],
+        "predictor_version": "earnings-predict-v3-2026-05"
+      },
+      "price_band": {
+        "anchored": false,
+        "basis": "insufficient_data",
+        "bull": null,
+        "base": null,
+        "bear": null,
+        "version": "earnings-bands-v1-2026-05"
+      },
+      "rationale": {
+        "headline": "Calendar event only — insufficient signal coverage to predict outcome.",
+        "paragraphs": [
+          "This stock isn't covered in the SWS deep-scrape, has no fundamentalsHistory entry, or both. We can confirm the board meeting is scheduled but cannot score directional risk.",
+          "Watch the actual print for direction — we'll re-score the post-result T+1 playbook once outcome data lands.",
+          "Position sizing should reflect this opacity: treat as a binary unknown, not a directional bet."
+        ],
+        "falsification_triggers": [],
+        "version": "earnings-narrate-v1-2026-05"
+      },
+      "playbook": {
+        "mode": "preview",
+        "tradable": false,
+        "primary": null,
+        "branches": [],
+        "headline": "Insufficient data — no playbook.",
+        "version": "earnings-playbook-v1-2026-05"
+      }
+    },
+    {
       "symbol": "INDIACEM",
       "company": "The India Cements Limited",
       "event_iso_date": "2027-01-16",
-      "days_until": 44,
+      "days_until": 43,
       "fiscal_quarter": "Q3 FY27",
       "fiscal_quarter_meta": {
         "quarter": "Q3",
@@ -1130,26 +1019,26 @@
           "sector_volatility_known": false
         },
         "sector": "Materials",
-        "market_cap_inr": 98110000000,
+        "market_cap_inr": 94630000000,
         "market_cap_band": null,
         "snowflake_total": 15,
         "multiples": {
-          "pe": 80.15,
-          "pb": 2.01,
+          "pe": 77.3,
+          "pb": 1.94,
           "ps": 0,
           "ev_ebitda": 0
         },
-        "upside_pct": 9.88,
+        "upside_pct": 13.8,
         "momentum": {
-          "ret_1m_pct": -0.46,
-          "ret_3m_pct": -11.86,
-          "ret_6m_pct": -16.98,
-          "ret_1y_pct": -17.42,
-          "sector_avg_1m_pct": 1.37,
-          "sector_sample_size": 996,
+          "ret_1m_pct": -3.08,
+          "ret_3m_pct": -15.77,
+          "ret_6m_pct": -19.85,
+          "ret_1y_pct": -25.91,
+          "sector_avg_1m_pct": 1.08,
+          "sector_sample_size": 994,
           "sector_volatility_1m_pct": null,
           "pre_runup_signal": "neutral",
-          "runup_vs_sector_pct": -1.83
+          "runup_vs_sector_pct": -4.16
         },
         "trajectory": {
           "latest_end": "2026-09-30",
@@ -1157,9 +1046,9 @@
           "revenue_yoy_pct": null
         },
         "picks_universe": {
-          "v4_score_100": 55,
+          "v4_score_100": 54.2,
           "v4_verdict": "STRONG",
-          "v3_score_100": 55,
+          "v3_score_100": 54.2,
           "v3_verdict": "STRONG",
           "composite_verdict": "STRONG",
           "categories": [
@@ -1167,7 +1056,7 @@
           ]
         },
         "v4": {
-          "v4_score_100": 55,
+          "v4_score_100": 54.2,
           "v4_verdict": "STRONG",
           "source": "upcoming",
           "breakdown": {
@@ -1175,7 +1064,7 @@
             "pts_future": 14.7,
             "pts_valuation": 6,
             "pts_past": 13.3,
-            "pts_fv_total": 2.8,
+            "pts_fv_total": 3.3,
             "fv_imputed": false,
             "fv_industry_imputed": false,
             "fv_industry_average_pts": null,
@@ -1187,22 +1076,22 @@
             "upside_display_basis": null,
             "fv_subsignals_present": 2,
             "fv_benchmark_used": true,
-            "pts_fv_upside_effective": 2.8,
+            "pts_fv_upside_effective": 3.3,
             "pts_fv_pe_effective": 0,
-            "fv_upside_relative_pts": 4.2,
-            "fv_upside_rz": -0.743,
-            "fv_pe_ratio": 2.118,
+            "fv_upside_relative_pts": 5,
+            "fv_upside_rz": -0.415,
+            "fv_pe_ratio": 2.069,
             "fv_pe_bucket": "expensive",
             "fv_pe_source": "groww_refinitiv",
             "fv_pe_source_label": "Groww/Refinitiv",
             "fv_pe_industry_name": "Cement",
-            "fv_pe_company_pe": 80.15,
-            "fv_pe_industry_pe": 37.85,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
+            "fv_pe_company_pe": 77.3,
+            "fv_pe_industry_pe": 37.37,
+            "fv_pe_fetched_at": "2026-12-04T07:01:07.951Z",
             "fv_pe_source_url": "https://groww.in/stocks/the-india-cements-ltd",
-            "pts_mom_1y": 3,
-            "pts_mom_3m": 1,
-            "pts_mom_1m": 0.9,
+            "pts_mom_1y": 2.2,
+            "pts_mom_3m": 0.7,
+            "pts_mom_1m": 0.7,
             "momentum_imputed": false,
             "pts_overlay": 0,
             "overlay_reasons": [],
@@ -1210,7 +1099,7 @@
           }
         },
         "v3": {
-          "v3_score_100": 55,
+          "v3_score_100": 54.2,
           "v3_verdict": "STRONG",
           "source": "upcoming",
           "breakdown": {
@@ -1218,7 +1107,7 @@
             "pts_future": 14.7,
             "pts_valuation": 6,
             "pts_past": 13.3,
-            "pts_fv_total": 2.8,
+            "pts_fv_total": 3.3,
             "fv_imputed": false,
             "fv_industry_imputed": false,
             "fv_industry_average_pts": null,
@@ -1230,22 +1119,22 @@
             "upside_display_basis": null,
             "fv_subsignals_present": 2,
             "fv_benchmark_used": true,
-            "pts_fv_upside_effective": 2.8,
+            "pts_fv_upside_effective": 3.3,
             "pts_fv_pe_effective": 0,
-            "fv_upside_relative_pts": 4.2,
-            "fv_upside_rz": -0.743,
-            "fv_pe_ratio": 2.118,
+            "fv_upside_relative_pts": 5,
+            "fv_upside_rz": -0.415,
+            "fv_pe_ratio": 2.069,
             "fv_pe_bucket": "expensive",
             "fv_pe_source": "groww_refinitiv",
             "fv_pe_source_label": "Groww/Refinitiv",
             "fv_pe_industry_name": "Cement",
-            "fv_pe_company_pe": 80.15,
-            "fv_pe_industry_pe": 37.85,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
+            "fv_pe_company_pe": 77.3,
+            "fv_pe_industry_pe": 37.37,
+            "fv_pe_fetched_at": "2026-12-04T07:01:07.951Z",
             "fv_pe_source_url": "https://groww.in/stocks/the-india-cements-ltd",
-            "pts_mom_1y": 3,
-            "pts_mom_3m": 1,
-            "pts_mom_1m": 0.9,
+            "pts_mom_1y": 2.2,
+            "pts_mom_3m": 0.7,
+            "pts_mom_1m": 0.7,
             "momentum_imputed": false,
             "pts_overlay": 0,
             "overlay_reasons": [],
@@ -1263,12 +1152,12 @@
         "sws_upcoming_earnings": {
           "v3_verdict": "STRONG",
           "composite_verdict": "STRONG",
-          "v3_score_100": 55,
+          "v3_score_100": 54.2,
           "snowflake_total": 15,
           "fair_value_inr": 347.5,
-          "current_price_inr": 316.25,
-          "upside_pct": 9.9,
-          "one_line": "P/E 80.2x · +9.9% to fair value · snow 15/30",
+          "current_price_inr": 305.35,
+          "upside_pct": 13.8,
+          "one_line": "P/E 77.3x · +13.8% to fair value · snow 15/30",
           "data_completeness_pct": 100,
           "counter_thesis": {
             "verdict_bias": "bullish",
@@ -1285,13 +1174,13 @@
             "scoring_version": "sws-v4.1-100pt-2026-07",
             "inputs_used": {
               "snowflake_total": 15,
-              "upside_pct": 9.881422924901186,
-              "returns_1y": -17.417417417417415,
-              "returns_3m": -11.858974358974361,
-              "returns_1m": -0.45640541391249245,
+              "upside_pct": 13.803831668577034,
+              "returns_1y": -25.912895790367575,
+              "returns_3m": -15.765517241379303,
+              "returns_1m": -3.0788763688303407,
               "risks_count": 0,
               "surveillance": null,
-              "market_cap_inr": 98110000000
+              "market_cap_inr": 94630000000
             },
             "imputations": {
               "fv_imputed": false,
@@ -1305,24 +1194,24 @@
         "llm_signal": {
           "bias": "lean_miss",
           "confidence_delta_pct": -2,
-          "top_reason": "Consensus EPS estimates for FY27 fell significantly by 21% alongside lowered revenue and target price reductions by analysts.",
-          "top_risk": "Thinner profit margins and lowered growth expectations keeping execution risk high despite improving bottom-line year-on-year.",
+          "top_reason": "Consensus EPS estimates for FY27 fell significantly by 21% alongside thinning profit margins and lowered analyst fair values.",
+          "top_risk": "Persistent margin pressure despite accelerating top-line growth could lead to further earnings disappointments.",
           "classifier_provider": "gemini",
           "model_id": "gemini-2.5-flash",
           "signal_version": "earnings-llm-v2-2026-05",
-          "generated_at": "2026-12-03T00:07:06.599Z"
+          "generated_at": "2026-12-04T10:06:22.671Z"
         }
       },
       "prediction": {
         "verdict": "INLINE",
         "confidence_pct": 56,
-        "score_100": 45.4,
+        "score_100": 45.9,
         "score_breakdown": {
           "v3_future_past": 9,
-          "v3_valuation": -4.3,
+          "v3_valuation": -3.6,
           "v3_overlay": 0,
           "runup": 0,
-          "sector_momentum": 0.7,
+          "sector_momentum": 0.5,
           "trajectory": 0,
           "last_quarter_echo": -4,
           "announcements": 0,
@@ -1332,9 +1221,9 @@
           "missing_data_components": [
             "announcements"
           ],
-          "raw_sum": -4.6,
+          "raw_sum": -4.1,
           "sws_quality": 9,
-          "fv_upside": -4.3,
+          "fv_upside": -3.6,
           "threshold_version": "v3-2026-05",
           "threshold_source": "empirical",
           "miss_cut": 34,
@@ -1342,7 +1231,7 @@
         },
         "reasons_top": [
           "missing-data caution: announcements unavailable (-2 pts, HIGH)",
-          "sector Materials +1.4% over 1M",
+          "sector Materials +1.1% over 1M",
           "no V4 risk flags"
         ],
         "reasons_against": [],
@@ -1353,11 +1242,6 @@
             "why": "V4 future 15/22 · past 13/16 (STRONG)"
           },
           {
-            "name": "v3_valuation",
-            "pts": -4.3,
-            "why": "V4 valuation: 2.8/12 FV-composite (rich → fade risk)"
-          },
-          {
             "name": "last_quarter_echo",
             "pts": -4,
             "why": "last quarter missed"
@@ -1365,7 +1249,12 @@
           {
             "name": "llm_signal",
             "pts": -4,
-            "why": "LLM (gemini): Consensus EPS estimates for FY27 fell significantly by 21% alongside lowered revenue and target price reductions by analysts."
+            "why": "LLM (gemini): Consensus EPS estimates for FY27 fell significantly by 21% alongside thinning profit margins and lowered analyst fair values."
+          },
+          {
+            "name": "v3_valuation",
+            "pts": -3.6,
+            "why": "V4 valuation: 3.3/12 FV-composite (rich → fade risk)"
           },
           {
             "name": "missing_data_penalty",
@@ -1374,8 +1263,8 @@
           },
           {
             "name": "sector_momentum",
-            "pts": 0.7,
-            "why": "sector Materials +1.4% over 1M"
+            "pts": 0.5,
+            "why": "sector Materials +1.1% over 1M"
           },
           {
             "name": "v3_overlay",
@@ -1407,28 +1296,28 @@
       },
       "price_band": {
         "anchored": true,
-        "basis": "anchored ₹316.25 · vol≈2.5% · conf×0.6",
-        "current_price_inr": 316.25,
+        "basis": "anchored ₹305.35 · vol≈2.5% · conf×0.6",
+        "current_price_inr": 305.35,
         "bull": {
           "pct": 1.6,
-          "price_inr": 321.31
+          "price_inr": 310.24
         },
         "base": {
           "pct": 0,
-          "price_inr": 316.25
+          "price_inr": 305.35
         },
         "bear": {
           "pct": -1.6,
-          "price_inr": 311.19
+          "price_inr": 300.46
         },
         "version": "earnings-bands-v1-2026-05"
       },
       "rationale": {
-        "headline": "INLINE expected (56% conf) — INDIACEM Q3 FY27 in 44d.",
+        "headline": "INLINE expected (56% conf) — INDIACEM Q3 FY27 in 43d.",
         "paragraphs": [
-          "INDIACEM reports Q3 FY27 in 44d. Our model expects the result to land INLINE, with 56% confidence (V1 cap is 65% — see methodology). Strongest input: missing-data caution: announcements unavailable (-2 pts, HIGH); reinforced by sector Materials +1.4% over 1M.",
-          "Component breakdown (45/100 composite): pulling toward INLINE: missing-data caution: announcements unavailable (-2 pts, HIGH); sector Materials +1.4% over 1M; no V4 risk flags. No strong opposing signal — INLINE reflects balanced inputs, not absent ones. Sector Materials momentum acts as the prevailing tide; treat any single-stock thesis as conditional on it not flipping mid-week.",
-          "1-day post-result band: Bull ₹321.31 (+1.6%) · Base ₹316.25 · Bear ₹311.19 (-1.6%). Magnitudes are confidence-scaled and capped at ±15%. Earnings are binary events — size positions to survive a Bear-case print, not to maximise the Bull case."
+          "INDIACEM reports Q3 FY27 in 43d. Our model expects the result to land INLINE, with 56% confidence (V1 cap is 65% — see methodology). Strongest input: missing-data caution: announcements unavailable (-2 pts, HIGH); reinforced by sector Materials +1.1% over 1M.",
+          "Component breakdown (46/100 composite): pulling toward INLINE: missing-data caution: announcements unavailable (-2 pts, HIGH); sector Materials +1.1% over 1M; no V4 risk flags. No strong opposing signal — INLINE reflects balanced inputs, not absent ones. Sector Materials momentum acts as the prevailing tide; treat any single-stock thesis as conditional on it not flipping mid-week.",
+          "1-day post-result band: Bull ₹310.24 (+1.6%) · Base ₹305.35 · Bear ₹300.46 (-1.6%). Magnitudes are confidence-scaled and capped at ±15%. Earnings are binary events — size positions to survive a Bear-case print, not to maximise the Bull case."
         ],
         "falsification_triggers": [
           "next quarterly result misses estimates",
@@ -1534,7 +1423,7 @@
       "symbol": "ULTRACEMCO",
       "company": "UltraTech Cement Limited",
       "event_iso_date": "2027-01-18",
-      "days_until": 46,
+      "days_until": 45,
       "fiscal_quarter": "Q3 FY27",
       "fiscal_quarter_meta": {
         "quarter": "Q3",
@@ -1561,26 +1450,26 @@
           "sector_volatility_known": false
         },
         "sector": "Materials",
-        "market_cap_inr": 3669930000000,
+        "market_cap_inr": 3581190000000,
         "market_cap_band": null,
         "snowflake_total": 16,
         "multiples": {
-          "pe": 41.54,
-          "pb": 4.99,
+          "pe": 40.54,
+          "pb": 4.87,
           "ps": 0,
           "ev_ebitda": 0
         },
-        "upside_pct": 10.03,
+        "upside_pct": 11.63,
         "momentum": {
-          "ret_1m_pct": 8.9,
-          "ret_3m_pct": 9.98,
-          "ret_6m_pct": 13.64,
-          "ret_1y_pct": 6.29,
-          "sector_avg_1m_pct": 1.37,
-          "sector_sample_size": 996,
+          "ret_1m_pct": 4.47,
+          "ret_3m_pct": 7.14,
+          "ret_6m_pct": 12.01,
+          "ret_1y_pct": 5.3,
+          "sector_avg_1m_pct": 1.08,
+          "sector_sample_size": 994,
           "sector_volatility_1m_pct": null,
           "pre_runup_signal": "smooth",
-          "runup_vs_sector_pct": 7.53
+          "runup_vs_sector_pct": 3.39
         },
         "trajectory": {
           "latest_end": "2026-09-30",
@@ -1588,9 +1477,9 @@
           "revenue_yoy_pct": null
         },
         "picks_universe": {
-          "v4_score_100": 50.9,
+          "v4_score_100": 50.8,
           "v4_verdict": "STRONG",
-          "v3_score_100": 50.9,
+          "v3_score_100": 50.8,
           "v3_verdict": "STRONG",
           "composite_verdict": "STRONG",
           "categories": [
@@ -1598,7 +1487,7 @@
           ]
         },
         "v4": {
-          "v4_score_100": 50.9,
+          "v4_score_100": 50.8,
           "v4_verdict": "STRONG",
           "source": "upcoming",
           "breakdown": {
@@ -1606,7 +1495,7 @@
             "pts_future": 11,
             "pts_valuation": 3,
             "pts_past": 13.3,
-            "pts_fv_total": 4.8,
+            "pts_fv_total": 5.1,
             "fv_imputed": false,
             "fv_industry_imputed": false,
             "fv_industry_average_pts": null,
@@ -1618,22 +1507,22 @@
             "upside_display_basis": null,
             "fv_subsignals_present": 2,
             "fv_benchmark_used": true,
-            "pts_fv_upside_effective": 2.8,
+            "pts_fv_upside_effective": 3.1,
             "pts_fv_pe_effective": 2,
-            "fv_upside_relative_pts": 4.2,
-            "fv_upside_rz": -0.733,
-            "fv_pe_ratio": 1.097,
+            "fv_upside_relative_pts": 4.6,
+            "fv_upside_rz": -0.588,
+            "fv_pe_ratio": 1.085,
             "fv_pe_bucket": "inline",
             "fv_pe_source": "groww_refinitiv",
             "fv_pe_source_label": "Groww/Refinitiv",
             "fv_pe_industry_name": "Cement",
-            "fv_pe_company_pe": 41.54,
-            "fv_pe_industry_pe": 37.85,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
+            "fv_pe_company_pe": 40.54,
+            "fv_pe_industry_pe": 37.37,
+            "fv_pe_fetched_at": "2026-12-04T07:01:07.951Z",
             "fv_pe_source_url": "https://groww.in/stocks/ultratech-cement-ltd",
             "pts_mom_1y": 4.8,
-            "pts_mom_3m": 2.4,
-            "pts_mom_1m": 1.6,
+            "pts_mom_3m": 2.3,
+            "pts_mom_1m": 1.3,
             "momentum_imputed": false,
             "pts_overlay": 0,
             "overlay_reasons": [],
@@ -1641,7 +1530,7 @@
           }
         },
         "v3": {
-          "v3_score_100": 50.9,
+          "v3_score_100": 50.8,
           "v3_verdict": "STRONG",
           "source": "upcoming",
           "breakdown": {
@@ -1649,7 +1538,7 @@
             "pts_future": 11,
             "pts_valuation": 3,
             "pts_past": 13.3,
-            "pts_fv_total": 4.8,
+            "pts_fv_total": 5.1,
             "fv_imputed": false,
             "fv_industry_imputed": false,
             "fv_industry_average_pts": null,
@@ -1661,22 +1550,22 @@
             "upside_display_basis": null,
             "fv_subsignals_present": 2,
             "fv_benchmark_used": true,
-            "pts_fv_upside_effective": 2.8,
+            "pts_fv_upside_effective": 3.1,
             "pts_fv_pe_effective": 2,
-            "fv_upside_relative_pts": 4.2,
-            "fv_upside_rz": -0.733,
-            "fv_pe_ratio": 1.097,
+            "fv_upside_relative_pts": 4.6,
+            "fv_upside_rz": -0.588,
+            "fv_pe_ratio": 1.085,
             "fv_pe_bucket": "inline",
             "fv_pe_source": "groww_refinitiv",
             "fv_pe_source_label": "Groww/Refinitiv",
             "fv_pe_industry_name": "Cement",
-            "fv_pe_company_pe": 41.54,
-            "fv_pe_industry_pe": 37.85,
-            "fv_pe_fetched_at": "2026-12-02T22:40:14.091Z",
+            "fv_pe_company_pe": 40.54,
+            "fv_pe_industry_pe": 37.37,
+            "fv_pe_fetched_at": "2026-12-04T07:01:07.951Z",
             "fv_pe_source_url": "https://groww.in/stocks/ultratech-cement-ltd",
             "pts_mom_1y": 4.8,
-            "pts_mom_3m": 2.4,
-            "pts_mom_1m": 1.6,
+            "pts_mom_3m": 2.3,
+            "pts_mom_1m": 1.3,
             "momentum_imputed": false,
             "pts_overlay": 0,
             "overlay_reasons": [],
@@ -1694,12 +1583,12 @@
         "sws_upcoming_earnings": {
           "v3_verdict": "STRONG",
           "composite_verdict": "STRONG",
-          "v3_score_100": 50.9,
+          "v3_score_100": 50.8,
           "snowflake_total": 16,
           "fair_value_inr": 13644.27778,
-          "current_price_inr": 12400,
-          "upside_pct": 10,
-          "one_line": "P/E 41.5x · +10.0% to fair value · 1.9% div · snow 16/30",
+          "current_price_inr": 12223,
+          "upside_pct": 11.6,
+          "one_line": "P/E 40.5x · +11.6% to fair value · 2.0% div · snow 16/30",
           "data_completeness_pct": 100,
           "counter_thesis": {
             "verdict_bias": "bullish",
@@ -1716,13 +1605,13 @@
             "scoring_version": "sws-v4.1-100pt-2026-07",
             "inputs_used": {
               "snowflake_total": 16,
-              "upside_pct": 10.034498225806454,
-              "returns_1y": 6.291788102177268,
-              "returns_3m": 9.977827050997783,
-              "returns_1m": 8.896109598665145,
+              "upside_pct": 11.627896424772972,
+              "returns_1y": 5.298070296347347,
+              "returns_3m": 7.144109396914446,
+              "returns_1m": 4.47008547008547,
               "risks_count": 0,
               "surveillance": null,
-              "market_cap_inr": 3669930000000
+              "market_cap_inr": 3581190000000
             },
             "imputations": {
               "fv_imputed": false,
@@ -1736,24 +1625,24 @@
         "llm_signal": {
           "bias": "neutral",
           "confidence_delta_pct": 0,
-          "top_reason": "Mixed prior quarter where revenues beat expectations but EPS lagged, with long-term capacity expansion and cost efficiencies in progress.",
-          "top_risk": "Margin pressures and potential bottom-line misses relative to consensus expectations despite healthy revenue growth.",
+          "top_reason": "Mixed prior quarter where revenue beat estimates but EPS missed, though structural tailwinds from capacity and cost cuts remain.",
+          "top_risk": "Execution risks in sustaining margin expansion amidst competitive cement pricing and integration costs.",
           "classifier_provider": "gemini",
           "model_id": "gemini-2.5-flash",
           "signal_version": "earnings-llm-v2-2026-05",
-          "generated_at": "2026-12-03T00:07:06.599Z"
+          "generated_at": "2026-12-04T10:06:22.671Z"
         }
       },
       "prediction": {
         "verdict": "BEAT",
         "confidence_pct": 50,
-        "score_100": 56.1,
+        "score_100": 56.3,
         "score_breakdown": {
           "v3_future_past": 5,
-          "v3_valuation": -1.6,
+          "v3_valuation": -1.2,
           "v3_overlay": 0,
           "runup": 8,
-          "sector_momentum": 0.7,
+          "sector_momentum": 0.5,
           "trajectory": 0,
           "last_quarter_echo": -4,
           "announcements": 0,
@@ -1763,29 +1652,29 @@
           "missing_data_components": [
             "announcements"
           ],
-          "raw_sum": 6.1,
+          "raw_sum": 6.3,
           "sws_quality": 5,
-          "fv_upside": -1.6,
+          "fv_upside": -1.2,
           "threshold_version": "v3-2026-05",
           "threshold_source": "empirical",
           "miss_cut": 34,
           "beat_cut": 56
         },
         "reasons_top": [
-          "smooth runup (+7.5% vs sector — informed flow)",
+          "smooth runup (+3.4% vs sector — informed flow)",
           "V4 future 11/22 · past 13/16 (STRONG)",
-          "sector Materials +1.4% over 1M"
+          "sector Materials +1.1% over 1M"
         ],
         "reasons_against": [
           "last quarter missed",
           "missing-data caution: announcements unavailable (-2 pts, HIGH)",
-          "V4 valuation: 4.8/12 FV-composite (rich → fade risk)"
+          "V4 valuation: 5.1/12 FV-composite (rich → fade risk)"
         ],
         "components_by_impact": [
           {
             "name": "runup",
             "pts": 8,
-            "why": "smooth runup (+7.5% vs sector — informed flow)"
+            "why": "smooth runup (+3.4% vs sector — informed flow)"
           },
           {
             "name": "v3_future_past",
@@ -1804,13 +1693,13 @@
           },
           {
             "name": "v3_valuation",
-            "pts": -1.6,
-            "why": "V4 valuation: 4.8/12 FV-composite (rich → fade risk)"
+            "pts": -1.2,
+            "why": "V4 valuation: 5.1/12 FV-composite (rich → fade risk)"
           },
           {
             "name": "sector_momentum",
-            "pts": 0.7,
-            "why": "sector Materials +1.4% over 1M"
+            "pts": 0.5,
+            "why": "sector Materials +1.1% over 1M"
           },
           {
             "name": "v3_overlay",
@@ -1842,28 +1731,28 @@
       },
       "price_band": {
         "anchored": true,
-        "basis": "anchored ₹12400 · vol≈4.5% · conf×0.4",
-        "current_price_inr": 12400,
+        "basis": "anchored ₹12223 · vol≈2.5% · conf×0.4",
+        "current_price_inr": 12223,
         "bull": {
-          "pct": 2.5,
-          "price_inr": 12715.02
+          "pct": 1.8,
+          "price_inr": 12441.31
         },
         "base": {
           "pct": 0.8,
-          "price_inr": 12494.3
+          "price_inr": 12319.08
         },
         "bear": {
-          "pct": -1,
-          "price_inr": 12273.58
+          "pct": -0.2,
+          "price_inr": 12196.85
         },
         "version": "earnings-bands-v1-2026-05"
       },
       "rationale": {
-        "headline": "BEAT expected (50% conf) — ULTRACEMCO Q3 FY27 in 46d.",
+        "headline": "BEAT expected (50% conf) — ULTRACEMCO Q3 FY27 in 45d.",
         "paragraphs": [
-          "ULTRACEMCO reports Q3 FY27 in 46d. Our model expects the result to BEAT, with 50% confidence (V1 cap is 65% — see methodology). Strongest input: smooth runup (+7.5% vs sector — informed flow); reinforced by V4 future 11/22 · past 13/16 (STRONG).",
-          "Component breakdown (56/100 composite): pulling toward BEAT: smooth runup (+7.5% vs sector — informed flow); V4 future 11/22 · past 13/16 (STRONG); sector Materials +1.4% over 1M. Opposing signal: last quarter missed. Sector Materials momentum acts as the prevailing tide; treat any single-stock thesis as conditional on it not flipping mid-week.",
-          "1-day post-result band: Bull ₹12715.02 (+2.5%) · Base ₹12494.3 · Bear ₹12273.58 (-1%). Magnitudes are confidence-scaled and capped at ±15%. Earnings are binary events — size positions to survive a Bear-case print, not to maximise the Bull case."
+          "ULTRACEMCO reports Q3 FY27 in 45d. Our model expects the result to BEAT, with 50% confidence (V1 cap is 65% — see methodology). Strongest input: smooth runup (+3.4% vs sector — informed flow); reinforced by V4 future 11/22 · past 13/16 (STRONG).",
+          "Component breakdown (56/100 composite): pulling toward BEAT: smooth runup (+3.4% vs sector — informed flow); V4 future 11/22 · past 13/16 (STRONG); sector Materials +1.1% over 1M. Opposing signal: last quarter missed. Sector Materials momentum acts as the prevailing tide; treat any single-stock thesis as conditional on it not flipping mid-week.",
+          "1-day post-result band: Bull ₹12441.31 (+1.8%) · Base ₹12319.08 · Bear ₹12196.85 (-0.2%). Magnitudes are confidence-scaled and capped at ±15%. Earnings are binary events — size positions to survive a Bear-case print, not to maximise the Bull case."
         ],
         "falsification_triggers": [
           "next quarterly result misses estimates",
@@ -1969,11 +1858,30 @@
   ],
   "recent_results": [
     {
+      "symbol": "JKSHAH",
+      "company": null,
+      "fiscal_quarter": "Q2 FY27",
+      "event_iso_date": "2026-12-03",
+      "days_until": -1,
+      "sector": null,
+      "predicted_verdict": "INSUFFICIENT_DATA",
+      "confidence_pct": null,
+      "score_100": null,
+      "actual_verdict": null,
+      "actual_t1_close_inr": null,
+      "actual_t1_open_gap_pct": null,
+      "actual_source": null,
+      "actual_evidence": null,
+      "actual_resolved_at": null,
+      "actual_status": "PENDING",
+      "prediction_accuracy": "pending"
+    },
+    {
       "symbol": "BRNL",
       "company": "Bharat Road Network Limited",
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-28",
-      "days_until": -5,
+      "days_until": -6,
       "sector": "Capital Goods",
       "predicted_verdict": "MISS",
       "confidence_pct": 65,
@@ -1992,7 +1900,7 @@
       "company": "Setco Automotive",
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-27",
-      "days_until": -6,
+      "days_until": -7,
       "sector": "Automobiles",
       "predicted_verdict": "INLINE",
       "confidence_pct": 53,
@@ -2011,7 +1919,7 @@
       "company": "Siemens Energy India",
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-25",
-      "days_until": -8,
+      "days_until": -9,
       "sector": "Capital Goods",
       "predicted_verdict": "BEAT",
       "confidence_pct": 64,
@@ -2030,7 +1938,7 @@
       "company": "Simbhaoli Sugars",
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-25",
-      "days_until": -8,
+      "days_until": -9,
       "sector": "Food, Beverage & Tobacco",
       "predicted_verdict": "MISS",
       "confidence_pct": 64,
@@ -2049,7 +1957,7 @@
       "company": "Heads UP Ventures Limited",
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-24",
-      "days_until": -9,
+      "days_until": -10,
       "sector": "Retail",
       "predicted_verdict": "MISS",
       "confidence_pct": 65,
@@ -2068,7 +1976,7 @@
       "company": "Lexus Granito (India)",
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-24",
-      "days_until": -9,
+      "days_until": -10,
       "sector": "Capital Goods",
       "predicted_verdict": "MISS",
       "confidence_pct": 51,
@@ -2087,7 +1995,7 @@
       "company": null,
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-24",
-      "days_until": -9,
+      "days_until": -10,
       "sector": "Consumer Durables",
       "predicted_verdict": "INLINE",
       "confidence_pct": 57,
@@ -2106,7 +2014,7 @@
       "company": "Setco Automotive",
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-24",
-      "days_until": -9,
+      "days_until": -10,
       "sector": "Automobiles",
       "predicted_verdict": "INLINE",
       "confidence_pct": 53,
@@ -2125,7 +2033,7 @@
       "company": null,
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-23",
-      "days_until": -10,
+      "days_until": -11,
       "sector": null,
       "predicted_verdict": "INSUFFICIENT_DATA",
       "confidence_pct": null,
@@ -2144,7 +2052,7 @@
       "company": null,
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-23",
-      "days_until": -10,
+      "days_until": -11,
       "sector": null,
       "predicted_verdict": "INSUFFICIENT_DATA",
       "confidence_pct": null,
@@ -2163,7 +2071,7 @@
       "company": null,
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-20",
-      "days_until": -13,
+      "days_until": -14,
       "sector": "Software",
       "predicted_verdict": "INLINE",
       "confidence_pct": 54,
@@ -2182,49 +2090,11 @@
       "company": null,
       "fiscal_quarter": "Q2 FY27",
       "event_iso_date": "2026-11-20",
-      "days_until": -13,
+      "days_until": -14,
       "sector": null,
       "predicted_verdict": "INSUFFICIENT_DATA",
       "confidence_pct": null,
       "score_100": null,
-      "actual_verdict": null,
-      "actual_t1_close_inr": null,
-      "actual_t1_open_gap_pct": null,
-      "actual_source": null,
-      "actual_evidence": null,
-      "actual_resolved_at": null,
-      "actual_status": "PENDING",
-      "prediction_accuracy": "pending"
-    },
-    {
-      "symbol": "ANTGRAPHIC",
-      "company": "Antarctica Limited",
-      "fiscal_quarter": "Q2 FY27",
-      "event_iso_date": "2026-11-19",
-      "days_until": -14,
-      "sector": "Food, Beverage & Tobacco",
-      "predicted_verdict": "MISS",
-      "confidence_pct": 63,
-      "score_100": 21.1,
-      "actual_verdict": null,
-      "actual_t1_close_inr": null,
-      "actual_t1_open_gap_pct": null,
-      "actual_source": null,
-      "actual_evidence": null,
-      "actual_resolved_at": null,
-      "actual_status": "PENDING",
-      "prediction_accuracy": "pending"
-    },
-    {
-      "symbol": "MUTHOOTMF",
-      "company": "Muthoot Microfin Limited",
-      "fiscal_quarter": "Q2 FY27",
-      "event_iso_date": "2026-11-19",
-      "days_until": -14,
-      "sector": "Diversified Financials",
-      "predicted_verdict": "BEAT",
-      "confidence_pct": 58,
-      "score_100": 64.1,
       "actual_verdict": null,
       "actual_t1_close_inr": null,
       "actual_t1_open_gap_pct": null,
