@@ -1,16 +1,16 @@
 {
-  "run_id": "2026-12-02T23-06-53-156Z",
-  "generated_at": "2026-12-03T00:11:47.161Z",
+  "run_id": "2026-12-04T07-34-09-459Z",
+  "generated_at": "2026-12-04T10:10:48.469Z",
   "verdict": "WARN",
   "block_count": 0,
-  "warn_count": 5,
-  "pass_count": 52,
+  "warn_count": 6,
+  "pass_count": 51,
   "total_checks": 57,
-  "summary_line": "verdict=WARN · scored=6433 · top30=30 · warns=5",
+  "summary_line": "verdict=WARN · scored=6433 · top30=30 · warns=6",
   "layers": {
     "L1_run_integrity": {
-      "pass": 19,
-      "warn": 2,
+      "pass": 18,
+      "warn": 3,
       "block": 0,
       "checks": [
         {
@@ -62,9 +62,9 @@
           "layer": "L1_run_integrity",
           "name": "duration_within_bounds",
           "severity": "WARN",
-          "ok": true,
+          "ok": false,
           "detail": {
-            "duration_seconds": 13180,
+            "duration_seconds": 43235,
             "max": 21600
           }
         },
@@ -81,7 +81,7 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "news_populated_count": 6210,
+            "news_populated_count": 6202,
             "threshold": 1000
           }
         },
@@ -91,7 +91,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "news_populated_count": 6210,
+            "news_populated_count": 6202,
             "threshold": 1500
           }
         },
@@ -101,8 +101,8 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "rewards_populated_count": 5385,
-            "risks_populated_count": 6054,
+            "rewards_populated_count": 5381,
+            "risks_populated_count": 6051,
             "threshold": 1000
           }
         },
@@ -112,7 +112,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "rewards_populated_count": 5385,
+            "rewards_populated_count": 5381,
             "threshold": 4500
           }
         },
@@ -122,7 +122,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "risks_populated_count": 6054,
+            "risks_populated_count": 6051,
             "threshold": 500
           }
         },
@@ -132,7 +132,7 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "age_hours": 1.21,
+            "age_hours": 2.72,
             "threshold": 20
           }
         },
@@ -142,9 +142,9 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "picks_scanned_at": "2026-12-02T22:57:51.141Z",
-            "lr_started_at": "2026-12-02T19:00:30.000Z",
-            "lr_finished_at": "2026-12-02T23:06:53.156Z",
+            "picks_scanned_at": "2026-12-04T07:26:06.648Z",
+            "lr_started_at": "2026-12-03T19:00:30.000Z",
+            "lr_finished_at": "2026-12-04T07:34:09.459Z",
             "drift_outside_run_seconds": 0,
             "slack_seconds": 60
           }
@@ -207,11 +207,11 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "count": 5,
+            "count": 4,
             "threshold": 25,
             "nse_calendar_event_count": 5,
-            "nse_calendar_raw_event_count": 24,
-            "nse_calendar_fetched_at": "2026-12-02T22:40:13.025Z",
+            "nse_calendar_raw_event_count": 23,
+            "nse_calendar_fetched_at": "2026-12-04T07:01:07.310Z",
             "nse_calendar_window_days": 60,
             "severity_reason": "NSE 60-day Financial Results calendar is itself below the fixed threshold"
           }
@@ -222,7 +222,7 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "count": 5,
+            "count": 4,
             "threshold": 50
           }
         }
@@ -246,13 +246,13 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "coverage_pct": 84.78,
+            "coverage_pct": 84.82,
             "warn_at": 85,
-            "usable_count": 4803,
+            "usable_count": 4805,
             "target_count": 5665,
-            "pe_coverage_pct": 64.31,
-            "fetched_at": "2026-12-02T22:40:14.091Z",
-            "age_days": 0.06
+            "pe_coverage_pct": 64.36,
+            "fetched_at": "2026-12-04T07:01:07.951Z",
+            "age_days": 0.13
           }
         },
         {
@@ -261,14 +261,14 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "coverage_pct": 84.78,
+            "coverage_pct": 84.82,
             "block_at": 70,
             "stale_grace_days": 3,
             "stale_fallback_usable": true,
-            "usable_count": 4803,
+            "usable_count": 4805,
             "target_count": 5665,
-            "fetched_at": "2026-12-02T22:40:14.091Z",
-            "age_days": 0.06
+            "fetched_at": "2026-12-04T07:01:07.951Z",
+            "age_days": 0.13
           }
         },
         {
@@ -277,7 +277,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "age_days": 0.06,
+            "age_days": 0.13,
             "stale_grace_days": 3
           }
         },
@@ -294,12 +294,12 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "coverage_pct": 64.31,
+            "coverage_pct": 64.36,
             "warn_at": 85,
-            "usable_count": 3643,
+            "usable_count": 3646,
             "target_count": 5665,
-            "fetched_at": "2026-12-02T22:40:14.091Z",
-            "age_days": 0.06
+            "fetched_at": "2026-12-04T07:01:07.951Z",
+            "age_days": 0.13
           }
         },
         {
@@ -308,14 +308,14 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "coverage_pct": 64.31,
+            "coverage_pct": 64.36,
             "block_at": 70,
             "stale_grace_days": 21,
             "stale_fallback_usable": true,
-            "usable_count": 3643,
+            "usable_count": 3646,
             "target_count": 5665,
-            "fetched_at": "2026-12-02T22:40:14.091Z",
-            "age_days": 0.06
+            "fetched_at": "2026-12-04T07:01:07.951Z",
+            "age_days": 0.13
           }
         },
         {
@@ -324,7 +324,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "age_days": 0.06,
+            "age_days": 0.13,
             "stale_grace_days": 21
           }
         },
@@ -364,9 +364,9 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "fresh_pct": 99.08,
+            "fresh_pct": 98.57,
             "threshold": 85,
-            "fresh_count": 5613,
+            "fresh_count": 5584,
             "total": 5665,
             "scope": "universe_members",
             "orphans_excluded": 768
@@ -378,9 +378,9 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "fresh_pct": 99.08,
+            "fresh_pct": 98.57,
             "threshold": 95,
-            "fresh_count": 5613,
+            "fresh_count": 5584,
             "total": 5665,
             "scope": "universe_members",
             "orphans_excluded": 768
@@ -392,7 +392,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "stale_pct": 0.92,
+            "stale_pct": 0.95,
             "warn_at": 5,
             "sample": [
               "500143",
@@ -494,17 +494,17 @@
               {
                 "ticker": "ALEMBICLTD",
                 "field": "upside_pct",
-                "value": 566.3
+                "value": 585.5
               },
               {
                 "ticker": "GFLLIMITED",
                 "field": "upside_pct",
-                "value": 5597.3
+                "value": 5443.4
               },
               {
                 "ticker": "SPARC",
                 "field": "upside_pct",
-                "value": 985.4
+                "value": 994.4
               },
               {
                 "ticker": "509910",
@@ -549,14 +549,14 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "current_count": 1021,
+            "current_count": 1019,
             "current_total": 5675,
             "current_pct": 18,
-            "baseline_count": 1019,
-            "baseline_total": 5670,
+            "baseline_count": 1021,
+            "baseline_total": 5675,
             "baseline_pct": 18,
             "max_drop_pct": 20,
-            "floor": 815
+            "floor": 816
           }
         },
         {
@@ -666,13 +666,13 @@
             "stats": {
               "source": "loose",
               "raw_files": 6320,
-              "raw_with_price": 6264,
+              "raw_with_price": 6257,
               "deep_files": 6433,
               "raw_newer_than_deep": 0,
-              "raw_deep_checked": 6264,
-              "picks_cards_checked": 2226,
-              "raw_latest_fetched_at": "2026-12-02T22:40:06.960Z",
-              "raw_latest_price_as_of": "2026-12-02T00:00:00.000Z"
+              "raw_deep_checked": 6257,
+              "picks_cards_checked": 2229,
+              "raw_latest_fetched_at": "2026-12-04T07:01:00.346Z",
+              "raw_latest_price_as_of": "2026-12-03T00:00:00.000Z"
             },
             "sample": [],
             "finding_count": 0
@@ -691,9 +691,9 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "groq": "auth_error",
-            "gemini": "ok",
-            "classifierProvider": "gemini"
+            "groq": "ok",
+            "gemini": "not_configured",
+            "classifierProvider": "groq"
           }
         }
       ]
@@ -715,11 +715,11 @@
             "abs_floor": 10,
             "baseline_evidence_sectors_90d": 17,
             "floor": 9,
-            "tailwind_3_12m": 14,
-            "baseline_tailwind_3_12m": 13,
-            "total_entries": 17873,
-            "baseline_total_entries": 17909,
-            "generated_at": "2026-12-02T22:57:26.062Z"
+            "tailwind_3_12m": 15,
+            "baseline_tailwind_3_12m": 14,
+            "total_entries": 18026,
+            "baseline_total_entries": 17873,
+            "generated_at": "2026-12-04T07:25:48.754Z"
           }
         },
         {
@@ -731,9 +731,9 @@
             "served": 100,
             "baseline_served": 100,
             "floor": 25,
-            "future_growth_candidate_count": 288,
-            "baseline_future_growth_candidate_count": 279,
-            "base_eligible_count": 335,
+            "future_growth_candidate_count": 314,
+            "baseline_future_growth_candidate_count": 288,
+            "base_eligible_count": 329,
             "audit_reason": "ok",
             "evidence_sectors_90d": 17,
             "baseline_evidence_sectors_90d": 17
@@ -745,9 +745,9 @@
   "inputs": {
     "scored_count": 6433,
     "universe_size": 6433,
-    "started_at": "2026-12-02T19:00:30.000Z",
-    "finished_at": "2026-12-02T23:06:53.156Z",
-    "picks_scanned_at": "2026-12-02T22:57:51.141Z",
+    "started_at": "2026-12-03T19:00:30.000Z",
+    "finished_at": "2026-12-04T07:34:09.459Z",
+    "picks_scanned_at": "2026-12-04T07:26:06.648Z",
     "pipeline_status": "success"
   }
 }
