@@ -1,6 +1,6 @@
 {
   "schema_version": "earnings-health-v1",
-  "generated_at": "2026-12-04T10:08:55.233Z",
+  "generated_at": "2026-12-14T08:21:06.590Z",
   "resolved": {
     "count": 1699,
     "delta_vs_prior": 0,
@@ -8,17 +8,17 @@
   },
   "llm_providers": {
     "groq": 0,
-    "gemini": 2,
-    "heuristic": 2,
-    "none": 1,
-    "total": 5
+    "gemini": 3,
+    "heuristic": 0,
+    "none": 0,
+    "total": 3
   },
   "llm_offline": false,
   "llm_heuristic_share_pct": 0,
   "llm_stats": {
-    "total": 5,
-    "classified": 4,
-    "cache_hits": 2,
+    "total": 3,
+    "classified": 3,
+    "cache_hits": 0,
     "llm_calls": 1,
     "heuristic": 0,
     "heuristic_cache_invalidations": 0,
@@ -31,7 +31,7 @@
   "cap_lift_gate": {
     "state": false,
     "enough_data_to_lift_cap": false,
-    "days_in_current_state": 163,
+    "days_in_current_state": 164,
     "current_resolved": 0,
     "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1699 across all versions)",
     "detail": {
@@ -97,7 +97,7 @@
       "gate": {
         "state": false,
         "enough_data_to_lift_cap": false,
-        "days_in_current_state": 163,
+        "days_in_current_state": 164,
         "current_resolved": 0,
         "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1699 across all versions)",
         "detail": {
@@ -172,10 +172,10 @@
     }
   },
   "archive_schema": {
-    "earnings-history-v5": 144
+    "earnings-history-v5": 145
   },
   "predictor_versions": {
-    "earnings-predict-v3-2026-05": 5
+    "earnings-predict-v3-2026-05": 3
   },
   "restatements": {
     "count": 0,
@@ -189,35 +189,35 @@
   },
   "insufficient_data": {
     "count_total": 234,
-    "count_7d": 2,
-    "count_30d": 67,
-    "count_prior_30d": 45,
-    "trend_pct_30d_vs_prior": 48.9
+    "count_7d": 0,
+    "count_30d": 5,
+    "count_prior_30d": 95,
+    "trend_pct_30d_vs_prior": -94.7
   },
   "macro_regime": {
     "present": true,
-    "generated_at": "2026-12-03T18:30:30.317Z",
-    "age_hours": 16,
+    "generated_at": "2026-12-13T07:08:26.110Z",
+    "age_hours": 25,
     "classifier_provider": "groq",
-    "regime": "CALM",
-    "stale": false,
-    "alert": null
+    "regime": "OIL_SHOCK",
+    "stale": true,
+    "alert": "Macro regime is 25h old (threshold 18h) — com.starbhai.macro-only cron is unhealthy; check data/macroRegime-refresh.log"
   },
   "picks_snapshot_fv_drift": {
     "pipeline": null,
     "runtime_24h": null,
     "alert": null
   },
-  "history_files": 144,
+  "history_files": 145,
   "hit_rate_summary": {
     "schema_version": "hit-rate-summary-v1",
-    "generated_at": "2026-12-04T10:08:56.018Z",
+    "generated_at": "2026-12-14T08:21:07.347Z",
     "resolved_count": 1576,
-    "unresolved_count": 4948,
+    "unresolved_count": 4949,
     "strict": {
       "hit_rate_pct": 39.7,
-      "ci_low_pct": 37.2,
-      "ci_high_pct": 41.9,
+      "ci_low_pct": 37.1,
+      "ci_high_pct": 42,
       "sample_size": 1576
     },
     "lenient": {
@@ -228,8 +228,8 @@
     },
     "catastrophic": {
       "rate_pct": 22.6,
-      "ci_low_pct": 20.7,
-      "ci_high_pct": 24.8,
+      "ci_low_pct": 20.6,
+      "ci_high_pct": 24.6,
       "sample_size": 1570
     },
     "rolling_30": {
@@ -241,7 +241,7 @@
     "catastrophic_alert_threshold_pct": 12
   },
   "alerts": [
-    "INSUFFICIENT_DATA predictions trending UP: 67 in last 30d vs 45 prior 30d (+48.9%) — predictor coverage may be degrading",
+    "Macro regime is 25h old (threshold 18h) — com.starbhai.macro-only cron is unhealthy; check data/macroRegime-refresh.log",
     "Catastrophic rate alert: rolling-30 23.3% (7/30) exceeds 12% threshold — Risk Lab promotion gate cannot clear"
   ],
   "healthy": false
