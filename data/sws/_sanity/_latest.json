@@ -1,6 +1,6 @@
 {
-  "run_id": "2026-12-04T07-34-09-459Z",
-  "generated_at": "2026-12-04T10:10:48.469Z",
+  "run_id": "2026-12-17T01-13-50-053Z",
+  "generated_at": "2026-12-17T02:08:58.571Z",
   "verdict": "WARN",
   "block_count": 0,
   "warn_count": 6,
@@ -9,8 +9,8 @@
   "summary_line": "verdict=WARN · scored=6433 · top30=30 · warns=6",
   "layers": {
     "L1_run_integrity": {
-      "pass": 18,
-      "warn": 3,
+      "pass": 19,
+      "warn": 2,
       "block": 0,
       "checks": [
         {
@@ -62,9 +62,9 @@
           "layer": "L1_run_integrity",
           "name": "duration_within_bounds",
           "severity": "WARN",
-          "ok": false,
+          "ok": true,
           "detail": {
-            "duration_seconds": 43235,
+            "duration_seconds": 21088,
             "max": 21600
           }
         },
@@ -81,7 +81,7 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "news_populated_count": 6202,
+            "news_populated_count": 6176,
             "threshold": 1000
           }
         },
@@ -91,7 +91,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "news_populated_count": 6202,
+            "news_populated_count": 6176,
             "threshold": 1500
           }
         },
@@ -101,8 +101,8 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "rewards_populated_count": 5381,
-            "risks_populated_count": 6051,
+            "rewards_populated_count": 5399,
+            "risks_populated_count": 6050,
             "threshold": 1000
           }
         },
@@ -112,7 +112,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "rewards_populated_count": 5381,
+            "rewards_populated_count": 5399,
             "threshold": 4500
           }
         },
@@ -122,7 +122,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "risks_populated_count": 6051,
+            "risks_populated_count": 6050,
             "threshold": 500
           }
         },
@@ -132,7 +132,7 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "age_hours": 2.72,
+            "age_hours": 1.02,
             "threshold": 20
           }
         },
@@ -142,9 +142,9 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "picks_scanned_at": "2026-12-04T07:26:06.648Z",
-            "lr_started_at": "2026-12-03T19:00:30.000Z",
-            "lr_finished_at": "2026-12-04T07:34:09.459Z",
+            "picks_scanned_at": "2026-12-17T01:06:54.506Z",
+            "lr_started_at": "2026-12-16T19:00:32.000Z",
+            "lr_finished_at": "2026-12-17T01:13:50.053Z",
             "drift_outside_run_seconds": 0,
             "slack_seconds": 60
           }
@@ -207,11 +207,11 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "count": 4,
+            "count": 7,
             "threshold": 25,
-            "nse_calendar_event_count": 5,
-            "nse_calendar_raw_event_count": 23,
-            "nse_calendar_fetched_at": "2026-12-04T07:01:07.310Z",
+            "nse_calendar_event_count": 9,
+            "nse_calendar_raw_event_count": 26,
+            "nse_calendar_fetched_at": "2026-12-17T00:52:03.366Z",
             "nse_calendar_window_days": 60,
             "severity_reason": "NSE 60-day Financial Results calendar is itself below the fixed threshold"
           }
@@ -222,15 +222,15 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "count": 4,
+            "count": 7,
             "threshold": 50
           }
         }
       ]
     },
     "L2_coverage_audit": {
-      "pass": 16,
-      "warn": 2,
+      "pass": 15,
+      "warn": 3,
       "block": 0,
       "checks": [
         {
@@ -246,13 +246,13 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "coverage_pct": 84.82,
+            "coverage_pct": 84.75,
             "warn_at": 85,
-            "usable_count": 4805,
-            "target_count": 5665,
-            "pe_coverage_pct": 64.36,
-            "fetched_at": "2026-12-04T07:01:07.951Z",
-            "age_days": 0.13
+            "usable_count": 4807,
+            "target_count": 5672,
+            "pe_coverage_pct": 64.23,
+            "fetched_at": "2026-12-17T00:52:04.100Z",
+            "age_days": 0.05
           }
         },
         {
@@ -261,14 +261,14 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "coverage_pct": 84.82,
+            "coverage_pct": 84.75,
             "block_at": 70,
             "stale_grace_days": 3,
             "stale_fallback_usable": true,
-            "usable_count": 4805,
-            "target_count": 5665,
-            "fetched_at": "2026-12-04T07:01:07.951Z",
-            "age_days": 0.13
+            "usable_count": 4807,
+            "target_count": 5672,
+            "fetched_at": "2026-12-17T00:52:04.100Z",
+            "age_days": 0.05
           }
         },
         {
@@ -277,7 +277,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "age_days": 0.13,
+            "age_days": 0.05,
             "stale_grace_days": 3
           }
         },
@@ -294,12 +294,12 @@
           "severity": "WARN",
           "ok": false,
           "detail": {
-            "coverage_pct": 64.36,
+            "coverage_pct": 64.23,
             "warn_at": 85,
-            "usable_count": 3646,
-            "target_count": 5665,
-            "fetched_at": "2026-12-04T07:01:07.951Z",
-            "age_days": 0.13
+            "usable_count": 3643,
+            "target_count": 5672,
+            "fetched_at": "2026-12-17T00:52:04.100Z",
+            "age_days": 0.05
           }
         },
         {
@@ -308,14 +308,14 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "coverage_pct": 64.36,
+            "coverage_pct": 64.23,
             "block_at": 70,
             "stale_grace_days": 21,
             "stale_fallback_usable": true,
-            "usable_count": 3646,
-            "target_count": 5665,
-            "fetched_at": "2026-12-04T07:01:07.951Z",
-            "age_days": 0.13
+            "usable_count": 3643,
+            "target_count": 5672,
+            "fetched_at": "2026-12-17T00:52:04.100Z",
+            "age_days": 0.05
           }
         },
         {
@@ -324,7 +324,7 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "age_days": 0.13,
+            "age_days": 0.05,
             "stale_grace_days": 21
           }
         },
@@ -342,8 +342,8 @@
           "ok": true,
           "detail": {
             "dupes_count": 0,
-            "universe_size": 5665,
-            "distinct_companies": 5665,
+            "universe_size": 5672,
+            "distinct_companies": 5672,
             "sample": []
           }
         },
@@ -351,11 +351,20 @@
           "layer": "L2_coverage_audit",
           "name": "coverage_within_tolerance",
           "severity": "WARN",
-          "ok": true,
+          "ok": false,
           "detail": {
-            "missing_count": 0,
+            "missing_count": 8,
             "tolerance": 5,
-            "sample": []
+            "sample": [
+              "AGOL",
+              "ENCUBE",
+              "FOODLINK",
+              "SHREESIDHI",
+              "TMCINDIA",
+              "TRAVELPLUS",
+              "BSE_531343",
+              "BSE_545052"
+            ]
           }
         },
         {
@@ -364,12 +373,12 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "fresh_pct": 98.57,
+            "fresh_pct": 98.75,
             "threshold": 85,
-            "fresh_count": 5584,
-            "total": 5665,
+            "fresh_count": 5593,
+            "total": 5664,
             "scope": "universe_members",
-            "orphans_excluded": 768
+            "orphans_excluded": 769
           }
         },
         {
@@ -378,12 +387,12 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "fresh_pct": 98.57,
+            "fresh_pct": 98.75,
             "threshold": 95,
-            "fresh_count": 5584,
-            "total": 5665,
+            "fresh_count": 5593,
+            "total": 5664,
             "scope": "universe_members",
-            "orphans_excluded": 768
+            "orphans_excluded": 769
           }
         },
         {
@@ -392,10 +401,11 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "stale_pct": 0.95,
+            "stale_pct": 1.25,
             "warn_at": 5,
             "sample": [
               "500143",
+              "504746",
               "507968",
               "511543",
               "511702",
@@ -403,8 +413,7 @@
               "512025",
               "512047",
               "512062",
-              "512345",
-              "512359"
+              "512345"
             ]
           }
         },
@@ -414,10 +423,10 @@
           "severity": "WARN",
           "ok": true,
           "detail": {
-            "orphan_count": 768,
+            "orphan_count": 769,
             "warn_at": 800,
             "deep_files": 6433,
-            "universe_size": 5665
+            "universe_size": 5672
           }
         },
         {
@@ -489,22 +498,22 @@
               {
                 "ticker": "524727",
                 "field": "upside_pct",
-                "value": 33779.1
+                "value": 32838
               },
               {
                 "ticker": "ALEMBICLTD",
                 "field": "upside_pct",
-                "value": 585.5
+                "value": 592.5
               },
               {
                 "ticker": "GFLLIMITED",
                 "field": "upside_pct",
-                "value": 5443.4
+                "value": 5166.3
               },
               {
                 "ticker": "SPARC",
                 "field": "upside_pct",
-                "value": 994.4
+                "value": 1028.8
               },
               {
                 "ticker": "509910",
@@ -549,14 +558,14 @@
           "severity": "BLOCK",
           "ok": true,
           "detail": {
-            "current_count": 1019,
+            "current_count": 1029,
             "current_total": 5675,
-            "current_pct": 18,
-            "baseline_count": 1021,
+            "current_pct": 18.1,
+            "baseline_count": 1019,
             "baseline_total": 5675,
             "baseline_pct": 18,
             "max_drop_pct": 20,
-            "floor": 816
+            "floor": 815
           }
         },
         {
@@ -670,9 +679,9 @@
               "deep_files": 6433,
               "raw_newer_than_deep": 0,
               "raw_deep_checked": 6257,
-              "picks_cards_checked": 2229,
-              "raw_latest_fetched_at": "2026-12-04T07:01:00.346Z",
-              "raw_latest_price_as_of": "2026-12-03T00:00:00.000Z"
+              "picks_cards_checked": 2218,
+              "raw_latest_fetched_at": "2026-12-17T00:51:54.916Z",
+              "raw_latest_price_as_of": "2026-12-16T00:00:00.000Z"
             },
             "sample": [],
             "finding_count": 0
@@ -715,11 +724,11 @@
             "abs_floor": 10,
             "baseline_evidence_sectors_90d": 17,
             "floor": 9,
-            "tailwind_3_12m": 15,
-            "baseline_tailwind_3_12m": 14,
-            "total_entries": 18026,
-            "baseline_total_entries": 17873,
-            "generated_at": "2026-12-04T07:25:48.754Z"
+            "tailwind_3_12m": 14,
+            "baseline_tailwind_3_12m": 15,
+            "total_entries": 17579,
+            "baseline_total_entries": 18026,
+            "generated_at": "2026-12-17T01:06:37.936Z"
           }
         },
         {
@@ -731,9 +740,9 @@
             "served": 100,
             "baseline_served": 100,
             "floor": 25,
-            "future_growth_candidate_count": 314,
-            "baseline_future_growth_candidate_count": 288,
-            "base_eligible_count": 329,
+            "future_growth_candidate_count": 356,
+            "baseline_future_growth_candidate_count": 314,
+            "base_eligible_count": 374,
             "audit_reason": "ok",
             "evidence_sectors_90d": 17,
             "baseline_evidence_sectors_90d": 17
@@ -745,9 +754,9 @@
   "inputs": {
     "scored_count": 6433,
     "universe_size": 6433,
-    "started_at": "2026-12-03T19:00:30.000Z",
-    "finished_at": "2026-12-04T07:34:09.459Z",
-    "picks_scanned_at": "2026-12-04T07:26:06.648Z",
+    "started_at": "2026-12-16T19:00:32.000Z",
+    "finished_at": "2026-12-17T01:13:50.053Z",
+    "picks_scanned_at": "2026-12-17T01:06:54.506Z",
     "pipeline_status": "success"
   }
 }
