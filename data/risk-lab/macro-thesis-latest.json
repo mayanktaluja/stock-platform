@@ -1,21 +1,21 @@
 {
   "schema_version": "macro-thesis-v1",
-  "generated_at": "2026-12-04T10:09:14.378Z",
+  "generated_at": "2026-12-17T02:07:51.272Z",
   "regime": {
-    "regime": "CALM",
-    "severity": 1,
+    "regime": "RATE_HIKE",
+    "severity": 3,
     "confidence": 0.78,
-    "label": "Calm",
-    "generated_at": "2026-12-03T18:30:30.317Z",
+    "label": "Rate Hike",
+    "generated_at": "2026-12-16T16:30:26.616Z",
     "days_in_state": 0,
     "stale": false,
-    "reasoning": "Headlines are mixed with regulatory easings and RBI policy anticipation but no clear shock or directional macro move.",
+    "reasoning": "Rising US yields and global rate concerns are driving bond sell‑off and equity declines across IT and banks.",
     "key_events": [
-      "SEBI revises exit offer norms for REITs, InvITs; eases conversion rules (Business Standard)",
-      "India bonds end higher as bulls step in before RBI policy decision (Economic Times)",
-      "Maharashtra discom powers up ₹62,871 crore grid upgrade plan (Business Standard)",
-      "Smaller banks under pressure ahead of RBI Policy (Economic Times)",
-      "Cryptocurrency crash: Bitcoin nosedives 11% (Economic Times)"
+      "Pound sinks after inflation data casts doubt on extent of rate rises (FT Markets)",
+      "Indian bonds fall, hit by higher oil prices, US yields (Economic Times)",
+      "Sensex tanks 1000 pts intraday, Nifty below 25,650 (Business Standard)",
+      "Nifty IT index plunges 2.5% (Business Standard)",
+      "Nifty PSU Bank index slides 3% (Business Standard)"
     ],
     "classifier_provider": "groq",
     "source_health": {
@@ -42,91 +42,242 @@
     },
     "sector_impacts": [
       {
-        "sector": "Real Estate",
-        "impact": 2,
-        "reason": "SEBI easing boosts REIT/InvIT attractiveness"
-      },
-      {
-        "sector": "Power",
-        "impact": 2,
-        "reason": "Large grid upgrade plan supports utilities"
+        "sector": "IT Services",
+        "impact": -2,
+        "reason": "IT index down 2.5% amid risk‑off sentiment"
       },
       {
         "sector": "Banking",
         "impact": -2,
-        "reason": "Smaller banks face pressure ahead of RBI decision"
-      },
-      {
-        "sector": "Automobile",
-        "impact": 1,
-        "reason": "Auto ancillaries hit new highs"
+        "reason": "PSU banks fall up to 5% as markets retreat"
       }
     ]
   },
-  "catalyst_proximity_days": 6,
+  "catalyst_proximity_days": 0,
   "upcoming_catalysts": [
-    {
-      "date": "2026-12-10",
-      "kind": "RBI_MPC",
-      "label": "RBI Monetary Policy Committee — December 2026",
-      "severity_potential": 3,
-      "days_until": 6
-    },
     {
       "date": "2026-12-17",
       "kind": "FOMC",
       "label": "US FOMC Meeting — December 2026",
       "severity_potential": 3,
-      "days_until": 13
+      "days_until": 0
     }
   ],
   "position_cap_pct": 10,
   "branches": [
     {
       "key": "continue",
-      "label": "CALM continues at current severity",
-      "probability": 0.52,
+      "label": "RATE_HIKE continues at current severity",
+      "probability": 0.5,
       "duration_days": 14,
       "n_analogs": 9,
       "indeterminate": false,
-      "beneficiaries": [],
-      "losers": [],
+      "beneficiaries": [
+        {
+          "sector_index_key": null,
+          "sector_label": "PSU Banks",
+          "sector_bucket": "PSU Banks",
+          "expected_return_pct": null,
+          "template_delta": 2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "PSU Banks",
+            "candidates_total": 11,
+            "passed_filters": 11,
+            "excluded_conglomerates": [],
+            "stocks": [
+              {
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 66.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.3,
+                "composite_score": 56.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 57.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 70.2,
+                "composite_score": 51.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 64.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 49,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 41.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 59.6,
+                "composite_score": 42.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.4,
+                "verdict": "TOP_PICK"
+              }
+            ]
+          }
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Private Banks",
+          "sector_bucket": "Private Banks",
+          "expected_return_pct": null,
+          "template_delta": 1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "Private Banks",
+            "candidates_total": 11,
+            "passed_filters": 11,
+            "excluded_conglomerates": [],
+            "stocks": [
+              {
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 66.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.3,
+                "composite_score": 56.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 57.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 70.2,
+                "composite_score": 51.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 64.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 49,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 41.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 59.6,
+                "composite_score": 42.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.4,
+                "verdict": "TOP_PICK"
+              }
+            ]
+          }
+        }
+      ],
+      "losers": [
+        {
+          "sector_index_key": null,
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
+          "expected_return_pct": null,
+          "template_delta": -3,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Capital Goods",
+          "sector_bucket": "Capital Goods",
+          "expected_return_pct": null,
+          "template_delta": -1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        }
+      ],
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.55,
-        "analog_pool_regime": "CALM",
+        "analog_pool_regime": "RATE_HIKE",
         "analog_warnings": [
           "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
         ],
         "analogs": [
           {
-            "date": "2026-05-21",
-            "label": "Calm",
-            "severity": 1,
+            "date": "2022-05-04",
+            "label": "RBI surprise repo rate hike",
+            "severity": 3,
+            "source": "manual-seed"
+          },
+          {
+            "date": "2026-05-20",
+            "label": "Rate Hike",
+            "severity": 2,
             "source": "heuristic"
           },
           {
-            "date": "2026-05-22",
-            "label": "Calm",
-            "severity": 1,
+            "date": "2026-05-23",
+            "label": "Rate Hike",
+            "severity": 2,
             "source": "heuristic"
           },
           {
-            "date": "2026-05-24",
-            "label": "Calm",
-            "severity": 1,
+            "date": "2026-06-04",
+            "label": "Rate Hike",
+            "severity": 2,
             "source": "heuristic"
           },
           {
-            "date": "2026-05-25",
-            "label": "Calm",
-            "severity": 1,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-05-26",
-            "label": "Calm",
-            "severity": 1,
+            "date": "2026-06-05",
+            "label": "Rate Hike",
+            "severity": 2,
             "source": "heuristic"
           }
         ]
@@ -134,49 +285,205 @@
     },
     {
       "key": "escalate",
-      "label": "CALM escalates (severity +1)",
-      "probability": 0.1,
+      "label": "RATE_HIKE escalates (severity +1)",
+      "probability": 0.14,
       "duration_days": 7,
-      "n_analogs": 9,
+      "n_analogs": 3,
       "indeterminate": false,
-      "beneficiaries": [],
-      "losers": [],
+      "beneficiaries": [
+        {
+          "sector_index_key": null,
+          "sector_label": "PSU Banks",
+          "sector_bucket": "PSU Banks",
+          "expected_return_pct": null,
+          "template_delta": 2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "PSU Banks",
+            "candidates_total": 11,
+            "passed_filters": 11,
+            "excluded_conglomerates": [],
+            "stocks": [
+              {
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 66.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.3,
+                "composite_score": 56.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 57.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 70.2,
+                "composite_score": 51.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 64.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 49,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 41.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 59.6,
+                "composite_score": 42.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.4,
+                "verdict": "TOP_PICK"
+              }
+            ]
+          }
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Private Banks",
+          "sector_bucket": "Private Banks",
+          "expected_return_pct": null,
+          "template_delta": 1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "Private Banks",
+            "candidates_total": 11,
+            "passed_filters": 11,
+            "excluded_conglomerates": [],
+            "stocks": [
+              {
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 66.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.3,
+                "composite_score": 56.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 57.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 70.2,
+                "composite_score": 51.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 64.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 49,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 41.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 59.6,
+                "composite_score": 42.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.4,
+                "verdict": "TOP_PICK"
+              }
+            ]
+          }
+        }
+      ],
+      "losers": [
+        {
+          "sector_index_key": null,
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
+          "expected_return_pct": null,
+          "template_delta": -3,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Capital Goods",
+          "sector_bucket": "Capital Goods",
+          "expected_return_pct": null,
+          "template_delta": -1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        }
+      ],
       "reasoning": {
-        "modulator_applied": 0.7,
+        "modulator_applied": 1,
         "base_probability": 0.15,
-        "analog_pool_regime": "CALM (severity +1)",
+        "analog_pool_regime": "RATE_HIKE (severity +1)",
         "analog_warnings": [
           "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
         ],
         "analogs": [
           {
-            "date": "2026-05-21",
-            "label": "Calm",
-            "severity": 1,
+            "date": "2022-05-04",
+            "label": "RBI surprise repo rate hike",
+            "severity": 3,
+            "source": "manual-seed"
+          },
+          {
+            "date": "2026-06-05",
+            "label": "Rate Hike",
+            "severity": 3,
             "source": "heuristic"
           },
           {
-            "date": "2026-05-22",
-            "label": "Calm",
-            "severity": 1,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-05-24",
-            "label": "Calm",
-            "severity": 1,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-05-25",
-            "label": "Calm",
-            "severity": 1,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-05-26",
-            "label": "Calm",
-            "severity": 1,
+            "date": "2026-06-06",
+            "label": "Rate Hike",
+            "severity": 3,
             "source": "heuristic"
           }
         ]
@@ -184,8 +491,8 @@
     },
     {
       "key": "de_escalate",
-      "label": "CALM de-escalates → CALM",
-      "probability": 0.19,
+      "label": "RATE_HIKE de-escalates → CALM",
+      "probability": 0.18,
       "duration_days": 21,
       "n_analogs": 9,
       "indeterminate": false,
@@ -234,13 +541,181 @@
     },
     {
       "key": "new_shock",
-      "label": "New unrelated shock supersedes CALM",
-      "probability": 0.19,
+      "label": "New unrelated shock supersedes RATE_HIKE",
+      "probability": 0.18,
       "duration_days": 7,
       "n_analogs": 0,
       "indeterminate": false,
-      "beneficiaries": [],
-      "losers": [],
+      "beneficiaries": [
+        {
+          "sector_index_key": null,
+          "sector_label": "PSU Banks",
+          "sector_bucket": "PSU Banks",
+          "expected_return_pct": null,
+          "template_delta": 2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "PSU Banks",
+            "candidates_total": 11,
+            "passed_filters": 11,
+            "excluded_conglomerates": [],
+            "stocks": [
+              {
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 66.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.3,
+                "composite_score": 56.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 57.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 70.2,
+                "composite_score": 51.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 64.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 49,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 41.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 59.6,
+                "composite_score": 42.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.4,
+                "verdict": "TOP_PICK"
+              }
+            ]
+          }
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Private Banks",
+          "sector_bucket": "Private Banks",
+          "expected_return_pct": null,
+          "template_delta": 1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "Private Banks",
+            "candidates_total": 11,
+            "passed_filters": 11,
+            "excluded_conglomerates": [],
+            "stocks": [
+              {
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 66.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.3,
+                "composite_score": 56.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 57.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 70.2,
+                "composite_score": 51.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 64.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 49,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 41.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 59.6,
+                "composite_score": 42.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.4,
+                "verdict": "TOP_PICK"
+              }
+            ]
+          }
+        }
+      ],
+      "losers": [
+        {
+          "sector_index_key": null,
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
+          "expected_return_pct": null,
+          "template_delta": -3,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Capital Goods",
+          "sector_bucket": "Capital Goods",
+          "expected_return_pct": null,
+          "template_delta": -1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        }
+      ],
       "reasoning": {
         "modulator_applied": 2,
         "base_probability": 0.1,
@@ -257,7 +732,7 @@
   "indeterminate": false,
   "audit": {
     "thesis_schema": "macro-thesis-v1",
-    "regime_generated_at": "2026-12-03T18:30:30.317Z",
+    "regime_generated_at": "2026-12-16T16:30:26.616Z",
     "regime_classifier": "groq",
     "scenario_engine_version": "scenario-prob-v1"
   }
