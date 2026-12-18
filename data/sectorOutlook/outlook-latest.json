@@ -1,11 +1,11 @@
 {
   "schema_version": "sector-outlook-v1",
-  "generated_at": "2026-12-17T01:06:37.936Z",
+  "generated_at": "2026-12-17T22:46:00.948Z",
   "regime_at_generation": {
-    "regime": "RATE_HIKE",
+    "regime": "OIL_SHOCK",
     "severity": 3,
-    "confidence": 0.78,
-    "generatedAt": "2026-12-16T16:30:26.616Z"
+    "confidence": 0.72,
+    "generatedAt": "2026-12-17T10:30:33.459Z"
   },
   "sectors": [
     {
@@ -14,7 +14,7 @@
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 65.07,
+          "trust_score": 63.25,
           "trust_factors": [
             {
               "key": "evidence",
@@ -22,7 +22,7 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "340 classified 90-day news items; cap is 50."
+              "detail": "357 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
@@ -35,9 +35,9 @@
             {
               "key": "stability",
               "label": "Signal stability",
-              "score": 0.95,
+              "score": 0.89,
               "weight": 15,
-              "contribution": 14.22,
+              "contribution": 13.41,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -52,9 +52,9 @@
             {
               "key": "classifier_quality",
               "label": "Classifier quality",
-              "score": 0.27,
+              "score": 0.26,
               "weight": 10,
-              "contribution": 2.66,
+              "contribution": 2.65,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -70,44 +70,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.9570373946554611,
+            "score": 0.9120396377101543,
             "breadth_pct": 0.2222222222222222,
             "n_tickers": 81,
-            "n_news": 340,
-            "avg_confidence": 0.265882352941178,
+            "n_news": 357,
+            "avg_confidence": 0.2649859943977607,
             "catalyst_proximity_count": 2,
             "top_themes": [
               {
                 "theme": "M_AND_A",
-                "pct": 0.08661957754329316
+                "pct": 0.08324359003250759
               },
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.06720610941334
+                "pct": 0.06487602607368011
               },
               {
-                "theme": "CAPACITY_CAPEX",
-                "pct": 0.005166798003677436
+                "theme": "MARGIN_MOVE",
+                "pct": 0.006927018484819462
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.9570373946554611,
-          "growth_rank_score": 0.9570373946554611,
+          "composite": 0.9120396377101543,
+          "growth_rank_score": 0.9120396377101543,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -165,7 +165,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 65.07,
+          "trust_score": 63.25,
           "trust_factors": [
             {
               "key": "evidence",
@@ -173,7 +173,7 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "340 classified 90-day news items; cap is 50."
+              "detail": "357 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
@@ -186,9 +186,9 @@
             {
               "key": "stability",
               "label": "Signal stability",
-              "score": 0.95,
+              "score": 0.89,
               "weight": 15,
-              "contribution": 14.22,
+              "contribution": 13.41,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -203,9 +203,9 @@
             {
               "key": "classifier_quality",
               "label": "Classifier quality",
-              "score": 0.27,
+              "score": 0.26,
               "weight": 10,
-              "contribution": 2.66,
+              "contribution": 2.65,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -221,44 +221,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.9570373946554611,
+            "score": 0.9120396377101543,
             "breadth_pct": 0.2222222222222222,
             "n_tickers": 81,
-            "n_news": 340,
-            "avg_confidence": 0.265882352941178,
+            "n_news": 357,
+            "avg_confidence": 0.2649859943977607,
             "catalyst_proximity_count": 2,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.08226181552595668
+                "pct": 0.0800147608128588
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.0679023237040881
+                "pct": 0.06494725262962191
               },
               {
-                "theme": "CAPACITY_CAPEX",
-                "pct": 0.009117415287628054
+                "theme": "MARGIN_MOVE",
+                "pct": 0.011643999616894933
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.9570373946554611,
-          "growth_rank_score": 0.9570373946554611,
+          "composite": 0.9120396377101543,
+          "growth_rank_score": 0.9120396377101543,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -322,7 +322,7 @@
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 63.45,
+          "trust_score": 63.19,
           "trust_factors": [
             {
               "key": "evidence",
@@ -330,22 +330,22 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "107 classified 90-day news items; cap is 50."
+              "detail": "105 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.16,
+              "score": 0.19,
               "weight": 20,
-              "contribution": 3.23,
-              "detail": "16% of sector tickers carry a 90-day signal."
+              "contribution": 3.87,
+              "detail": "19% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
               "score": 0.92,
               "weight": 15,
-              "contribution": 13.87,
+              "contribution": 13.81,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -360,9 +360,9 @@
             {
               "key": "classifier_quality",
               "label": "Classifier quality",
-              "score": 0.26,
+              "score": 0.28,
               "weight": 10,
-              "contribution": 2.6,
+              "contribution": 2.76,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -378,44 +378,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.8388885511711066,
-            "breadth_pct": 0.16129032258064516,
+            "score": 0.8358980074179396,
+            "breadth_pct": 0.1935483870967742,
             "n_tickers": 31,
-            "n_news": 107,
-            "avg_confidence": 0.25981308411214904,
+            "n_news": 105,
+            "avg_confidence": 0.27571428571428525,
             "catalyst_proximity_count": 0,
             "top_themes": [
               {
                 "theme": "M_AND_A",
-                "pct": 0.1513475886887865
+                "pct": 0.15879931993945803
               },
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.03782788093132921
+                "pct": 0.04675499160291099
               },
               {
                 "theme": "CAPACITY_CAPEX",
-                "pct": 0.006881815502505158
+                "pct": 0.006934129501772719
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.8388885511711066,
-          "growth_rank_score": 0.8388885511711066,
+          "composite": 0.8358980074179396,
+          "growth_rank_score": 0.8358980074179396,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -460,10 +460,10 @@
               "intensity": 2
             },
             {
-              "ticker": "SIS",
-              "date": "2026-11-14T02:35:35.000Z",
-              "title": "Shareholders Can Be Confident That SIS' (NSE:SIS) Earnings Are High Quality",
-              "body_snippet": "When companies post strong earnings, the stock generally performs well, just like SIS Limited's ( NSE:SIS ) stock has...",
+              "ticker": "MALLCOM",
+              "date": "2026-11-14T20:56:48.000Z",
+              "title": "Second quarter 2027 earnings released: EPS: ₹12.41 (vs ₹5.99 in 2Q 2026)",
+              "body_snippet": "Second quarter 2027 results: EPS: ₹12.41 (up from ₹5.99 in 2Q 2026). Revenue: ₹1.44b (up 3.6% from 2Q 2026). Net income: ₹77.4m (up 107% from 2Q 2026). Profit margin: 5.4% (up from 2.7% in 2Q 2026). Over the last 3 years on average, earnings per share has remained flat whereas the company’s share price has fallen by 4% per year.",
               "route_hint": "",
               "theme": "EARNINGS_MOVE",
               "sign": 1,
@@ -473,7 +473,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 63.19,
+          "trust_score": 62.96,
           "trust_factors": [
             {
               "key": "evidence",
@@ -481,22 +481,22 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "107 classified 90-day news items; cap is 50."
+              "detail": "105 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.16,
+              "score": 0.19,
               "weight": 20,
-              "contribution": 3.23,
-              "detail": "16% of sector tickers carry a 90-day signal."
+              "contribution": 3.87,
+              "detail": "19% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
               "score": 0.91,
               "weight": 15,
-              "contribution": 13.61,
+              "contribution": 13.58,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -511,9 +511,9 @@
             {
               "key": "classifier_quality",
               "label": "Classifier quality",
-              "score": 0.26,
+              "score": 0.28,
               "weight": 10,
-              "contribution": 2.6,
+              "contribution": 2.76,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -529,44 +529,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.9028009479955714,
-            "breadth_pct": 0.16129032258064516,
+            "score": 0.8997942350527006,
+            "breadth_pct": 0.1935483870967742,
             "n_tickers": 31,
-            "n_news": 107,
-            "avg_confidence": 0.25981308411214904,
+            "n_news": 105,
+            "avg_confidence": 0.27571428571428525,
             "catalyst_proximity_count": 0,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.06175950486295313
+                "pct": 0.07765627915655907
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.05975964446926334
+                "pct": 0.06142211440774606
               },
               {
                 "theme": "CAPACITY_CAPEX",
-                "pct": 0.010300618921308576
+                "pct": 0.010367605896622504
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.9028009479955714,
-          "growth_rank_score": 0.9028009479955714,
+          "composite": 0.8997942350527006,
+          "growth_rank_score": 0.8997942350527006,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -611,10 +611,10 @@
               "intensity": 2
             },
             {
-              "ticker": "SIS",
-              "date": "2026-11-14T02:35:35.000Z",
-              "title": "Shareholders Can Be Confident That SIS' (NSE:SIS) Earnings Are High Quality",
-              "body_snippet": "When companies post strong earnings, the stock generally performs well, just like SIS Limited's ( NSE:SIS ) stock has...",
+              "ticker": "MALLCOM",
+              "date": "2026-11-14T20:56:48.000Z",
+              "title": "Second quarter 2027 earnings released: EPS: ₹12.41 (vs ₹5.99 in 2Q 2026)",
+              "body_snippet": "Second quarter 2027 results: EPS: ₹12.41 (up from ₹5.99 in 2Q 2026). Revenue: ₹1.44b (up 3.6% from 2Q 2026). Net income: ₹77.4m (up 107% from 2Q 2026). Profit margin: 5.4% (up from 2.7% in 2Q 2026). Over the last 3 years on average, earnings per share has remained flat whereas the company’s share price has fallen by 4% per year.",
               "route_hint": "",
               "theme": "EARNINGS_MOVE",
               "sign": 1,
@@ -630,7 +630,7 @@
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 62.62,
+          "trust_score": 61.27,
           "trust_factors": [
             {
               "key": "evidence",
@@ -643,17 +643,17 @@
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.2,
+              "score": 0.18,
               "weight": 20,
-              "contribution": 3.92,
-              "detail": "20% of sector tickers carry a 90-day signal."
+              "contribution": 3.53,
+              "detail": "18% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
-              "score": 0.82,
+              "score": 0.83,
               "weight": 15,
-              "contribution": 12.31,
+              "contribution": 12.39,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -670,7 +670,7 @@
               "label": "Classifier quality",
               "score": 0.26,
               "weight": 10,
-              "contribution": 2.64,
+              "contribution": 2.6,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -686,44 +686,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.7853688555377354,
-            "breadth_pct": 0.196078431372549,
+            "score": 0.7891581860906337,
+            "breadth_pct": 0.1764705882352941,
             "n_tickers": 51,
             "n_news": 226,
-            "avg_confidence": 0.263716814159293,
+            "avg_confidence": 0.26017699115044346,
             "catalyst_proximity_count": 0,
             "top_themes": [
               {
                 "theme": "M_AND_A",
-                "pct": 0.10681398653487321
+                "pct": 0.10338274586792008
               },
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.037290521295621645
+                "pct": 0.0339494456618252
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.009722130224547923
+                "pct": 0.009701936314241726
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.7853688555377354,
-          "growth_rank_score": 0.7853688555377354,
+          "composite": 0.7891581860906337,
+          "growth_rank_score": 0.7891581860906337,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -781,7 +781,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 63.34,
+          "trust_score": 61.94,
           "trust_factors": [
             {
               "key": "evidence",
@@ -794,17 +794,17 @@
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.2,
+              "score": 0.18,
               "weight": 20,
-              "contribution": 3.92,
-              "detail": "20% of sector tickers carry a 90-day signal."
+              "contribution": 3.53,
+              "detail": "18% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
               "score": 0.87,
               "weight": 15,
-              "contribution": 13.03,
+              "contribution": 13.06,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -821,7 +821,7 @@
               "label": "Classifier quality",
               "score": 0.26,
               "weight": 10,
-              "contribution": 2.64,
+              "contribution": 2.6,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -837,44 +837,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.6114069180617078,
-            "breadth_pct": 0.196078431372549,
+            "score": 0.6275296500637764,
+            "breadth_pct": 0.1764705882352941,
             "n_tickers": 51,
             "n_news": 226,
-            "avg_confidence": 0.263716814159293,
+            "avg_confidence": 0.26017699115044346,
             "catalyst_proximity_count": 0,
             "top_themes": [
               {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.058645757435252036
+                "theme": "M_AND_A",
+                "pct": 0.055998440032910005
               },
               {
-                "theme": "M_AND_A",
-                "pct": 0.053673852483499776
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.0532653410340586
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.014650261641385706
+                "pct": 0.014530910157300075
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.6114069180617078,
-          "growth_rank_score": 0.6114069180617078,
+          "composite": 0.6275296500637764,
+          "growth_rank_score": 0.6275296500637764,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -934,11 +934,11 @@
     },
     {
       "sector": "Capital Goods",
-      "n_tickers_total": 471,
+      "n_tickers_total": 465,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 63.31,
+          "trust_score": 62.29,
           "trust_factors": [
             {
               "key": "evidence",
@@ -946,7 +946,7 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "1627 classified 90-day news items; cap is 50."
+              "detail": "1608 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
@@ -961,7 +961,7 @@
               "label": "Signal stability",
               "score": 0.9,
               "weight": 15,
-              "contribution": 13.57,
+              "contribution": 13.55,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -994,44 +994,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.7242797252041098,
-            "breadth_pct": 0.16666666666666666,
-            "n_tickers": 438,
-            "n_news": 1627,
-            "avg_confidence": 0.2661353547770195,
+            "score": 0.7229412314916865,
+            "breadth_pct": 0.16628175519630467,
+            "n_tickers": 433,
+            "n_news": 1608,
+            "avg_confidence": 0.2659217799889371,
             "catalyst_proximity_count": 13,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.06824874260069108
+                "pct": 0.06710010726799832
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.041044243548540735
+                "pct": 0.040802838155122
               },
               {
                 "theme": "CAPACITY_CAPEX",
-                "pct": 0.01425719060941526
+                "pct": 0.014344725872006341
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.7242797252041098,
-          "growth_rank_score": 0.7242797252041098,
+          "composite": 0.7229412314916865,
+          "growth_rank_score": 0.7229412314916865,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -1089,7 +1089,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 63.53,
+          "trust_score": 62.53,
           "trust_factors": [
             {
               "key": "evidence",
@@ -1097,7 +1097,7 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "1627 classified 90-day news items; cap is 50."
+              "detail": "1608 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
@@ -1145,44 +1145,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.6505691465495209,
-            "breadth_pct": 0.16666666666666666,
-            "n_tickers": 438,
-            "n_news": 1627,
-            "avg_confidence": 0.2661353547770195,
+            "score": 0.6472165898891864,
+            "breadth_pct": 0.16628175519630467,
+            "n_tickers": 433,
+            "n_news": 1608,
+            "avg_confidence": 0.2659217799889371,
             "catalyst_proximity_count": 13,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.06930739703556155
+                "pct": 0.06718610384134305
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.026427459374223167
+                "pct": 0.025972391552610344
               },
               {
                 "theme": "CAPACITY_CAPEX",
-                "pct": 0.014367485205993234
+                "pct": 0.014574539240364445
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.6505691465495209,
-          "growth_rank_score": 0.6505691465495209,
+          "composite": 0.6472165898891864,
+          "growth_rank_score": 0.6472165898891864,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -1242,11 +1242,11 @@
     },
     {
       "sector": "Healthcare",
-      "n_tickers_total": 83,
+      "n_tickers_total": 82,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 64.32,
+          "trust_score": 63.39,
           "trust_factors": [
             {
               "key": "evidence",
@@ -1254,14 +1254,14 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "293 classified 90-day news items; cap is 50."
+              "detail": "285 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
               "score": 0.19,
               "weight": 20,
-              "contribution": 3.75,
+              "contribution": 3.8,
               "detail": "19% of sector tickers carry a 90-day signal."
             },
             {
@@ -1286,7 +1286,7 @@
               "label": "Classifier quality",
               "score": 0.28,
               "weight": 10,
-              "contribution": 2.76,
+              "contribution": 2.78,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -1302,44 +1302,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.7167576569827072,
-            "breadth_pct": 0.18750000000000003,
-            "n_tickers": 80,
-            "n_news": 293,
-            "avg_confidence": 0.2759044368600693,
+            "score": 0.7166604055175194,
+            "breadth_pct": 0.18987341772151906,
+            "n_tickers": 79,
+            "n_news": 285,
+            "avg_confidence": 0.2780350877192993,
             "catalyst_proximity_count": 2,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.05757411691259714
+                "pct": 0.05931254670199036
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.034898922451534434
+                "pct": 0.036274709598532705
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.022885771202579605
+                "pct": 0.02380544799945656
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.7167576569827072,
-          "growth_rank_score": 0.7167576569827072,
+          "composite": 0.7166604055175194,
+          "growth_rank_score": 0.7166604055175194,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -1397,7 +1397,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 64.37,
+          "trust_score": 63.44,
           "trust_factors": [
             {
               "key": "evidence",
@@ -1405,14 +1405,14 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "293 classified 90-day news items; cap is 50."
+              "detail": "285 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
               "score": 0.19,
               "weight": 20,
-              "contribution": 3.75,
+              "contribution": 3.8,
               "detail": "19% of sector tickers carry a 90-day signal."
             },
             {
@@ -1437,7 +1437,7 @@
               "label": "Classifier quality",
               "score": 0.28,
               "weight": 10,
-              "contribution": 2.76,
+              "contribution": 2.78,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -1453,44 +1453,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.7293004992863689,
-            "breadth_pct": 0.18750000000000003,
-            "n_tickers": 80,
-            "n_news": 293,
-            "avg_confidence": 0.2759044368600693,
+            "score": 0.7291021415896943,
+            "breadth_pct": 0.18987341772151906,
+            "n_tickers": 79,
+            "n_news": 285,
+            "avg_confidence": 0.2780350877192993,
             "catalyst_proximity_count": 2,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.07597900316558465
+                "pct": 0.07774716391549488
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.03481394413870802
+                "pct": 0.03568127165274098
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.018353594518504185
+                "pct": 0.018844915426941104
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.7293004992863689,
-          "growth_rank_score": 0.7293004992863689,
+          "composite": 0.7291021415896943,
+          "growth_rank_score": 0.7291021415896943,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -1550,11 +1550,11 @@
     },
     {
       "sector": "Materials",
-      "n_tickers_total": 382,
+      "n_tickers_total": 377,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 63.1,
+          "trust_score": 62.08,
           "trust_factors": [
             {
               "key": "evidence",
@@ -1562,22 +1562,22 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "1236 classified 90-day news items; cap is 50."
+              "detail": "1219 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.15,
+              "score": 0.16,
               "weight": 20,
-              "contribution": 3.07,
-              "detail": "15% of sector tickers carry a 90-day signal."
+              "contribution": 3.11,
+              "detail": "16% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
               "score": 0.92,
               "weight": 15,
-              "contribution": 13.8,
+              "contribution": 13.73,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -1594,7 +1594,7 @@
               "label": "Classifier quality",
               "score": 0.25,
               "weight": 10,
-              "contribution": 2.48,
+              "contribution": 2.49,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -1610,44 +1610,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.6755375036231179,
-            "breadth_pct": 0.15342465753424653,
-            "n_tickers": 365,
-            "n_news": 1236,
-            "avg_confidence": 0.24826860841423398,
+            "score": 0.6936830691709024,
+            "breadth_pct": 0.1555555555555555,
+            "n_tickers": 360,
+            "n_news": 1219,
+            "avg_confidence": 0.2489417555373202,
             "catalyst_proximity_count": 8,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.06915058124063585
+                "pct": 0.06869365218317176
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.0322137416020489
+                "pct": 0.040404825008989356
               },
               {
                 "theme": "CAPACITY_CAPEX",
-                "pct": 0.005977274794094297
+                "pct": 0.006051171057881818
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.6755375036231179,
-          "growth_rank_score": 0.6755375036231179,
+          "composite": 0.6936830691709024,
+          "growth_rank_score": 0.6936830691709024,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -1705,7 +1705,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 63.1,
+          "trust_score": 62.06,
           "trust_factors": [
             {
               "key": "evidence",
@@ -1713,22 +1713,22 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "1236 classified 90-day news items; cap is 50."
+              "detail": "1219 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.15,
+              "score": 0.16,
               "weight": 20,
-              "contribution": 3.07,
-              "detail": "15% of sector tickers carry a 90-day signal."
+              "contribution": 3.11,
+              "detail": "16% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
-              "score": 0.92,
+              "score": 0.91,
               "weight": 15,
-              "contribution": 13.8,
+              "contribution": 13.71,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -1745,7 +1745,7 @@
               "label": "Classifier quality",
               "score": 0.25,
               "weight": 10,
-              "contribution": 2.48,
+              "contribution": 2.49,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -1761,44 +1761,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.674944524514611,
-            "breadth_pct": 0.15342465753424653,
-            "n_tickers": 365,
-            "n_news": 1236,
-            "avg_confidence": 0.24826860841423398,
+            "score": 0.6878725437137658,
+            "breadth_pct": 0.1555555555555555,
+            "n_tickers": 360,
+            "n_news": 1219,
+            "avg_confidence": 0.2489417555373202,
             "catalyst_proximity_count": 8,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.06484578990571538
+                "pct": 0.06428405527370193
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.023314692301277938
+                "pct": 0.02626615780012441
               },
               {
                 "theme": "CAPACITY_CAPEX",
-                "pct": 0.01063144415414601
+                "pct": 0.010763212942698571
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.674944524514611,
-          "growth_rank_score": 0.674944524514611,
+          "composite": 0.6878725437137658,
+          "growth_rank_score": 0.6878725437137658,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -1858,11 +1858,11 @@
     },
     {
       "sector": "Automobiles",
-      "n_tickers_total": 175,
+      "n_tickers_total": 174,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 64.12,
+          "trust_score": 62.92,
           "trust_factors": [
             {
               "key": "evidence",
@@ -1870,22 +1870,22 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "616 classified 90-day news items; cap is 50."
+              "detail": "601 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.2,
+              "score": 0.19,
               "weight": 20,
-              "contribution": 3.93,
-              "detail": "20% of sector tickers carry a 90-day signal."
+              "contribution": 3.83,
+              "detail": "19% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
-              "score": 0.92,
+              "score": 0.91,
               "weight": 15,
-              "contribution": 13.78,
+              "contribution": 13.69,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -1902,7 +1902,7 @@
               "label": "Classifier quality",
               "score": 0.27,
               "weight": 10,
-              "contribution": 2.66,
+              "contribution": 2.65,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -1918,44 +1918,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.6657358751647746,
-            "breadth_pct": 0.19642857142857156,
-            "n_tickers": 168,
-            "n_news": 616,
-            "avg_confidence": 0.26623376623376566,
+            "score": 0.686455450253869,
+            "breadth_pct": 0.19161676646706582,
+            "n_tickers": 167,
+            "n_news": 601,
+            "avg_confidence": 0.26522462562395965,
             "catalyst_proximity_count": 6,
             "top_themes": [
               {
                 "theme": "M_AND_A",
-                "pct": 0.07401231120878418
+                "pct": 0.07663467554069961
               },
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.07356407137993765
+                "pct": 0.07352306454593883
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.020815315310397632
+                "pct": 0.021611815088293924
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.6657358751647746,
-          "growth_rank_score": 0.6657358751647746,
+          "composite": 0.686455450253869,
+          "growth_rank_score": 0.686455450253869,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -2013,7 +2013,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 63.81,
+          "trust_score": 62.53,
           "trust_factors": [
             {
               "key": "evidence",
@@ -2021,22 +2021,22 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "616 classified 90-day news items; cap is 50."
+              "detail": "601 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.2,
+              "score": 0.19,
               "weight": 20,
-              "contribution": 3.93,
-              "detail": "20% of sector tickers carry a 90-day signal."
+              "contribution": 3.83,
+              "detail": "19% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
-              "score": 0.9,
+              "score": 0.89,
               "weight": 15,
-              "contribution": 13.47,
+              "contribution": 13.3,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -2053,7 +2053,7 @@
               "label": "Classifier quality",
               "score": 0.27,
               "weight": 10,
-              "contribution": 2.66,
+              "contribution": 2.65,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -2069,44 +2069,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.7417474704475339,
-            "breadth_pct": 0.19642857142857156,
-            "n_tickers": 168,
-            "n_news": 616,
-            "avg_confidence": 0.26623376623376566,
+            "score": 0.7794361368443096,
+            "breadth_pct": 0.19161676646706582,
+            "n_tickers": 167,
+            "n_news": 601,
+            "avg_confidence": 0.26522462562395965,
             "catalyst_proximity_count": 6,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.07734579101531582
+                "pct": 0.07565393940052836
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.05443236540932618
+                "pct": 0.055712963447984806
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.00982738724929884
+                "pct": 0.010105090873510438
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.7417474704475339,
-          "growth_rank_score": 0.7417474704475339,
+          "composite": 0.7794361368443096,
+          "growth_rank_score": 0.7794361368443096,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -2166,11 +2166,11 @@
     },
     {
       "sector": "Food, Beverage & Tobacco",
-      "n_tickers_total": 130,
+      "n_tickers_total": 131,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 63.66,
+          "trust_score": 62.67,
           "trust_factors": [
             {
               "key": "evidence",
@@ -2178,14 +2178,14 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "421 classified 90-day news items; cap is 50."
+              "detail": "423 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
               "score": 0.16,
               "weight": 20,
-              "contribution": 3.23,
+              "contribution": 3.2,
               "detail": "16% of sector tickers carry a 90-day signal."
             },
             {
@@ -2193,7 +2193,7 @@
               "label": "Signal stability",
               "score": 0.94,
               "weight": 15,
-              "contribution": 14.07,
+              "contribution": 14.09,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -2210,7 +2210,7 @@
               "label": "Classifier quality",
               "score": 0.26,
               "weight": 10,
-              "contribution": 2.61,
+              "contribution": 2.63,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -2226,44 +2226,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.6452720231037609,
-            "breadth_pct": 0.16129032258064507,
-            "n_tickers": 124,
-            "n_news": 421,
-            "avg_confidence": 0.26128266033254327,
+            "score": 0.6302806496605332,
+            "breadth_pct": 0.1600000000000001,
+            "n_tickers": 125,
+            "n_news": 423,
+            "avg_confidence": 0.2628605200945644,
             "catalyst_proximity_count": 7,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.09575601673913894
+                "pct": 0.09655374083308572
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.028043746466754605
+                "pct": 0.028317825476593415
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.02078099389526305
+                "pct": 0.02095493086327249
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.6452720231037609,
-          "growth_rank_score": 0.6452720231037609,
+          "composite": 0.6302806496605332,
+          "growth_rank_score": 0.6302806496605332,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -2321,7 +2321,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 63.61,
+          "trust_score": 62.73,
           "trust_factors": [
             {
               "key": "evidence",
@@ -2329,22 +2329,22 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "421 classified 90-day news items; cap is 50."
+              "detail": "423 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
               "score": 0.16,
               "weight": 20,
-              "contribution": 3.23,
+              "contribution": 3.2,
               "detail": "16% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
-              "score": 0.93,
+              "score": 0.94,
               "weight": 15,
-              "contribution": 14.02,
+              "contribution": 14.15,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -2361,7 +2361,7 @@
               "label": "Classifier quality",
               "score": 0.26,
               "weight": 10,
-              "contribution": 2.61,
+              "contribution": 2.63,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -2377,44 +2377,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.6324127111584641,
-            "breadth_pct": 0.16129032258064507,
-            "n_tickers": 124,
-            "n_news": 421,
-            "avg_confidence": 0.26128266033254327,
+            "score": 0.5873849257314694,
+            "breadth_pct": 0.1600000000000001,
+            "n_tickers": 125,
+            "n_news": 423,
+            "avg_confidence": 0.2628605200945644,
             "catalyst_proximity_count": 7,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.06927550247638281
+                "pct": 0.06804689821333987
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.022664075916332748
+                "pct": 0.0226115693671115
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.01694009393543983
+                "pct": 0.016898234871092623
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.6324127111584641,
-          "growth_rank_score": 0.6324127111584641,
+          "composite": 0.5873849257314694,
+          "growth_rank_score": 0.5873849257314694,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -2473,12 +2473,12 @@
       }
     },
     {
-      "sector": "Tech",
-      "n_tickers_total": 55,
+      "sector": "Diversified Financials",
+      "n_tickers_total": 224,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 62.76,
+          "trust_score": 58.52,
           "trust_factors": [
             {
               "key": "evidence",
@@ -2486,22 +2486,22 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "253 classified 90-day news items; cap is 50."
+              "detail": "695 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.24,
+              "score": 0.14,
               "weight": 20,
-              "contribution": 4.73,
-              "detail": "24% of sector tickers carry a 90-day signal."
+              "contribution": 2.78,
+              "detail": "14% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
               "label": "Signal stability",
-              "score": 0.76,
+              "score": 0.7,
               "weight": 15,
-              "contribution": 11.36,
+              "contribution": 10.49,
               "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
             },
             {
@@ -2516,9 +2516,9 @@
             {
               "key": "classifier_quality",
               "label": "Classifier quality",
-              "score": 0.29,
+              "score": 0.25,
               "weight": 10,
-              "contribution": 2.92,
+              "contribution": 2.5,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -2534,44 +2534,660 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.6164009597001203,
-            "breadth_pct": 0.23636363636363641,
-            "n_tickers": 55,
-            "n_news": 253,
-            "avg_confidence": 0.29169960474308404,
-            "catalyst_proximity_count": 3,
+            "score": 0.6271128793575254,
+            "breadth_pct": 0.13875598086124397,
+            "n_tickers": 209,
+            "n_news": 695,
+            "avg_confidence": 0.24985611510791228,
+            "catalyst_proximity_count": 0,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.06964871430811498
+                "pct": 0.037677324747362045
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.060939404921215565
+                "pct": 0.024321708253217854
               },
               {
-                "theme": "CAPACITY_CAPEX",
-                "pct": 0.04001064492797873
+                "theme": "MARGIN_MOVE",
+                "pct": 0.006433102744748
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.6164009597001203,
-          "growth_rank_score": 0.6164009597001203,
+          "composite": 0.6271128793575254,
+          "growth_rank_score": 0.6271128793575254,
+          "outlook_label": "TAILWIND",
+          "confidence": "MED",
+          "evidence_top5": [
+            {
+              "ticker": "21STCENMGM",
+              "date": "2026-10-31T19:49:45.000Z",
+              "title": "Second quarter 2027 earnings released: EPS: ₹8.18 (vs ₹7.51 loss in 2Q 2026)",
+              "body_snippet": "Second quarter 2027 results: EPS: ₹8.18 (up from ₹7.51 loss in 2Q 2026). Net income: ₹85.9m (up ₹164.8m from 2Q 2026). Over the last 3 years on average, the company's share price growth rate has exceeded its earnings growth rate by 113 percentage points per year, which is a significant difference in performance.",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "CHOICEIN",
+              "date": "2026-12-01T00:00:00.000Z",
+              "title": "Choice International Limited (BSE:531358) agreed to acquire 4.77% stake in Orbis Financial Corporation Limited from Mr. Atul Gupta and Family existing shareholders for INR 1.182 billion.",
+              "body_snippet": "Choice International Limited (BSE:531358) agreed to acquire 4.77% stake in Orbis Financial Corporation Limited from Mr. Atul Gupta and Family existing shareholders for INR 1.182 billion on December 1, 2026. A cash consideration of INR 1.182 billion will be paid by Choice International Limited. As part of consideration, INR 1.182 billion is paid towards common equity of Orbis Financial Corporation Limited. The expected completion of the transaction is June 30, 2027.",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "GODREJPROP",
+              "date": "2026-10-27T00:59:07.000Z",
+              "title": "Godrej Properties Limited Just Missed EPS By 69%: Here's What Analysts Think Will Happen Next",
+              "body_snippet": "Last week, you might have seen that Godrej Properties Limited ( NSE:GODREJPROP ) released its quarterly result to the...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": -1,
+              "intensity": 3
+            },
+            {
+              "ticker": "IIFL",
+              "date": "2026-10-21T13:15:42.000Z",
+              "title": "IIFL: Stronger Margins Support A More Bullish Fair Value",
+              "body_snippet": "Analysts have raised the fair value estimate for IIFL Finance from about ₹540 to about ₹654, reflecting slightly lower assumed discount rates, a higher profit margin outlook and a modestly higher future P/E multiple, partly offset by more conservative revenue growth assumptions. What’s in the News for IIFL Finance Reports of M&A discussions involving Advent International and Temasek as potential buyers of Fairfax Financial Holdings’ stake in IIFL Finance, with Fairfax reportedly looking to sell ",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "NAM-INDIA",
+              "date": "2026-10-27T02:40:10.000Z",
+              "title": "Nippon Life India Asset Management Limited Just Missed EPS By 20%: Here's What Analysts Think Will Happen Next",
+              "body_snippet": "There's been a notable change in appetite for Nippon Life India Asset Management Limited ( NSE:NAM-INDIA ) shares in...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": -1,
+              "intensity": 3
+            }
+          ]
+        },
+        "12_24m": {
+          "horizon": "12_24m",
+          "trust_score": 59.58,
+          "trust_factors": [
+            {
+              "key": "evidence",
+              "label": "Evidence volume",
+              "score": 1,
+              "weight": 25,
+              "contribution": 25,
+              "detail": "695 classified 90-day news items; cap is 50."
+            },
+            {
+              "key": "breadth",
+              "label": "Sector breadth",
+              "score": 0.14,
+              "weight": 20,
+              "contribution": 2.78,
+              "detail": "14% of sector tickers carry a 90-day signal."
+            },
+            {
+              "key": "stability",
+              "label": "Signal stability",
+              "score": 0.77,
+              "weight": 15,
+              "contribution": 11.55,
+              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
+            },
+            {
+              "key": "agreement",
+              "label": "Macro / external agreement",
+              "score": 0.55,
+              "weight": 15,
+              "contribution": 8.25,
+              "detail": "No decisive macro/external sector signal.",
+              "status": "UNCORROBORATED"
+            },
+            {
+              "key": "classifier_quality",
+              "label": "Classifier quality",
+              "score": 0.25,
+              "weight": 10,
+              "contribution": 2.5,
+              "detail": "Average retained classifier confidence in the 90-day evidence window."
+            },
+            {
+              "key": "price_confirmation",
+              "label": "Sector-index confirmation",
+              "score": 0.55,
+              "weight": 10,
+              "contribution": 5.5,
+              "detail": "No usable sector-index confirmation yet.",
+              "status": "UNCORROBORATED",
+              "price_context": null
+            },
+            {
+              "key": "freshness",
+              "label": "Freshness",
+              "score": 0.8,
+              "weight": 5,
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
+              "status": "FRESH"
+            }
+          ],
+          "bottom_up": {
+            "score": 0.37289715146058827,
+            "breadth_pct": 0.13875598086124397,
+            "n_tickers": 209,
+            "n_news": 695,
+            "avg_confidence": 0.24985611510791228,
+            "catalyst_proximity_count": 0,
+            "top_themes": [
+              {
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.06444897829066913
+              },
+              {
+                "theme": "M_AND_A",
+                "pct": 0.021664367153528583
+              },
+              {
+                "theme": "MARGIN_MOVE",
+                "pct": 0.009582709043960597
+              }
+            ]
+          },
+          "top_down": {
+            "score": 0,
+            "regime": "OIL_SHOCK",
+            "reason": null,
+            "status": "UNCORROBORATED"
+          },
+          "cross_check": "NEUTRAL",
+          "composite": 0.37289715146058827,
+          "growth_rank_score": 0.37289715146058827,
+          "outlook_label": "TAILWIND",
+          "confidence": "MED",
+          "evidence_top5": [
+            {
+              "ticker": "21STCENMGM",
+              "date": "2026-10-31T19:49:45.000Z",
+              "title": "Second quarter 2027 earnings released: EPS: ₹8.18 (vs ₹7.51 loss in 2Q 2026)",
+              "body_snippet": "Second quarter 2027 results: EPS: ₹8.18 (up from ₹7.51 loss in 2Q 2026). Net income: ₹85.9m (up ₹164.8m from 2Q 2026). Over the last 3 years on average, the company's share price growth rate has exceeded its earnings growth rate by 113 percentage points per year, which is a significant difference in performance.",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "CHOICEIN",
+              "date": "2026-12-01T00:00:00.000Z",
+              "title": "Choice International Limited (BSE:531358) agreed to acquire 4.77% stake in Orbis Financial Corporation Limited from Mr. Atul Gupta and Family existing shareholders for INR 1.182 billion.",
+              "body_snippet": "Choice International Limited (BSE:531358) agreed to acquire 4.77% stake in Orbis Financial Corporation Limited from Mr. Atul Gupta and Family existing shareholders for INR 1.182 billion on December 1, 2026. A cash consideration of INR 1.182 billion will be paid by Choice International Limited. As part of consideration, INR 1.182 billion is paid towards common equity of Orbis Financial Corporation Limited. The expected completion of the transaction is June 30, 2027.",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "GODREJPROP",
+              "date": "2026-10-27T00:59:07.000Z",
+              "title": "Godrej Properties Limited Just Missed EPS By 69%: Here's What Analysts Think Will Happen Next",
+              "body_snippet": "Last week, you might have seen that Godrej Properties Limited ( NSE:GODREJPROP ) released its quarterly result to the...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": -1,
+              "intensity": 3
+            },
+            {
+              "ticker": "IIFL",
+              "date": "2026-10-21T13:15:42.000Z",
+              "title": "IIFL: Stronger Margins Support A More Bullish Fair Value",
+              "body_snippet": "Analysts have raised the fair value estimate for IIFL Finance from about ₹540 to about ₹654, reflecting slightly lower assumed discount rates, a higher profit margin outlook and a modestly higher future P/E multiple, partly offset by more conservative revenue growth assumptions. What’s in the News for IIFL Finance Reports of M&A discussions involving Advent International and Temasek as potential buyers of Fairfax Financial Holdings’ stake in IIFL Finance, with Fairfax reportedly looking to sell ",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "NAM-INDIA",
+              "date": "2026-10-27T02:40:10.000Z",
+              "title": "Nippon Life India Asset Management Limited Just Missed EPS By 20%: Here's What Analysts Think Will Happen Next",
+              "body_snippet": "There's been a notable change in appetite for Nippon Life India Asset Management Limited ( NSE:NAM-INDIA ) shares in...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": -1,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sector": "Pharmaceuticals & Biotech",
+      "n_tickers_total": 66,
+      "horizons": {
+        "3_12m": {
+          "horizon": "3_12m",
+          "trust_score": 64.24,
+          "trust_factors": [
+            {
+              "key": "evidence",
+              "label": "Evidence volume",
+              "score": 1,
+              "weight": 25,
+              "contribution": 25,
+              "detail": "265 classified 90-day news items; cap is 50."
+            },
+            {
+              "key": "breadth",
+              "label": "Sector breadth",
+              "score": 0.29,
+              "weight": 20,
+              "contribution": 5.71,
+              "detail": "29% of sector tickers carry a 90-day signal."
+            },
+            {
+              "key": "stability",
+              "label": "Signal stability",
+              "score": 0.85,
+              "weight": 15,
+              "contribution": 12.79,
+              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
+            },
+            {
+              "key": "agreement",
+              "label": "Macro / external agreement",
+              "score": 0.55,
+              "weight": 15,
+              "contribution": 8.25,
+              "detail": "No decisive macro/external sector signal.",
+              "status": "UNCORROBORATED"
+            },
+            {
+              "key": "classifier_quality",
+              "label": "Classifier quality",
+              "score": 0.3,
+              "weight": 10,
+              "contribution": 2.99,
+              "detail": "Average retained classifier confidence in the 90-day evidence window."
+            },
+            {
+              "key": "price_confirmation",
+              "label": "Sector-index confirmation",
+              "score": 0.55,
+              "weight": 10,
+              "contribution": 5.5,
+              "detail": "No usable sector-index confirmation yet.",
+              "status": "UNCORROBORATED",
+              "price_context": null
+            },
+            {
+              "key": "freshness",
+              "label": "Freshness",
+              "score": 0.8,
+              "weight": 5,
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
+              "status": "FRESH"
+            }
+          ],
+          "bottom_up": {
+            "score": 0.6239945091730097,
+            "breadth_pct": 0.2857142857142857,
+            "n_tickers": 63,
+            "n_news": 265,
+            "avg_confidence": 0.2991698113207563,
+            "catalyst_proximity_count": 1,
+            "top_themes": [
+              {
+                "theme": "M_AND_A",
+                "pct": 0.07294924614412661
+              },
+              {
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.05948107005822534
+              },
+              {
+                "theme": "MARGIN_MOVE",
+                "pct": 0.032816086486697454
+              }
+            ]
+          },
+          "top_down": {
+            "score": 0,
+            "regime": "OIL_SHOCK",
+            "reason": null,
+            "status": "UNCORROBORATED"
+          },
+          "cross_check": "NEUTRAL",
+          "composite": 0.6239945091730097,
+          "growth_rank_score": 0.6239945091730097,
+          "outlook_label": "TAILWIND",
+          "confidence": "MED",
+          "evidence_top5": [
+            {
+              "ticker": "ACUTAAS",
+              "date": "2026-10-01T06:13:56.000Z",
+              "title": "ACUTAAS: Richer P/E Assumptions Outrun Lower Margin Expectations",
+              "body_snippet": "Analysts have lifted the Acutaas Chemicals price target from ₹1,423 to about ₹1,815, reflecting updated assumptions for revenue growth, profit margin and future P/E multiples in their valuation work. What’s in the News for Acutaas Chemicals A board meeting is scheduled on Sep 24, 2026 to consider the acquisition of 100% share capital of Enchem Ami Organics Private Limited, a step down subsidiary of Acutaas Chemicals, as per details in Annexure A.",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "BLISSGVS",
+              "date": "2026-09-28T00:00:00.000Z",
+              "title": "Anupam Rasayan India Ltd (NSEI:ANURAS) completed the acquisition of an additional 43.30% stake in Bliss GVS Pharma Limited (BSE:506197) from Shruti Vishal Rao, Vibha Gagan Sharma, Narsimha Shibroor Kamath, Gautam Rasiklal Ashra, Arjun Gautam Ashra and Gulbarga Trading and Investment Private Limited.",
+              "body_snippet": "Anupam Rasayan India Ltd (NSEI:ANURAS) entered into a share purchase agreement to acquire an additional 43.30% stake in Bliss GVS Pharma Limited (BSE:506197) from Shruti Vishal Rao, Vibha Gagan Sharma, Narsimha Shibroor Kamath, Gautam Rasiklal Ashra, Arjun Gautam Ashra and Gulbarga Trading and Investment Private Limited for INR 13.7 billion on May 23, 2026. A cash consideration of INR 13.7 billion valued at INR 299 per share will be paid by Anupam Rasayan India Ltd. As part of consideration, INR",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "FREDUN",
+              "date": "2026-09-22T00:00:00.000Z",
+              "title": "Fredun Pharmaceuticals Limited (BSE:539730) acquired 26% stake in Goodman Vetcare Private Limited.",
+              "body_snippet": "Fredun Pharmaceuticals Limited (BSE:539730) acquired 26% stake in Goodman Vetcare Private Limited on September 22, 2026. Post-acquisition, Fredun Pharmaceuticals Limited will hold a 26% stake in Goodman Vetcare Private Limited. The strategic partnership aims to accelerate Goodman Vetcare's growth, with an ambition to become India’s largest pet-care retail chain. The transaction is part of a strategy to build an integrated pet-health platform in India. For the period ending March 31, 2026, Goodma",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "GRANULES",
+              "date": "2026-11-05T00:02:57.000Z",
+              "title": "Granules India Limited Just Missed EPS By 18%: Here's What Analysts Think Will Happen Next",
+              "body_snippet": "Granules India Limited ( NSE:GRANULES ) shareholders are probably feeling a little disappointed, since its shares fell...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": -1,
+              "intensity": 3
+            },
+            {
+              "ticker": "SAIPARENT",
+              "date": "2026-10-05T00:00:00.000Z",
+              "title": "Sai Parenteral's Limited (NSEI:SAIPARENT) completed the acquisition of 60% stake in Prathyak Laboratories Private Limited.",
+              "body_snippet": "Sai Parenteral's Limited (NSEI:SAIPARENT) entered into a non-binding agreement to acquire 60% stake in Prathyak Laboratories Private Limited for INR 150 million on August 11, 2026. The remaining 40% stake Will be acquired within 2 years at the same valuation as the initial 60% (~Rs. 12 cr), from internal accruals. In a related transaction Sai Parenteral's Limited signed a letter of intent to acquire 60% stake in Saicriti Pharma Private Limited for approximately INR 840 million. The investment wi",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            }
+          ]
+        },
+        "12_24m": {
+          "horizon": "12_24m",
+          "trust_score": 63.37,
+          "trust_factors": [
+            {
+              "key": "evidence",
+              "label": "Evidence volume",
+              "score": 1,
+              "weight": 25,
+              "contribution": 25,
+              "detail": "265 classified 90-day news items; cap is 50."
+            },
+            {
+              "key": "breadth",
+              "label": "Sector breadth",
+              "score": 0.29,
+              "weight": 20,
+              "contribution": 5.71,
+              "detail": "29% of sector tickers carry a 90-day signal."
+            },
+            {
+              "key": "stability",
+              "label": "Signal stability",
+              "score": 0.79,
+              "weight": 15,
+              "contribution": 11.92,
+              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
+            },
+            {
+              "key": "agreement",
+              "label": "Macro / external agreement",
+              "score": 0.55,
+              "weight": 15,
+              "contribution": 8.25,
+              "detail": "No decisive macro/external sector signal.",
+              "status": "UNCORROBORATED"
+            },
+            {
+              "key": "classifier_quality",
+              "label": "Classifier quality",
+              "score": 0.3,
+              "weight": 10,
+              "contribution": 2.99,
+              "detail": "Average retained classifier confidence in the 90-day evidence window."
+            },
+            {
+              "key": "price_confirmation",
+              "label": "Sector-index confirmation",
+              "score": 0.55,
+              "weight": 10,
+              "contribution": 5.5,
+              "detail": "No usable sector-index confirmation yet.",
+              "status": "UNCORROBORATED",
+              "price_context": null
+            },
+            {
+              "key": "freshness",
+              "label": "Freshness",
+              "score": 0.8,
+              "weight": 5,
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
+              "status": "FRESH"
+            }
+          ],
+          "bottom_up": {
+            "score": 0.8319404154332621,
+            "breadth_pct": 0.2857142857142857,
+            "n_tickers": 63,
+            "n_news": 265,
+            "avg_confidence": 0.2991698113207563,
+            "catalyst_proximity_count": 1,
+            "top_themes": [
+              {
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.10121548740239877
+              },
+              {
+                "theme": "M_AND_A",
+                "pct": 0.05989184284282087
+              },
+              {
+                "theme": "MARGIN_MOVE",
+                "pct": 0.018970311665312874
+              }
+            ]
+          },
+          "top_down": {
+            "score": 0,
+            "regime": "OIL_SHOCK",
+            "reason": null,
+            "status": "UNCORROBORATED"
+          },
+          "cross_check": "NEUTRAL",
+          "composite": 0.8319404154332621,
+          "growth_rank_score": 0.8319404154332621,
+          "outlook_label": "TAILWIND",
+          "confidence": "MED",
+          "evidence_top5": [
+            {
+              "ticker": "ACUTAAS",
+              "date": "2026-10-01T06:13:56.000Z",
+              "title": "ACUTAAS: Richer P/E Assumptions Outrun Lower Margin Expectations",
+              "body_snippet": "Analysts have lifted the Acutaas Chemicals price target from ₹1,423 to about ₹1,815, reflecting updated assumptions for revenue growth, profit margin and future P/E multiples in their valuation work. What’s in the News for Acutaas Chemicals A board meeting is scheduled on Sep 24, 2026 to consider the acquisition of 100% share capital of Enchem Ami Organics Private Limited, a step down subsidiary of Acutaas Chemicals, as per details in Annexure A.",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "BLISSGVS",
+              "date": "2026-09-28T00:00:00.000Z",
+              "title": "Anupam Rasayan India Ltd (NSEI:ANURAS) completed the acquisition of an additional 43.30% stake in Bliss GVS Pharma Limited (BSE:506197) from Shruti Vishal Rao, Vibha Gagan Sharma, Narsimha Shibroor Kamath, Gautam Rasiklal Ashra, Arjun Gautam Ashra and Gulbarga Trading and Investment Private Limited.",
+              "body_snippet": "Anupam Rasayan India Ltd (NSEI:ANURAS) entered into a share purchase agreement to acquire an additional 43.30% stake in Bliss GVS Pharma Limited (BSE:506197) from Shruti Vishal Rao, Vibha Gagan Sharma, Narsimha Shibroor Kamath, Gautam Rasiklal Ashra, Arjun Gautam Ashra and Gulbarga Trading and Investment Private Limited for INR 13.7 billion on May 23, 2026. A cash consideration of INR 13.7 billion valued at INR 299 per share will be paid by Anupam Rasayan India Ltd. As part of consideration, INR",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "FREDUN",
+              "date": "2026-09-22T00:00:00.000Z",
+              "title": "Fredun Pharmaceuticals Limited (BSE:539730) acquired 26% stake in Goodman Vetcare Private Limited.",
+              "body_snippet": "Fredun Pharmaceuticals Limited (BSE:539730) acquired 26% stake in Goodman Vetcare Private Limited on September 22, 2026. Post-acquisition, Fredun Pharmaceuticals Limited will hold a 26% stake in Goodman Vetcare Private Limited. The strategic partnership aims to accelerate Goodman Vetcare's growth, with an ambition to become India’s largest pet-care retail chain. The transaction is part of a strategy to build an integrated pet-health platform in India. For the period ending March 31, 2026, Goodma",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            },
+            {
+              "ticker": "GRANULES",
+              "date": "2026-11-05T00:02:57.000Z",
+              "title": "Granules India Limited Just Missed EPS By 18%: Here's What Analysts Think Will Happen Next",
+              "body_snippet": "Granules India Limited ( NSE:GRANULES ) shareholders are probably feeling a little disappointed, since its shares fell...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": -1,
+              "intensity": 3
+            },
+            {
+              "ticker": "SAIPARENT",
+              "date": "2026-10-05T00:00:00.000Z",
+              "title": "Sai Parenteral's Limited (NSEI:SAIPARENT) completed the acquisition of 60% stake in Prathyak Laboratories Private Limited.",
+              "body_snippet": "Sai Parenteral's Limited (NSEI:SAIPARENT) entered into a non-binding agreement to acquire 60% stake in Prathyak Laboratories Private Limited for INR 150 million on August 11, 2026. The remaining 40% stake Will be acquired within 2 years at the same valuation as the initial 60% (~Rs. 12 cr), from internal accruals. In a related transaction Sai Parenteral's Limited signed a letter of intent to acquire 60% stake in Saicriti Pharma Private Limited for approximately INR 840 million. The investment wi",
+              "route_hint": "",
+              "theme": "M_AND_A",
+              "sign": 1,
+              "intensity": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sector": "Tech",
+      "n_tickers_total": 55,
+      "horizons": {
+        "3_12m": {
+          "horizon": "3_12m",
+          "trust_score": 61.81,
+          "trust_factors": [
+            {
+              "key": "evidence",
+              "label": "Evidence volume",
+              "score": 1,
+              "weight": 25,
+              "contribution": 25,
+              "detail": "259 classified 90-day news items; cap is 50."
+            },
+            {
+              "key": "breadth",
+              "label": "Sector breadth",
+              "score": 0.24,
+              "weight": 20,
+              "contribution": 4.73,
+              "detail": "24% of sector tickers carry a 90-day signal."
+            },
+            {
+              "key": "stability",
+              "label": "Signal stability",
+              "score": 0.76,
+              "weight": 15,
+              "contribution": 11.35,
+              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
+            },
+            {
+              "key": "agreement",
+              "label": "Macro / external agreement",
+              "score": 0.55,
+              "weight": 15,
+              "contribution": 8.25,
+              "detail": "No decisive macro/external sector signal.",
+              "status": "UNCORROBORATED"
+            },
+            {
+              "key": "classifier_quality",
+              "label": "Classifier quality",
+              "score": 0.3,
+              "weight": 10,
+              "contribution": 2.98,
+              "detail": "Average retained classifier confidence in the 90-day evidence window."
+            },
+            {
+              "key": "price_confirmation",
+              "label": "Sector-index confirmation",
+              "score": 0.55,
+              "weight": 10,
+              "contribution": 5.5,
+              "detail": "No usable sector-index confirmation yet.",
+              "status": "UNCORROBORATED",
+              "price_context": null
+            },
+            {
+              "key": "freshness",
+              "label": "Freshness",
+              "score": 0.8,
+              "weight": 5,
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
+              "status": "FRESH"
+            }
+          ],
+          "bottom_up": {
+            "score": 0.6165402835095781,
+            "breadth_pct": 0.23636363636363641,
+            "n_tickers": 55,
+            "n_news": 259,
+            "avg_confidence": 0.29837837837837966,
+            "catalyst_proximity_count": 4,
+            "top_themes": [
+              {
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.06818334735071488
+              },
+              {
+                "theme": "M_AND_A",
+                "pct": 0.05945332211942809
+              },
+              {
+                "theme": "CAPACITY_CAPEX",
+                "pct": 0.03887300252312868
+              }
+            ]
+          },
+          "top_down": {
+            "score": 0,
+            "regime": "OIL_SHOCK",
+            "reason": null,
+            "status": "UNCORROBORATED"
+          },
+          "cross_check": "NEUTRAL",
+          "composite": 0.6165402835095781,
+          "growth_rank_score": 0.6165402835095781,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -2629,7 +3245,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 63.41,
+          "trust_score": 62.47,
           "trust_factors": [
             {
               "key": "evidence",
@@ -2637,7 +3253,7 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "253 classified 90-day news items; cap is 50."
+              "detail": "259 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
@@ -2667,9 +3283,9 @@
             {
               "key": "classifier_quality",
               "label": "Classifier quality",
-              "score": 0.29,
+              "score": 0.3,
               "weight": 10,
-              "contribution": 2.92,
+              "contribution": 2.98,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -2685,44 +3301,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.881811264284061,
+            "score": 0.8819842396587292,
             "breadth_pct": 0.23636363636363641,
             "n_tickers": 55,
-            "n_news": 253,
-            "avg_confidence": 0.29169960474308404,
-            "catalyst_proximity_count": 3,
+            "n_news": 259,
+            "avg_confidence": 0.29837837837837966,
+            "catalyst_proximity_count": 4,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.08313048951018909
+                "pct": 0.08246425567703952
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.06040780292552938
+                "pct": 0.05989066442388562
               },
               {
                 "theme": "CAPACITY_CAPEX",
-                "pct": 0.02801909827118882
+                "pct": 0.027636669470142976
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.881811264284061,
-          "growth_rank_score": 0.881811264284061,
+          "composite": 0.8819842396587292,
+          "growth_rank_score": 0.8819842396587292,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -2782,11 +3398,11 @@
     },
     {
       "sector": "Consumer Durables",
-      "n_tickers_total": 319,
+      "n_tickers_total": 318,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 61.76,
+          "trust_score": 60.77,
           "trust_factors": [
             {
               "key": "evidence",
@@ -2794,14 +3410,14 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "924 classified 90-day news items; cap is 50."
+              "detail": "914 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
               "score": 0.09,
               "weight": 20,
-              "contribution": 1.77,
+              "contribution": 1.78,
               "detail": "9% of sector tickers carry a 90-day signal."
             },
             {
@@ -2842,44 +3458,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.57245768673564,
-            "breadth_pct": 0.08873720136518769,
-            "n_tickers": 293,
-            "n_news": 924,
-            "avg_confidence": 0.23993506493506198,
+            "score": 0.5724535304536151,
+            "breadth_pct": 0.08904109589041095,
+            "n_tickers": 292,
+            "n_news": 914,
+            "avg_confidence": 0.24037199124726186,
             "catalyst_proximity_count": 8,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.05269452782982109
+                "pct": 0.053751601231149346
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.023042939406110387
+                "pct": 0.023539346484418553
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.00872590240002848
+                "pct": 0.008903466110322363
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.57245768673564,
-          "growth_rank_score": 0.57245768673564,
+          "composite": 0.5724535304536151,
+          "growth_rank_score": 0.5724535304536151,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -2937,7 +3553,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 61.61,
+          "trust_score": 60.62,
           "trust_factors": [
             {
               "key": "evidence",
@@ -2945,14 +3561,14 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "924 classified 90-day news items; cap is 50."
+              "detail": "914 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
               "score": 0.09,
               "weight": 20,
-              "contribution": 1.77,
+              "contribution": 1.78,
               "detail": "9% of sector tickers carry a 90-day signal."
             },
             {
@@ -2993,44 +3609,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.6288237733518761,
-            "breadth_pct": 0.08873720136518769,
-            "n_tickers": 293,
-            "n_news": 924,
-            "avg_confidence": 0.23993506493506198,
+            "score": 0.6287863120353698,
+            "breadth_pct": 0.08904109589041095,
+            "n_tickers": 292,
+            "n_news": 914,
+            "avg_confidence": 0.24037199124726186,
             "catalyst_proximity_count": 8,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.04598481805736449
+                "pct": 0.046469430084545
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.018634991057837336
+                "pct": 0.018838658262109762
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.006671534360579264
+                "pct": 0.00674790189788242
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0.6288237733518761,
-          "growth_rank_score": 0.6288237733518761,
+          "composite": 0.6287863120353698,
+          "growth_rank_score": 0.6287863120353698,
           "outlook_label": "TAILWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -3089,12 +3705,218 @@
       }
     },
     {
+      "sector": "Oil & Gas",
+      "n_tickers_total": 18,
+      "horizons": {
+        "3_12m": {
+          "horizon": "3_12m",
+          "trust_score": 42.76,
+          "trust_factors": [
+            {
+              "key": "evidence",
+              "label": "Evidence volume",
+              "score": 0,
+              "weight": 25,
+              "contribution": 0,
+              "detail": "0 classified 90-day news items; cap is 50."
+            },
+            {
+              "key": "breadth",
+              "label": "Sector breadth",
+              "score": 0,
+              "weight": 20,
+              "contribution": 0,
+              "detail": "0% of sector tickers carry a 90-day signal."
+            },
+            {
+              "key": "stability",
+              "label": "Signal stability",
+              "score": 0.78,
+              "weight": 15,
+              "contribution": 11.76,
+              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
+            },
+            {
+              "key": "agreement",
+              "label": "Macro / external agreement",
+              "score": 1,
+              "weight": 15,
+              "contribution": 15,
+              "detail": "Macro/external signal confirms the bottom-up direction.",
+              "status": "CONFIRMING"
+            },
+            {
+              "key": "classifier_quality",
+              "label": "Classifier quality",
+              "score": 0.65,
+              "weight": 10,
+              "contribution": 6.5,
+              "detail": "Average retained classifier confidence in the 90-day evidence window."
+            },
+            {
+              "key": "price_confirmation",
+              "label": "Sector-index confirmation",
+              "score": 0.55,
+              "weight": 10,
+              "contribution": 5.5,
+              "detail": "No usable sector-index confirmation yet.",
+              "status": "UNCORROBORATED",
+              "price_context": null
+            },
+            {
+              "key": "freshness",
+              "label": "Freshness",
+              "score": 0.8,
+              "weight": 5,
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
+              "status": "FRESH"
+            }
+          ],
+          "bottom_up": {
+            "score": 0.12975341546199448,
+            "breadth_pct": 0,
+            "n_tickers": 0,
+            "n_news": 0,
+            "avg_confidence": 0,
+            "catalyst_proximity_count": 0,
+            "top_themes": [
+              {
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.018421052631578946
+              },
+              {
+                "theme": "M_AND_A",
+                "pct": 0.003947368421052632
+              },
+              {
+                "theme": "ORDER_WINS",
+                "pct": 0.003947368421052632
+              }
+            ]
+          },
+          "top_down": {
+            "score": 1,
+            "regime": "OIL_SHOCK",
+            "reason": "Higher oil prices and new drilling venture boost earnings outlook",
+            "status": "AVAILABLE"
+          },
+          "cross_check": "PARTIAL",
+          "composite": 0.5648767077309973,
+          "growth_rank_score": 0.5648767077309973,
+          "outlook_label": "TAILWIND",
+          "confidence": "LOW",
+          "evidence_top5": []
+        },
+        "12_24m": {
+          "horizon": "12_24m",
+          "trust_score": 41.67,
+          "trust_factors": [
+            {
+              "key": "evidence",
+              "label": "Evidence volume",
+              "score": 0,
+              "weight": 25,
+              "contribution": 0,
+              "detail": "0 classified 90-day news items; cap is 50."
+            },
+            {
+              "key": "breadth",
+              "label": "Sector breadth",
+              "score": 0,
+              "weight": 20,
+              "contribution": 0,
+              "detail": "0% of sector tickers carry a 90-day signal."
+            },
+            {
+              "key": "stability",
+              "label": "Signal stability",
+              "score": 0.71,
+              "weight": 15,
+              "contribution": 10.67,
+              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
+            },
+            {
+              "key": "agreement",
+              "label": "Macro / external agreement",
+              "score": 1,
+              "weight": 15,
+              "contribution": 15,
+              "detail": "Macro/external signal confirms the bottom-up direction.",
+              "status": "CONFIRMING"
+            },
+            {
+              "key": "classifier_quality",
+              "label": "Classifier quality",
+              "score": 0.65,
+              "weight": 10,
+              "contribution": 6.5,
+              "detail": "Average retained classifier confidence in the 90-day evidence window."
+            },
+            {
+              "key": "price_confirmation",
+              "label": "Sector-index confirmation",
+              "score": 0.55,
+              "weight": 10,
+              "contribution": 5.5,
+              "detail": "No usable sector-index confirmation yet.",
+              "status": "UNCORROBORATED",
+              "price_context": null
+            },
+            {
+              "key": "freshness",
+              "label": "Freshness",
+              "score": 0.8,
+              "weight": 5,
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
+              "status": "FRESH"
+            }
+          ],
+          "bottom_up": {
+            "score": 0.38926024638598344,
+            "breadth_pct": 0,
+            "n_tickers": 0,
+            "n_news": 0,
+            "avg_confidence": 0,
+            "catalyst_proximity_count": 0,
+            "top_themes": [
+              {
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.05526315789473684
+              },
+              {
+                "theme": "M_AND_A",
+                "pct": 0.011842105263157893
+              },
+              {
+                "theme": "ORDER_WINS",
+                "pct": 0.011842105263157893
+              }
+            ]
+          },
+          "top_down": {
+            "score": 1,
+            "regime": "OIL_SHOCK",
+            "reason": "Higher oil prices and new drilling venture boost earnings outlook",
+            "status": "AVAILABLE"
+          },
+          "cross_check": "PARTIAL",
+          "composite": 0.6946301231929917,
+          "growth_rank_score": 0.6946301231929917,
+          "outlook_label": "TAILWIND",
+          "confidence": "LOW",
+          "evidence_top5": []
+        }
+      }
+    },
+    {
       "sector": "Insurance",
       "n_tickers_total": 3,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 62.2,
+          "trust_score": 61.2,
           "trust_factors": [
             {
               "key": "evidence",
@@ -3150,10 +3972,10 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
@@ -3167,21 +3989,21 @@
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.07128883774453394
+                "pct": 0.07167832167832167
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.06369390103567318
+                "pct": 0.06398601398601397
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.06116225546605293
+                "pct": 0.06142191142191142
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
@@ -3245,7 +4067,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 63.87,
+          "trust_score": 62.87,
           "trust_factors": [
             {
               "key": "evidence",
@@ -3301,10 +4123,10 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
@@ -3318,21 +4140,21 @@
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.13204833141542002
+                "pct": 0.1332167832167832
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.10926352128883773
+                "pct": 0.11013986013986013
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.10166858457997698
+                "pct": 0.10244755244755244
               }
             ]
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
@@ -3397,336 +4219,28 @@
       }
     },
     {
-      "sector": "Pharmaceuticals & Biotech",
-      "n_tickers_total": 66,
-      "horizons": {
-        "3_12m": {
-          "horizon": "3_12m",
-          "trust_score": 63.63,
-          "trust_factors": [
-            {
-              "key": "evidence",
-              "label": "Evidence volume",
-              "score": 1,
-              "weight": 25,
-              "contribution": 25,
-              "detail": "269 classified 90-day news items; cap is 50."
-            },
-            {
-              "key": "breadth",
-              "label": "Sector breadth",
-              "score": 0.27,
-              "weight": 20,
-              "contribution": 5.4,
-              "detail": "27% of sector tickers carry a 90-day signal."
-            },
-            {
-              "key": "stability",
-              "label": "Signal stability",
-              "score": 0.77,
-              "weight": 15,
-              "contribution": 11.56,
-              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
-            },
-            {
-              "key": "agreement",
-              "label": "Macro / external agreement",
-              "score": 0.55,
-              "weight": 15,
-              "contribution": 8.25,
-              "detail": "No decisive macro/external sector signal.",
-              "status": "UNCORROBORATED"
-            },
-            {
-              "key": "classifier_quality",
-              "label": "Classifier quality",
-              "score": 0.29,
-              "weight": 10,
-              "contribution": 2.92,
-              "detail": "Average retained classifier confidence in the 90-day evidence window."
-            },
-            {
-              "key": "price_confirmation",
-              "label": "Sector-index confirmation",
-              "score": 0.55,
-              "weight": 10,
-              "contribution": 5.5,
-              "detail": "No usable sector-index confirmation yet.",
-              "status": "UNCORROBORATED",
-              "price_context": null
-            },
-            {
-              "key": "freshness",
-              "label": "Freshness",
-              "score": 1,
-              "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
-              "status": "FRESH"
-            }
-          ],
-          "bottom_up": {
-            "score": 0.4952664858109814,
-            "breadth_pct": 0.2698412698412698,
-            "n_tickers": 63,
-            "n_news": 269,
-            "avg_confidence": 0.2917472118959124,
-            "catalyst_proximity_count": 1,
-            "top_themes": [
-              {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.05666371289322109
-              },
-              {
-                "theme": "M_AND_A",
-                "pct": 0.04810738683784814
-              },
-              {
-                "theme": "MARGIN_MOVE",
-                "pct": 0.03328682857466693
-              }
-            ]
-          },
-          "top_down": {
-            "score": 0,
-            "regime": "RATE_HIKE",
-            "reason": null,
-            "status": "UNCORROBORATED"
-          },
-          "cross_check": "NEUTRAL",
-          "composite": 0.4952664858109814,
-          "growth_rank_score": 0.4952664858109814,
-          "outlook_label": "TAILWIND",
-          "confidence": "MED",
-          "evidence_top5": [
-            {
-              "ticker": "ACUTAAS",
-              "date": "2026-10-01T06:13:56.000Z",
-              "title": "ACUTAAS: Richer P/E Assumptions Outrun Lower Margin Expectations",
-              "body_snippet": "Analysts have lifted the Acutaas Chemicals price target from ₹1,423 to about ₹1,815, reflecting updated assumptions for revenue growth, profit margin and future P/E multiples in their valuation work. What’s in the News for Acutaas Chemicals A board meeting is scheduled on Sep 24, 2026 to consider the acquisition of 100% share capital of Enchem Ami Organics Private Limited, a step down subsidiary of Acutaas Chemicals, as per details in Annexure A.",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "BLISSGVS",
-              "date": "2026-09-28T00:00:00.000Z",
-              "title": "Anupam Rasayan India Ltd (NSEI:ANURAS) completed the acquisition of an additional 43.30% stake in Bliss GVS Pharma Limited (BSE:506197) from Shruti Vishal Rao, Vibha Gagan Sharma, Narsimha Shibroor Kamath, Gautam Rasiklal Ashra, Arjun Gautam Ashra and Gulbarga Trading and Investment Private Limited.",
-              "body_snippet": "Anupam Rasayan India Ltd (NSEI:ANURAS) entered into a share purchase agreement to acquire an additional 43.30% stake in Bliss GVS Pharma Limited (BSE:506197) from Shruti Vishal Rao, Vibha Gagan Sharma, Narsimha Shibroor Kamath, Gautam Rasiklal Ashra, Arjun Gautam Ashra and Gulbarga Trading and Investment Private Limited for INR 13.7 billion on May 23, 2026. A cash consideration of INR 13.7 billion valued at INR 299 per share will be paid by Anupam Rasayan India Ltd. As part of consideration, INR",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "FREDUN",
-              "date": "2026-09-22T00:00:00.000Z",
-              "title": "Fredun Pharmaceuticals Limited (BSE:539730) acquired 26% stake in Goodman Vetcare Private Limited.",
-              "body_snippet": "Fredun Pharmaceuticals Limited (BSE:539730) acquired 26% stake in Goodman Vetcare Private Limited on September 22, 2026. Post-acquisition, Fredun Pharmaceuticals Limited will hold a 26% stake in Goodman Vetcare Private Limited. The strategic partnership aims to accelerate Goodman Vetcare's growth, with an ambition to become India’s largest pet-care retail chain. The transaction is part of a strategy to build an integrated pet-health platform in India. For the period ending March 31, 2026, Goodma",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "GRANULES",
-              "date": "2026-11-05T00:02:57.000Z",
-              "title": "Granules India Limited Just Missed EPS By 18%: Here's What Analysts Think Will Happen Next",
-              "body_snippet": "Granules India Limited ( NSE:GRANULES ) shareholders are probably feeling a little disappointed, since its shares fell...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": -1,
-              "intensity": 3
-            },
-            {
-              "ticker": "SAIPARENT",
-              "date": "2026-10-05T00:00:00.000Z",
-              "title": "Sai Parenteral's Limited (NSEI:SAIPARENT) completed the acquisition of 60% stake in Prathyak Laboratories Private Limited.",
-              "body_snippet": "Sai Parenteral's Limited (NSEI:SAIPARENT) entered into a non-binding agreement to acquire 60% stake in Prathyak Laboratories Private Limited for INR 150 million on August 11, 2026. The remaining 40% stake Will be acquired within 2 years at the same valuation as the initial 60% (~Rs. 12 cr), from internal accruals. In a related transaction Sai Parenteral's Limited signed a letter of intent to acquire 60% stake in Saicriti Pharma Private Limited for approximately INR 840 million. The investment wi",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            }
-          ]
-        },
-        "12_24m": {
-          "horizon": "12_24m",
-          "trust_score": 63,
-          "trust_factors": [
-            {
-              "key": "evidence",
-              "label": "Evidence volume",
-              "score": 1,
-              "weight": 25,
-              "contribution": 25,
-              "detail": "269 classified 90-day news items; cap is 50."
-            },
-            {
-              "key": "breadth",
-              "label": "Sector breadth",
-              "score": 0.27,
-              "weight": 20,
-              "contribution": 5.4,
-              "detail": "27% of sector tickers carry a 90-day signal."
-            },
-            {
-              "key": "stability",
-              "label": "Signal stability",
-              "score": 0.73,
-              "weight": 15,
-              "contribution": 10.93,
-              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
-            },
-            {
-              "key": "agreement",
-              "label": "Macro / external agreement",
-              "score": 0.55,
-              "weight": 15,
-              "contribution": 8.25,
-              "detail": "No decisive macro/external sector signal.",
-              "status": "UNCORROBORATED"
-            },
-            {
-              "key": "classifier_quality",
-              "label": "Classifier quality",
-              "score": 0.29,
-              "weight": 10,
-              "contribution": 2.92,
-              "detail": "Average retained classifier confidence in the 90-day evidence window."
-            },
-            {
-              "key": "price_confirmation",
-              "label": "Sector-index confirmation",
-              "score": 0.55,
-              "weight": 10,
-              "contribution": 5.5,
-              "detail": "No usable sector-index confirmation yet.",
-              "status": "UNCORROBORATED",
-              "price_context": null
-            },
-            {
-              "key": "freshness",
-              "label": "Freshness",
-              "score": 1,
-              "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
-              "status": "FRESH"
-            }
-          ],
-          "bottom_up": {
-            "score": 0.7957499647611236,
-            "breadth_pct": 0.2698412698412698,
-            "n_tickers": 63,
-            "n_news": 269,
-            "avg_confidence": 0.2917472118959124,
-            "catalyst_proximity_count": 1,
-            "top_themes": [
-              {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.09720425343376163
-              },
-              {
-                "theme": "M_AND_A",
-                "pct": 0.05166489783721961
-              },
-              {
-                "theme": "MARGIN_MOVE",
-                "pct": 0.019006501736200554
-              }
-            ]
-          },
-          "top_down": {
-            "score": 0,
-            "regime": "RATE_HIKE",
-            "reason": null,
-            "status": "UNCORROBORATED"
-          },
-          "cross_check": "NEUTRAL",
-          "composite": 0.7957499647611236,
-          "growth_rank_score": 0.7957499647611236,
-          "outlook_label": "TAILWIND",
-          "confidence": "MED",
-          "evidence_top5": [
-            {
-              "ticker": "ACUTAAS",
-              "date": "2026-10-01T06:13:56.000Z",
-              "title": "ACUTAAS: Richer P/E Assumptions Outrun Lower Margin Expectations",
-              "body_snippet": "Analysts have lifted the Acutaas Chemicals price target from ₹1,423 to about ₹1,815, reflecting updated assumptions for revenue growth, profit margin and future P/E multiples in their valuation work. What’s in the News for Acutaas Chemicals A board meeting is scheduled on Sep 24, 2026 to consider the acquisition of 100% share capital of Enchem Ami Organics Private Limited, a step down subsidiary of Acutaas Chemicals, as per details in Annexure A.",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "BLISSGVS",
-              "date": "2026-09-28T00:00:00.000Z",
-              "title": "Anupam Rasayan India Ltd (NSEI:ANURAS) completed the acquisition of an additional 43.30% stake in Bliss GVS Pharma Limited (BSE:506197) from Shruti Vishal Rao, Vibha Gagan Sharma, Narsimha Shibroor Kamath, Gautam Rasiklal Ashra, Arjun Gautam Ashra and Gulbarga Trading and Investment Private Limited.",
-              "body_snippet": "Anupam Rasayan India Ltd (NSEI:ANURAS) entered into a share purchase agreement to acquire an additional 43.30% stake in Bliss GVS Pharma Limited (BSE:506197) from Shruti Vishal Rao, Vibha Gagan Sharma, Narsimha Shibroor Kamath, Gautam Rasiklal Ashra, Arjun Gautam Ashra and Gulbarga Trading and Investment Private Limited for INR 13.7 billion on May 23, 2026. A cash consideration of INR 13.7 billion valued at INR 299 per share will be paid by Anupam Rasayan India Ltd. As part of consideration, INR",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "FREDUN",
-              "date": "2026-09-22T00:00:00.000Z",
-              "title": "Fredun Pharmaceuticals Limited (BSE:539730) acquired 26% stake in Goodman Vetcare Private Limited.",
-              "body_snippet": "Fredun Pharmaceuticals Limited (BSE:539730) acquired 26% stake in Goodman Vetcare Private Limited on September 22, 2026. Post-acquisition, Fredun Pharmaceuticals Limited will hold a 26% stake in Goodman Vetcare Private Limited. The strategic partnership aims to accelerate Goodman Vetcare's growth, with an ambition to become India’s largest pet-care retail chain. The transaction is part of a strategy to build an integrated pet-health platform in India. For the period ending March 31, 2026, Goodma",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "GRANULES",
-              "date": "2026-11-05T00:02:57.000Z",
-              "title": "Granules India Limited Just Missed EPS By 18%: Here's What Analysts Think Will Happen Next",
-              "body_snippet": "Granules India Limited ( NSE:GRANULES ) shareholders are probably feeling a little disappointed, since its shares fell...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": -1,
-              "intensity": 3
-            },
-            {
-              "ticker": "SAIPARENT",
-              "date": "2026-10-05T00:00:00.000Z",
-              "title": "Sai Parenteral's Limited (NSEI:SAIPARENT) completed the acquisition of 60% stake in Prathyak Laboratories Private Limited.",
-              "body_snippet": "Sai Parenteral's Limited (NSEI:SAIPARENT) entered into a non-binding agreement to acquire 60% stake in Prathyak Laboratories Private Limited for INR 150 million on August 11, 2026. The remaining 40% stake Will be acquired within 2 years at the same valuation as the initial 60% (~Rs. 12 cr), from internal accruals. In a related transaction Sai Parenteral's Limited signed a letter of intent to acquire 60% stake in Saicriti Pharma Private Limited for approximately INR 840 million. The investment wi",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            }
-          ]
-        }
-      }
-    },
-    {
       "sector": "Household",
-      "n_tickers_total": 15,
+      "n_tickers_total": 16,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 54.97,
+          "trust_score": 55.87,
           "trust_factors": [
             {
               "key": "evidence",
               "label": "Evidence volume",
-              "score": 0.92,
+              "score": 1,
               "weight": 25,
-              "contribution": 23,
-              "detail": "46 classified 90-day news items; cap is 50."
+              "contribution": 25,
+              "detail": "52 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.07,
+              "score": 0.06,
               "weight": 20,
-              "contribution": 1.33,
-              "detail": "7% of sector tickers carry a 90-day signal."
+              "contribution": 1.25,
+              "detail": "6% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
@@ -3750,7 +4264,7 @@
               "label": "Classifier quality",
               "score": 0.22,
               "weight": 10,
-              "contribution": 2.17,
+              "contribution": 2.15,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -3766,28 +4280,28 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
             "score": 0.4,
-            "breadth_pct": 0.06666666666666667,
-            "n_tickers": 15,
-            "n_news": 46,
-            "avg_confidence": 0.217391304347826,
+            "breadth_pct": 0.0625,
+            "n_tickers": 16,
+            "n_news": 52,
+            "avg_confidence": 0.21538461538461523,
             "catalyst_proximity_count": 0,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.023775131758735114
+                "pct": 0.02123811008888196
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.005504587155963303
+                "pct": 0.0049586776859504135
               },
               {
                 "theme": "CAPACITY_CAPEX",
@@ -3797,7 +4311,7 @@
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
@@ -3821,23 +4335,23 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 55.53,
+          "trust_score": 56.43,
           "trust_factors": [
             {
               "key": "evidence",
               "label": "Evidence volume",
-              "score": 0.92,
+              "score": 1,
               "weight": 25,
-              "contribution": 23,
-              "detail": "46 classified 90-day news items; cap is 50."
+              "contribution": 25,
+              "detail": "52 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
               "label": "Sector breadth",
-              "score": 0.07,
+              "score": 0.06,
               "weight": 20,
-              "contribution": 1.33,
-              "detail": "7% of sector tickers carry a 90-day signal."
+              "contribution": 1.25,
+              "detail": "6% of sector tickers carry a 90-day signal."
             },
             {
               "key": "stability",
@@ -3861,7 +4375,7 @@
               "label": "Classifier quality",
               "score": 0.22,
               "weight": 10,
-              "contribution": 2.17,
+              "contribution": 2.15,
               "detail": "Average retained classifier confidence in the 90-day evidence window."
             },
             {
@@ -3877,28 +4391,28 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
             "score": 0.8,
-            "breadth_pct": 0.06666666666666667,
-            "n_tickers": 15,
-            "n_news": 46,
-            "avg_confidence": 0.217391304347826,
+            "breadth_pct": 0.0625,
+            "n_tickers": 16,
+            "n_news": 52,
+            "avg_confidence": 0.21538461538461523,
             "catalyst_proximity_count": 0,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.04579348038258833
+                "pct": 0.04107282083268361
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.01651376146788991
+                "pct": 0.01487603305785124
               },
               {
                 "theme": "CAPACITY_CAPEX",
@@ -3908,7 +4422,7 @@
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
@@ -3933,526 +4447,12 @@
       }
     },
     {
-      "sector": "Diversified Financials",
-      "n_tickers_total": 222,
-      "horizons": {
-        "3_12m": {
-          "horizon": "3_12m",
-          "trust_score": 61.75,
-          "trust_factors": [
-            {
-              "key": "evidence",
-              "label": "Evidence volume",
-              "score": 1,
-              "weight": 25,
-              "contribution": 25,
-              "detail": "687 classified 90-day news items; cap is 50."
-            },
-            {
-              "key": "breadth",
-              "label": "Sector breadth",
-              "score": 0.13,
-              "weight": 20,
-              "contribution": 2.6,
-              "detail": "13% of sector tickers carry a 90-day signal."
-            },
-            {
-              "key": "stability",
-              "label": "Signal stability",
-              "score": 0.86,
-              "weight": 15,
-              "contribution": 12.93,
-              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
-            },
-            {
-              "key": "agreement",
-              "label": "Macro / external agreement",
-              "score": 0.55,
-              "weight": 15,
-              "contribution": 8.25,
-              "detail": "No decisive macro/external sector signal.",
-              "status": "UNCORROBORATED"
-            },
-            {
-              "key": "classifier_quality",
-              "label": "Classifier quality",
-              "score": 0.25,
-              "weight": 10,
-              "contribution": 2.47,
-              "detail": "Average retained classifier confidence in the 90-day evidence window."
-            },
-            {
-              "key": "price_confirmation",
-              "label": "Sector-index confirmation",
-              "score": 0.55,
-              "weight": 10,
-              "contribution": 5.5,
-              "detail": "No usable sector-index confirmation yet.",
-              "status": "UNCORROBORATED",
-              "price_context": null
-            },
-            {
-              "key": "freshness",
-              "label": "Freshness",
-              "score": 1,
-              "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
-              "status": "FRESH"
-            }
-          ],
-          "bottom_up": {
-            "score": 0.15233963059423444,
-            "breadth_pct": 0.12980769230769226,
-            "n_tickers": 208,
-            "n_news": 687,
-            "avg_confidence": 0.24694323144104693,
-            "catalyst_proximity_count": 0,
-            "top_themes": [
-              {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.036547430232997245
-              },
-              {
-                "theme": "M_AND_A",
-                "pct": 0.008061597623453293
-              },
-              {
-                "theme": "MARGIN_MOVE",
-                "pct": 0.005266354493158617
-              }
-            ]
-          },
-          "top_down": {
-            "score": 0,
-            "regime": "RATE_HIKE",
-            "reason": null,
-            "status": "UNCORROBORATED"
-          },
-          "cross_check": "NEUTRAL",
-          "composite": 0.15233963059423444,
-          "growth_rank_score": 0.15233963059423444,
-          "outlook_label": "TAILWIND",
-          "confidence": "MED",
-          "evidence_top5": [
-            {
-              "ticker": "21STCENMGM",
-              "date": "2026-10-31T19:49:45.000Z",
-              "title": "Second quarter 2027 earnings released: EPS: ₹8.18 (vs ₹7.51 loss in 2Q 2026)",
-              "body_snippet": "Second quarter 2027 results: EPS: ₹8.18 (up from ₹7.51 loss in 2Q 2026). Net income: ₹85.9m (up ₹164.8m from 2Q 2026). Over the last 3 years on average, the company's share price growth rate has exceeded its earnings growth rate by 113 percentage points per year, which is a significant difference in performance.",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "GODREJPROP",
-              "date": "2026-10-27T00:59:07.000Z",
-              "title": "Godrej Properties Limited Just Missed EPS By 69%: Here's What Analysts Think Will Happen Next",
-              "body_snippet": "Last week, you might have seen that Godrej Properties Limited ( NSE:GODREJPROP ) released its quarterly result to the...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": -1,
-              "intensity": 3
-            },
-            {
-              "ticker": "IIFL",
-              "date": "2026-10-21T13:15:42.000Z",
-              "title": "IIFL: Stronger Margins Support A More Bullish Fair Value",
-              "body_snippet": "Analysts have raised the fair value estimate for IIFL Finance from about ₹540 to about ₹654, reflecting slightly lower assumed discount rates, a higher profit margin outlook and a modestly higher future P/E multiple, partly offset by more conservative revenue growth assumptions. What’s in the News for IIFL Finance Reports of M&A discussions involving Advent International and Temasek as potential buyers of Fairfax Financial Holdings’ stake in IIFL Finance, with Fairfax reportedly looking to sell ",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "NAM-INDIA",
-              "date": "2026-10-27T02:40:10.000Z",
-              "title": "Nippon Life India Asset Management Limited Just Missed EPS By 20%: Here's What Analysts Think Will Happen Next",
-              "body_snippet": "There's been a notable change in appetite for Nippon Life India Asset Management Limited ( NSE:NAM-INDIA ) shares in...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": -1,
-              "intensity": 3
-            },
-            {
-              "ticker": "PURVA",
-              "date": "2026-09-30T00:00:00.000Z",
-              "title": "Prishal Office Parks Iii Private Limited completed the acquisition of Purva Ruby Properties Private Limited from Puravankara Limited (NSEI:PURVA).",
-              "body_snippet": "Prishal Office Parks Iii Private Limited agreed to acquire Purva Ruby Properties Private Limited from Puravankara Limited (NSEI:PURVA) for INR 1.4 billion on June 26, 2026. Prishal Office Parks Iii Private Limited entered into Share Purchase Agreement to acquire Purva Ruby Properties Private Limited from Puravankara Limited (NSEI:PURVA) for INR 1.4 billion on July 6, 2026. A cash consideration of INR 1.45 billion will be paid by Prishal Office Parks Iii Private Limited. As part of consideration,",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            }
-          ]
-        },
-        "12_24m": {
-          "horizon": "12_24m",
-          "trust_score": 61.64,
-          "trust_factors": [
-            {
-              "key": "evidence",
-              "label": "Evidence volume",
-              "score": 1,
-              "weight": 25,
-              "contribution": 25,
-              "detail": "687 classified 90-day news items; cap is 50."
-            },
-            {
-              "key": "breadth",
-              "label": "Sector breadth",
-              "score": 0.13,
-              "weight": 20,
-              "contribution": 2.6,
-              "detail": "13% of sector tickers carry a 90-day signal."
-            },
-            {
-              "key": "stability",
-              "label": "Signal stability",
-              "score": 0.85,
-              "weight": 15,
-              "contribution": 12.82,
-              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
-            },
-            {
-              "key": "agreement",
-              "label": "Macro / external agreement",
-              "score": 0.55,
-              "weight": 15,
-              "contribution": 8.25,
-              "detail": "No decisive macro/external sector signal.",
-              "status": "UNCORROBORATED"
-            },
-            {
-              "key": "classifier_quality",
-              "label": "Classifier quality",
-              "score": 0.25,
-              "weight": 10,
-              "contribution": 2.47,
-              "detail": "Average retained classifier confidence in the 90-day evidence window."
-            },
-            {
-              "key": "price_confirmation",
-              "label": "Sector-index confirmation",
-              "score": 0.55,
-              "weight": 10,
-              "contribution": 5.5,
-              "detail": "No usable sector-index confirmation yet.",
-              "status": "UNCORROBORATED",
-              "price_context": null
-            },
-            {
-              "key": "freshness",
-              "label": "Freshness",
-              "score": 1,
-              "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
-              "status": "FRESH"
-            }
-          ],
-          "bottom_up": {
-            "score": 0.3224719481290398,
-            "breadth_pct": 0.12980769230769226,
-            "n_tickers": 208,
-            "n_news": 687,
-            "avg_confidence": 0.24694323144104693,
-            "catalyst_proximity_count": 0,
-            "top_themes": [
-              {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.06266426872096975
-              },
-              {
-                "theme": "M_AND_A",
-                "pct": 0.016767210452777462
-              },
-              {
-                "theme": "MARGIN_MOVE",
-                "pct": 0.007557305237717608
-              }
-            ]
-          },
-          "top_down": {
-            "score": 0,
-            "regime": "RATE_HIKE",
-            "reason": null,
-            "status": "UNCORROBORATED"
-          },
-          "cross_check": "NEUTRAL",
-          "composite": 0.3224719481290398,
-          "growth_rank_score": 0.3224719481290398,
-          "outlook_label": "TAILWIND",
-          "confidence": "MED",
-          "evidence_top5": [
-            {
-              "ticker": "21STCENMGM",
-              "date": "2026-10-31T19:49:45.000Z",
-              "title": "Second quarter 2027 earnings released: EPS: ₹8.18 (vs ₹7.51 loss in 2Q 2026)",
-              "body_snippet": "Second quarter 2027 results: EPS: ₹8.18 (up from ₹7.51 loss in 2Q 2026). Net income: ₹85.9m (up ₹164.8m from 2Q 2026). Over the last 3 years on average, the company's share price growth rate has exceeded its earnings growth rate by 113 percentage points per year, which is a significant difference in performance.",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "GODREJPROP",
-              "date": "2026-10-27T00:59:07.000Z",
-              "title": "Godrej Properties Limited Just Missed EPS By 69%: Here's What Analysts Think Will Happen Next",
-              "body_snippet": "Last week, you might have seen that Godrej Properties Limited ( NSE:GODREJPROP ) released its quarterly result to the...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": -1,
-              "intensity": 3
-            },
-            {
-              "ticker": "IIFL",
-              "date": "2026-10-21T13:15:42.000Z",
-              "title": "IIFL: Stronger Margins Support A More Bullish Fair Value",
-              "body_snippet": "Analysts have raised the fair value estimate for IIFL Finance from about ₹540 to about ₹654, reflecting slightly lower assumed discount rates, a higher profit margin outlook and a modestly higher future P/E multiple, partly offset by more conservative revenue growth assumptions. What’s in the News for IIFL Finance Reports of M&A discussions involving Advent International and Temasek as potential buyers of Fairfax Financial Holdings’ stake in IIFL Finance, with Fairfax reportedly looking to sell ",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            },
-            {
-              "ticker": "NAM-INDIA",
-              "date": "2026-10-27T02:40:10.000Z",
-              "title": "Nippon Life India Asset Management Limited Just Missed EPS By 20%: Here's What Analysts Think Will Happen Next",
-              "body_snippet": "There's been a notable change in appetite for Nippon Life India Asset Management Limited ( NSE:NAM-INDIA ) shares in...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": -1,
-              "intensity": 3
-            },
-            {
-              "ticker": "PURVA",
-              "date": "2026-09-30T00:00:00.000Z",
-              "title": "Prishal Office Parks Iii Private Limited completed the acquisition of Purva Ruby Properties Private Limited from Puravankara Limited (NSEI:PURVA).",
-              "body_snippet": "Prishal Office Parks Iii Private Limited agreed to acquire Purva Ruby Properties Private Limited from Puravankara Limited (NSEI:PURVA) for INR 1.4 billion on June 26, 2026. Prishal Office Parks Iii Private Limited entered into Share Purchase Agreement to acquire Purva Ruby Properties Private Limited from Puravankara Limited (NSEI:PURVA) for INR 1.4 billion on July 6, 2026. A cash consideration of INR 1.45 billion will be paid by Prishal Office Parks Iii Private Limited. As part of consideration,",
-              "route_hint": "",
-              "theme": "M_AND_A",
-              "sign": 1,
-              "intensity": 3
-            }
-          ]
-        }
-      }
-    },
-    {
-      "sector": "Oil & Gas",
-      "n_tickers_total": 18,
-      "horizons": {
-        "3_12m": {
-          "horizon": "3_12m",
-          "trust_score": 37,
-          "trust_factors": [
-            {
-              "key": "evidence",
-              "label": "Evidence volume",
-              "score": 0,
-              "weight": 25,
-              "contribution": 0,
-              "detail": "0 classified 90-day news items; cap is 50."
-            },
-            {
-              "key": "breadth",
-              "label": "Sector breadth",
-              "score": 0,
-              "weight": 20,
-              "contribution": 0,
-              "detail": "0% of sector tickers carry a 90-day signal."
-            },
-            {
-              "key": "stability",
-              "label": "Signal stability",
-              "score": 0.78,
-              "weight": 15,
-              "contribution": 11.75,
-              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
-            },
-            {
-              "key": "agreement",
-              "label": "Macro / external agreement",
-              "score": 0.55,
-              "weight": 15,
-              "contribution": 8.25,
-              "detail": "No decisive macro/external sector signal.",
-              "status": "UNCORROBORATED"
-            },
-            {
-              "key": "classifier_quality",
-              "label": "Classifier quality",
-              "score": 0.65,
-              "weight": 10,
-              "contribution": 6.5,
-              "detail": "Average retained classifier confidence in the 90-day evidence window."
-            },
-            {
-              "key": "price_confirmation",
-              "label": "Sector-index confirmation",
-              "score": 0.55,
-              "weight": 10,
-              "contribution": 5.5,
-              "detail": "No usable sector-index confirmation yet.",
-              "status": "UNCORROBORATED",
-              "price_context": null
-            },
-            {
-              "key": "freshness",
-              "label": "Freshness",
-              "score": 1,
-              "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
-              "status": "FRESH"
-            }
-          ],
-          "bottom_up": {
-            "score": 0.12982819232676585,
-            "breadth_pct": 0,
-            "n_tickers": 0,
-            "n_news": 0,
-            "avg_confidence": 0,
-            "catalyst_proximity_count": 0,
-            "top_themes": [
-              {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.018421052631578946
-              },
-              {
-                "theme": "M_AND_A",
-                "pct": 0.003947368421052632
-              },
-              {
-                "theme": "ORDER_WINS",
-                "pct": 0.003947368421052632
-              }
-            ]
-          },
-          "top_down": {
-            "score": 0,
-            "regime": "RATE_HIKE",
-            "reason": null,
-            "status": "UNCORROBORATED"
-          },
-          "cross_check": "NEUTRAL",
-          "composite": 0.12982819232676585,
-          "growth_rank_score": 0.12982819232676585,
-          "outlook_label": "NEUTRAL",
-          "confidence": "LOW",
-          "evidence_top5": []
-        },
-        "12_24m": {
-          "horizon": "12_24m",
-          "trust_score": 35.92,
-          "trust_factors": [
-            {
-              "key": "evidence",
-              "label": "Evidence volume",
-              "score": 0,
-              "weight": 25,
-              "contribution": 0,
-              "detail": "0 classified 90-day news items; cap is 50."
-            },
-            {
-              "key": "breadth",
-              "label": "Sector breadth",
-              "score": 0,
-              "weight": 20,
-              "contribution": 0,
-              "detail": "0% of sector tickers carry a 90-day signal."
-            },
-            {
-              "key": "stability",
-              "label": "Signal stability",
-              "score": 0.71,
-              "weight": 15,
-              "contribution": 10.67,
-              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
-            },
-            {
-              "key": "agreement",
-              "label": "Macro / external agreement",
-              "score": 0.55,
-              "weight": 15,
-              "contribution": 8.25,
-              "detail": "No decisive macro/external sector signal.",
-              "status": "UNCORROBORATED"
-            },
-            {
-              "key": "classifier_quality",
-              "label": "Classifier quality",
-              "score": 0.65,
-              "weight": 10,
-              "contribution": 6.5,
-              "detail": "Average retained classifier confidence in the 90-day evidence window."
-            },
-            {
-              "key": "price_confirmation",
-              "label": "Sector-index confirmation",
-              "score": 0.55,
-              "weight": 10,
-              "contribution": 5.5,
-              "detail": "No usable sector-index confirmation yet.",
-              "status": "UNCORROBORATED",
-              "price_context": null
-            },
-            {
-              "key": "freshness",
-              "label": "Freshness",
-              "score": 1,
-              "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
-              "status": "FRESH"
-            }
-          ],
-          "bottom_up": {
-            "score": 0.3894845769802975,
-            "breadth_pct": 0,
-            "n_tickers": 0,
-            "n_news": 0,
-            "avg_confidence": 0,
-            "catalyst_proximity_count": 0,
-            "top_themes": [
-              {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.05526315789473684
-              },
-              {
-                "theme": "M_AND_A",
-                "pct": 0.011842105263157893
-              },
-              {
-                "theme": "ORDER_WINS",
-                "pct": 0.011842105263157893
-              }
-            ]
-          },
-          "top_down": {
-            "score": 0,
-            "regime": "RATE_HIKE",
-            "reason": null,
-            "status": "UNCORROBORATED"
-          },
-          "cross_check": "NEUTRAL",
-          "composite": 0.3894845769802975,
-          "growth_rank_score": 0.3894845769802975,
-          "outlook_label": "TAILWIND",
-          "confidence": "LOW",
-          "evidence_top5": []
-        }
-      }
-    },
-    {
       "sector": "Transportation",
       "n_tickers_total": 1,
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 40.25,
+          "trust_score": 39.25,
           "trust_factors": [
             {
               "key": "evidence",
@@ -4508,10 +4508,10 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
@@ -4539,7 +4539,7 @@
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
@@ -4552,7 +4552,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 40.25,
+          "trust_score": 39.25,
           "trust_factors": [
             {
               "key": "evidence",
@@ -4608,10 +4608,10 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
@@ -4639,7 +4639,7 @@
           },
           "top_down": {
             "score": 0,
-            "regime": "RATE_HIKE",
+            "regime": "OIL_SHOCK",
             "reason": null,
             "status": "UNCORROBORATED"
           },
@@ -4649,6 +4649,314 @@
           "outlook_label": "NEUTRAL",
           "confidence": "LOW",
           "evidence_top5": []
+        }
+      }
+    },
+    {
+      "sector": "Software",
+      "n_tickers_total": 89,
+      "horizons": {
+        "3_12m": {
+          "horizon": "3_12m",
+          "trust_score": 58.03,
+          "trust_factors": [
+            {
+              "key": "evidence",
+              "label": "Evidence volume",
+              "score": 1,
+              "weight": 25,
+              "contribution": 25,
+              "detail": "375 classified 90-day news items; cap is 50."
+            },
+            {
+              "key": "breadth",
+              "label": "Sector breadth",
+              "score": 0.16,
+              "weight": 20,
+              "contribution": 3.22,
+              "detail": "16% of sector tickers carry a 90-day signal."
+            },
+            {
+              "key": "stability",
+              "label": "Signal stability",
+              "score": 0.64,
+              "weight": 15,
+              "contribution": 9.58,
+              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
+            },
+            {
+              "key": "agreement",
+              "label": "Macro / external agreement",
+              "score": 0.55,
+              "weight": 15,
+              "contribution": 8.25,
+              "detail": "No decisive macro/external sector signal.",
+              "status": "UNCORROBORATED"
+            },
+            {
+              "key": "classifier_quality",
+              "label": "Classifier quality",
+              "score": 0.25,
+              "weight": 10,
+              "contribution": 2.48,
+              "detail": "Average retained classifier confidence in the 90-day evidence window."
+            },
+            {
+              "key": "price_confirmation",
+              "label": "Sector-index confirmation",
+              "score": 0.55,
+              "weight": 10,
+              "contribution": 5.5,
+              "detail": "No usable sector-index confirmation yet.",
+              "status": "UNCORROBORATED",
+              "price_context": null
+            },
+            {
+              "key": "freshness",
+              "label": "Freshness",
+              "score": 0.8,
+              "weight": 5,
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
+              "status": "FRESH"
+            }
+          ],
+          "bottom_up": {
+            "score": -0.07981755864380252,
+            "breadth_pct": 0.16091954022988503,
+            "n_tickers": 87,
+            "n_news": 375,
+            "avg_confidence": 0.24794666666666831,
+            "catalyst_proximity_count": 0,
+            "top_themes": [
+              {
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.03608618617078854
+              },
+              {
+                "theme": "MARGIN_MOVE",
+                "pct": 0.0072621306123844195
+              },
+              {
+                "theme": "M_AND_A",
+                "pct": 0.004665379115463718
+              }
+            ]
+          },
+          "top_down": {
+            "score": 0,
+            "regime": "OIL_SHOCK",
+            "reason": null,
+            "status": "UNCORROBORATED"
+          },
+          "cross_check": "NEUTRAL",
+          "composite": -0.07981755864380252,
+          "growth_rank_score": -0.07981755864380252,
+          "outlook_label": "NEUTRAL",
+          "confidence": "MED",
+          "evidence_top5": [
+            {
+              "ticker": "3IINFOLTD",
+              "date": "2026-10-31T20:35:31.000Z",
+              "title": "Second quarter 2027 earnings released: EPS: ₹0.32 (vs ₹1.03 in 2Q 2026)",
+              "body_snippet": "Second quarter 2027 results: EPS: ₹0.32 (down from ₹1.03 in 2Q 2026). Revenue: ₹1.92b (up 10.0% from 2Q 2026). Net income: ₹66.2m (down 64% from 2Q 2026). Profit margin: 3.4% (down from 11% in 2Q 2026). The decrease in margin was driven by higher expenses. Over the last 3 years on average, earnings per share has increased by 104% per year but the company’s share price has fallen by 20% per year, which means it is significantly lagging earnings.",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": -1,
+              "intensity": 2
+            },
+            {
+              "ticker": "3IINFOLTD",
+              "date": "2026-10-31T20:35:30.000Z",
+              "title": "New minor risk - Profit margin trend",
+              "body_snippet": "The company's profit margins are lower than last year and have reduced by more than 30%. Net profit margin: 3.4% Last year net profit margin: 9.8% This is considered a minor risk. A large drop in profit margin could indicate the company does not have strong competitive advantages or it is yet to establish itself and its core business. Even if it is a well established business, this may make it a much riskier investment than one that has a combination of proven competitive advantages and a stable",
+              "route_hint": "",
+              "theme": "MARGIN_MOVE",
+              "sign": -1,
+              "intensity": 2
+            },
+            {
+              "ticker": "AMAGI",
+              "date": "2026-11-13T00:56:28.000Z",
+              "title": "We Think Amagi Media Labs' (NSE:AMAGI) Robust Earnings Are Conservative",
+              "body_snippet": "The subdued stock price reaction suggests that Amagi Media Labs Limited's ( NSE:AMAGI ) strong earnings didn't offer...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": 1,
+              "intensity": 2
+            },
+            {
+              "ticker": "AURIONPRO",
+              "date": "2026-11-04T12:07:25.000Z",
+              "title": "AURIONPRO: Bigger AI Orders Support Growth, Margin Pressure Now Sets The Pace",
+              "body_snippet": "The thesis on Aurionpro Solutions has shifted from focusing mainly on execution risk and cash flow sensitivity in new AI platforms to a more cautious view that sustained high R&D spend and a heavier mix of AI centric data center projects could cap margins and earnings, even with a larger order book. What’s Changed Previously, the focus was on execution risk, revenue timing and cash conversion across banking, mobility and data center projects.",
+              "route_hint": "",
+              "theme": "MARGIN_MOVE",
+              "sign": -1,
+              "intensity": 2
+            },
+            {
+              "ticker": "BLACKBUCK",
+              "date": "2026-11-02T00:50:33.000Z",
+              "title": "Revenue Beat: BlackBuck Limited Beat Analyst Estimates By 21%",
+              "body_snippet": "It's been a good week for BlackBuck Limited ( NSE:BLACKBUCK ) shareholders, because the company has just released its...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": 1,
+              "intensity": 2
+            }
+          ]
+        },
+        "12_24m": {
+          "horizon": "12_24m",
+          "trust_score": 58.17,
+          "trust_factors": [
+            {
+              "key": "evidence",
+              "label": "Evidence volume",
+              "score": 1,
+              "weight": 25,
+              "contribution": 25,
+              "detail": "375 classified 90-day news items; cap is 50."
+            },
+            {
+              "key": "breadth",
+              "label": "Sector breadth",
+              "score": 0.16,
+              "weight": 20,
+              "contribution": 3.22,
+              "detail": "16% of sector tickers carry a 90-day signal."
+            },
+            {
+              "key": "stability",
+              "label": "Signal stability",
+              "score": 0.65,
+              "weight": 15,
+              "contribution": 9.72,
+              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
+            },
+            {
+              "key": "agreement",
+              "label": "Macro / external agreement",
+              "score": 0.55,
+              "weight": 15,
+              "contribution": 8.25,
+              "detail": "No decisive macro/external sector signal.",
+              "status": "UNCORROBORATED"
+            },
+            {
+              "key": "classifier_quality",
+              "label": "Classifier quality",
+              "score": 0.25,
+              "weight": 10,
+              "contribution": 2.48,
+              "detail": "Average retained classifier confidence in the 90-day evidence window."
+            },
+            {
+              "key": "price_confirmation",
+              "label": "Sector-index confirmation",
+              "score": 0.55,
+              "weight": 10,
+              "contribution": 5.5,
+              "detail": "No usable sector-index confirmation yet.",
+              "status": "UNCORROBORATED",
+              "price_context": null
+            },
+            {
+              "key": "freshness",
+              "label": "Freshness",
+              "score": 0.8,
+              "weight": 5,
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
+              "status": "FRESH"
+            }
+          ],
+          "bottom_up": {
+            "score": -0.03485433866385297,
+            "breadth_pct": 0.16091954022988503,
+            "n_tickers": 87,
+            "n_news": 375,
+            "avg_confidence": 0.24794666666666831,
+            "catalyst_proximity_count": 0,
+            "top_themes": [
+              {
+                "theme": "EARNINGS_MOVE",
+                "pct": 0.06257327932454837
+              },
+              {
+                "theme": "MARGIN_MOVE",
+                "pct": 0.012649335999589808
+              },
+              {
+                "theme": "M_AND_A",
+                "pct": 0.010950452067203338
+              }
+            ]
+          },
+          "top_down": {
+            "score": 0,
+            "regime": "OIL_SHOCK",
+            "reason": null,
+            "status": "UNCORROBORATED"
+          },
+          "cross_check": "NEUTRAL",
+          "composite": -0.03485433866385297,
+          "growth_rank_score": -0.03485433866385297,
+          "outlook_label": "NEUTRAL",
+          "confidence": "MED",
+          "evidence_top5": [
+            {
+              "ticker": "3IINFOLTD",
+              "date": "2026-10-31T20:35:31.000Z",
+              "title": "Second quarter 2027 earnings released: EPS: ₹0.32 (vs ₹1.03 in 2Q 2026)",
+              "body_snippet": "Second quarter 2027 results: EPS: ₹0.32 (down from ₹1.03 in 2Q 2026). Revenue: ₹1.92b (up 10.0% from 2Q 2026). Net income: ₹66.2m (down 64% from 2Q 2026). Profit margin: 3.4% (down from 11% in 2Q 2026). The decrease in margin was driven by higher expenses. Over the last 3 years on average, earnings per share has increased by 104% per year but the company’s share price has fallen by 20% per year, which means it is significantly lagging earnings.",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": -1,
+              "intensity": 2
+            },
+            {
+              "ticker": "3IINFOLTD",
+              "date": "2026-10-31T20:35:30.000Z",
+              "title": "New minor risk - Profit margin trend",
+              "body_snippet": "The company's profit margins are lower than last year and have reduced by more than 30%. Net profit margin: 3.4% Last year net profit margin: 9.8% This is considered a minor risk. A large drop in profit margin could indicate the company does not have strong competitive advantages or it is yet to establish itself and its core business. Even if it is a well established business, this may make it a much riskier investment than one that has a combination of proven competitive advantages and a stable",
+              "route_hint": "",
+              "theme": "MARGIN_MOVE",
+              "sign": -1,
+              "intensity": 2
+            },
+            {
+              "ticker": "AMAGI",
+              "date": "2026-11-13T00:56:28.000Z",
+              "title": "We Think Amagi Media Labs' (NSE:AMAGI) Robust Earnings Are Conservative",
+              "body_snippet": "The subdued stock price reaction suggests that Amagi Media Labs Limited's ( NSE:AMAGI ) strong earnings didn't offer...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": 1,
+              "intensity": 2
+            },
+            {
+              "ticker": "AURIONPRO",
+              "date": "2026-11-04T12:07:25.000Z",
+              "title": "AURIONPRO: Bigger AI Orders Support Growth, Margin Pressure Now Sets The Pace",
+              "body_snippet": "The thesis on Aurionpro Solutions has shifted from focusing mainly on execution risk and cash flow sensitivity in new AI platforms to a more cautious view that sustained high R&D spend and a heavier mix of AI centric data center projects could cap margins and earnings, even with a larger order book. What’s Changed Previously, the focus was on execution risk, revenue timing and cash conversion across banking, mobility and data center projects.",
+              "route_hint": "",
+              "theme": "MARGIN_MOVE",
+              "sign": -1,
+              "intensity": 2
+            },
+            {
+              "ticker": "BLACKBUCK",
+              "date": "2026-11-02T00:50:33.000Z",
+              "title": "Revenue Beat: BlackBuck Limited Beat Analyst Estimates By 21%",
+              "body_snippet": "It's been a good week for BlackBuck Limited ( NSE:BLACKBUCK ) shareholders, because the company has just released its...",
+              "route_hint": "",
+              "theme": "EARNINGS_MOVE",
+              "sign": 1,
+              "intensity": 2
+            }
+          ]
         }
       }
     },
@@ -4658,7 +4966,7 @@
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 36.75,
+          "trust_score": 35.75,
           "trust_factors": [
             {
               "key": "evidence",
@@ -4714,10 +5022,10 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
@@ -4744,21 +5052,21 @@
             ]
           },
           "top_down": {
-            "score": 0,
-            "regime": "RATE_HIKE",
-            "reason": null,
-            "status": "UNCORROBORATED"
+            "score": -0.3333333333333333,
+            "regime": "OIL_SHOCK",
+            "reason": "Rising fuel costs pressure generation margins",
+            "status": "AVAILABLE"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0,
-          "growth_rank_score": 0,
-          "outlook_label": "NEUTRAL",
+          "composite": -0.16666666666666666,
+          "growth_rank_score": -0.16666666666666666,
+          "outlook_label": "HEADWIND",
           "confidence": "LOW",
           "evidence_top5": []
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 36.75,
+          "trust_score": 35.75,
           "trust_factors": [
             {
               "key": "evidence",
@@ -4814,10 +5122,10 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
@@ -4844,15 +5152,15 @@
             ]
           },
           "top_down": {
-            "score": 0,
-            "regime": "RATE_HIKE",
-            "reason": null,
-            "status": "UNCORROBORATED"
+            "score": -0.3333333333333333,
+            "regime": "OIL_SHOCK",
+            "reason": "Rising fuel costs pressure generation margins",
+            "status": "AVAILABLE"
           },
           "cross_check": "NEUTRAL",
-          "composite": 0,
-          "growth_rank_score": 0,
-          "outlook_label": "NEUTRAL",
+          "composite": -0.16666666666666666,
+          "growth_rank_score": -0.16666666666666666,
+          "outlook_label": "HEADWIND",
           "confidence": "LOW",
           "evidence_top5": []
         }
@@ -4864,7 +5172,7 @@
       "horizons": {
         "3_12m": {
           "horizon": "3_12m",
-          "trust_score": 58.35,
+          "trust_score": 57.35,
           "trust_factors": [
             {
               "key": "evidence",
@@ -4872,7 +5180,7 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "88 classified 90-day news items; cap is 50."
+              "detail": "89 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
@@ -4920,44 +5228,44 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": -0.014958690950032244,
+            "score": -0.014959869909622864,
             "breadth_pct": 0.18181818181818182,
             "n_tickers": 11,
-            "n_news": 88,
-            "avg_confidence": 0.22727272727272696,
+            "n_news": 89,
+            "avg_confidence": 0.22696629213483113,
             "catalyst_proximity_count": 0,
             "top_themes": [
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.017582417582417582
+                "pct": 0.017415062960323115
               },
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.015384615384615385
+                "pct": 0.015264908529341887
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.00989010989010989
+                "pct": 0.009836065573770493
               }
             ]
           },
           "top_down": {
-            "score": -0.6666666666666666,
-            "regime": "RATE_HIKE",
-            "reason": "PSU banks fall up to 5% as markets retreat",
+            "score": -0.3333333333333333,
+            "regime": "OIL_SHOCK",
+            "reason": "Inflation and higher rates may erode loan growth and asset quality",
             "status": "AVAILABLE"
           },
           "cross_check": "PARTIAL",
-          "composite": -0.3408126788083494,
-          "growth_rank_score": -0.3408126788083494,
+          "composite": -0.1741466016214781,
+          "growth_rank_score": -0.1741466016214781,
           "outlook_label": "HEADWIND",
           "confidence": "MED",
           "evidence_top5": [
@@ -4995,7 +5303,7 @@
         },
         "12_24m": {
           "horizon": "12_24m",
-          "trust_score": 50.38,
+          "trust_score": 49.38,
           "trust_factors": [
             {
               "key": "evidence",
@@ -5003,7 +5311,7 @@
               "score": 1,
               "weight": 25,
               "contribution": 25,
-              "detail": "88 classified 90-day news items; cap is 50."
+              "detail": "89 classified 90-day news items; cap is 50."
             },
             {
               "key": "breadth",
@@ -5051,45 +5359,45 @@
             {
               "key": "freshness",
               "label": "Freshness",
-              "score": 1,
+              "score": 0.8,
               "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
+              "contribution": 4,
+              "detail": "Macro regime is 12.3h old.",
               "status": "FRESH"
             }
           ],
           "bottom_up": {
-            "score": 0.165804730482573,
+            "score": 0.16588854579062848,
             "breadth_pct": 0.18181818181818182,
             "n_tickers": 11,
-            "n_news": 88,
-            "avg_confidence": 0.22727272727272696,
+            "n_news": 89,
+            "avg_confidence": 0.22696629213483113,
             "catalyst_proximity_count": 0,
             "top_themes": [
               {
                 "theme": "EARNINGS_MOVE",
-                "pct": 0.03296703296703297
+                "pct": 0.03275124732715609
               },
               {
                 "theme": "M_AND_A",
-                "pct": 0.02967032967032967
+                "pct": 0.029508196721311473
               },
               {
                 "theme": "MARGIN_MOVE",
-                "pct": 0.026373626373626374
+                "pct": 0.02615823235923022
               }
             ]
           },
           "top_down": {
-            "score": -0.6666666666666666,
-            "regime": "RATE_HIKE",
-            "reason": "PSU banks fall up to 5% as markets retreat",
+            "score": -0.3333333333333333,
+            "regime": "OIL_SHOCK",
+            "reason": "Inflation and higher rates may erode loan growth and asset quality",
             "status": "AVAILABLE"
           },
           "cross_check": "DIVERGENT",
-          "composite": -0.2504309680920468,
-          "growth_rank_score": -0.2504309680920468,
-          "outlook_label": "HEADWIND",
+          "composite": -0.08372239377135242,
+          "growth_rank_score": -0.08372239377135242,
+          "outlook_label": "NEUTRAL",
           "confidence": "MED",
           "evidence_top5": [
             {
@@ -5125,314 +5433,6 @@
           ]
         }
       }
-    },
-    {
-      "sector": "Software",
-      "n_tickers_total": 87,
-      "horizons": {
-        "3_12m": {
-          "horizon": "3_12m",
-          "trust_score": 63.93,
-          "trust_factors": [
-            {
-              "key": "evidence",
-              "label": "Evidence volume",
-              "score": 1,
-              "weight": 25,
-              "contribution": 25,
-              "detail": "367 classified 90-day news items; cap is 50."
-            },
-            {
-              "key": "breadth",
-              "label": "Sector breadth",
-              "score": 0.16,
-              "weight": 20,
-              "contribution": 3.29,
-              "detail": "16% of sector tickers carry a 90-day signal."
-            },
-            {
-              "key": "stability",
-              "label": "Signal stability",
-              "score": 0.63,
-              "weight": 15,
-              "contribution": 9.42,
-              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
-            },
-            {
-              "key": "agreement",
-              "label": "Macro / external agreement",
-              "score": 0.88,
-              "weight": 15,
-              "contribution": 13.25,
-              "detail": "Macro/external signal confirms the bottom-up direction.",
-              "status": "CONFIRMING"
-            },
-            {
-              "key": "classifier_quality",
-              "label": "Classifier quality",
-              "score": 0.25,
-              "weight": 10,
-              "contribution": 2.47,
-              "detail": "Average retained classifier confidence in the 90-day evidence window."
-            },
-            {
-              "key": "price_confirmation",
-              "label": "Sector-index confirmation",
-              "score": 0.55,
-              "weight": 10,
-              "contribution": 5.5,
-              "detail": "No usable sector-index confirmation yet.",
-              "status": "UNCORROBORATED",
-              "price_context": null
-            },
-            {
-              "key": "freshness",
-              "label": "Freshness",
-              "score": 1,
-              "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
-              "status": "FRESH"
-            }
-          ],
-          "bottom_up": {
-            "score": -0.06755596148470384,
-            "breadth_pct": 0.1647058823529412,
-            "n_tickers": 85,
-            "n_news": 367,
-            "avg_confidence": 0.2468119891008191,
-            "catalyst_proximity_count": 0,
-            "top_themes": [
-              {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.037097553609181516
-              },
-              {
-                "theme": "MARGIN_MOVE",
-                "pct": 0.0074660223497432805
-              },
-              {
-                "theme": "M_AND_A",
-                "pct": 0.0027906976744186047
-              }
-            ]
-          },
-          "top_down": {
-            "score": -0.6666666666666666,
-            "regime": "RATE_HIKE",
-            "reason": "IT index down 2.5% amid risk‑off sentiment",
-            "status": "AVAILABLE"
-          },
-          "cross_check": "PARTIAL",
-          "composite": -0.36711131407568526,
-          "growth_rank_score": -0.36711131407568526,
-          "outlook_label": "HEADWIND",
-          "confidence": "MED",
-          "evidence_top5": [
-            {
-              "ticker": "3IINFOLTD",
-              "date": "2026-10-31T20:35:31.000Z",
-              "title": "Second quarter 2027 earnings released: EPS: ₹0.32 (vs ₹1.03 in 2Q 2026)",
-              "body_snippet": "Second quarter 2027 results: EPS: ₹0.32 (down from ₹1.03 in 2Q 2026). Revenue: ₹1.92b (up 10.0% from 2Q 2026). Net income: ₹66.2m (down 64% from 2Q 2026). Profit margin: 3.4% (down from 11% in 2Q 2026). The decrease in margin was driven by higher expenses. Over the last 3 years on average, earnings per share has increased by 104% per year but the company’s share price has fallen by 20% per year, which means it is significantly lagging earnings.",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": -1,
-              "intensity": 2
-            },
-            {
-              "ticker": "3IINFOLTD",
-              "date": "2026-10-31T20:35:30.000Z",
-              "title": "New minor risk - Profit margin trend",
-              "body_snippet": "The company's profit margins are lower than last year and have reduced by more than 30%. Net profit margin: 3.4% Last year net profit margin: 9.8% This is considered a minor risk. A large drop in profit margin could indicate the company does not have strong competitive advantages or it is yet to establish itself and its core business. Even if it is a well established business, this may make it a much riskier investment than one that has a combination of proven competitive advantages and a stable",
-              "route_hint": "",
-              "theme": "MARGIN_MOVE",
-              "sign": -1,
-              "intensity": 2
-            },
-            {
-              "ticker": "AMAGI",
-              "date": "2026-11-13T00:56:28.000Z",
-              "title": "We Think Amagi Media Labs' (NSE:AMAGI) Robust Earnings Are Conservative",
-              "body_snippet": "The subdued stock price reaction suggests that Amagi Media Labs Limited's ( NSE:AMAGI ) strong earnings didn't offer...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": 1,
-              "intensity": 2
-            },
-            {
-              "ticker": "AURIONPRO",
-              "date": "2026-11-04T12:07:25.000Z",
-              "title": "AURIONPRO: Bigger AI Orders Support Growth, Margin Pressure Now Sets The Pace",
-              "body_snippet": "The thesis on Aurionpro Solutions has shifted from focusing mainly on execution risk and cash flow sensitivity in new AI platforms to a more cautious view that sustained high R&D spend and a heavier mix of AI centric data center projects could cap margins and earnings, even with a larger order book. What’s Changed Previously, the focus was on execution risk, revenue timing and cash conversion across banking, mobility and data center projects.",
-              "route_hint": "",
-              "theme": "MARGIN_MOVE",
-              "sign": -1,
-              "intensity": 2
-            },
-            {
-              "ticker": "BLACKBUCK",
-              "date": "2026-11-02T00:50:33.000Z",
-              "title": "Revenue Beat: BlackBuck Limited Beat Analyst Estimates By 21%",
-              "body_snippet": "It's been a good week for BlackBuck Limited ( NSE:BLACKBUCK ) shareholders, because the company has just released its...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": 1,
-              "intensity": 2
-            }
-          ]
-        },
-        "12_24m": {
-          "horizon": "12_24m",
-          "trust_score": 59.14,
-          "trust_factors": [
-            {
-              "key": "evidence",
-              "label": "Evidence volume",
-              "score": 1,
-              "weight": 25,
-              "contribution": 25,
-              "detail": "367 classified 90-day news items; cap is 50."
-            },
-            {
-              "key": "breadth",
-              "label": "Sector breadth",
-              "score": 0.16,
-              "weight": 20,
-              "contribution": 3.29,
-              "detail": "16% of sector tickers carry a 90-day signal."
-            },
-            {
-              "key": "stability",
-              "label": "Signal stability",
-              "score": 0.64,
-              "weight": 15,
-              "contribution": 9.63,
-              "detail": "Checks whether 30d, 90d, and 365d signals point in a stable direction."
-            },
-            {
-              "key": "agreement",
-              "label": "Macro / external agreement",
-              "score": 0.55,
-              "weight": 15,
-              "contribution": 8.25,
-              "detail": "No decisive macro/external sector signal.",
-              "status": "UNCORROBORATED"
-            },
-            {
-              "key": "classifier_quality",
-              "label": "Classifier quality",
-              "score": 0.25,
-              "weight": 10,
-              "contribution": 2.47,
-              "detail": "Average retained classifier confidence in the 90-day evidence window."
-            },
-            {
-              "key": "price_confirmation",
-              "label": "Sector-index confirmation",
-              "score": 0.55,
-              "weight": 10,
-              "contribution": 5.5,
-              "detail": "No usable sector-index confirmation yet.",
-              "status": "UNCORROBORATED",
-              "price_context": null
-            },
-            {
-              "key": "freshness",
-              "label": "Freshness",
-              "score": 1,
-              "weight": 5,
-              "contribution": 5,
-              "detail": "Macro regime is 8.6h old.",
-              "status": "FRESH"
-            }
-          ],
-          "bottom_up": {
-            "score": 0.0023944846194697694,
-            "breadth_pct": 0.1647058823529412,
-            "n_tickers": 85,
-            "n_news": 367,
-            "avg_confidence": 0.2468119891008191,
-            "catalyst_proximity_count": 0,
-            "top_themes": [
-              {
-                "theme": "EARNINGS_MOVE",
-                "pct": 0.0645394140742978
-              },
-              {
-                "theme": "MARGIN_MOVE",
-                "pct": 0.013047417698580487
-              },
-              {
-                "theme": "M_AND_A",
-                "pct": 0.008372093023255813
-              }
-            ]
-          },
-          "top_down": {
-            "score": -0.6666666666666666,
-            "regime": "RATE_HIKE",
-            "reason": "IT index down 2.5% amid risk‑off sentiment",
-            "status": "AVAILABLE"
-          },
-          "cross_check": "DIVERGENT",
-          "composite": -0.3321360910235984,
-          "growth_rank_score": -0.3321360910235984,
-          "outlook_label": "HEADWIND",
-          "confidence": "MED",
-          "evidence_top5": [
-            {
-              "ticker": "3IINFOLTD",
-              "date": "2026-10-31T20:35:31.000Z",
-              "title": "Second quarter 2027 earnings released: EPS: ₹0.32 (vs ₹1.03 in 2Q 2026)",
-              "body_snippet": "Second quarter 2027 results: EPS: ₹0.32 (down from ₹1.03 in 2Q 2026). Revenue: ₹1.92b (up 10.0% from 2Q 2026). Net income: ₹66.2m (down 64% from 2Q 2026). Profit margin: 3.4% (down from 11% in 2Q 2026). The decrease in margin was driven by higher expenses. Over the last 3 years on average, earnings per share has increased by 104% per year but the company’s share price has fallen by 20% per year, which means it is significantly lagging earnings.",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": -1,
-              "intensity": 2
-            },
-            {
-              "ticker": "3IINFOLTD",
-              "date": "2026-10-31T20:35:30.000Z",
-              "title": "New minor risk - Profit margin trend",
-              "body_snippet": "The company's profit margins are lower than last year and have reduced by more than 30%. Net profit margin: 3.4% Last year net profit margin: 9.8% This is considered a minor risk. A large drop in profit margin could indicate the company does not have strong competitive advantages or it is yet to establish itself and its core business. Even if it is a well established business, this may make it a much riskier investment than one that has a combination of proven competitive advantages and a stable",
-              "route_hint": "",
-              "theme": "MARGIN_MOVE",
-              "sign": -1,
-              "intensity": 2
-            },
-            {
-              "ticker": "AMAGI",
-              "date": "2026-11-13T00:56:28.000Z",
-              "title": "We Think Amagi Media Labs' (NSE:AMAGI) Robust Earnings Are Conservative",
-              "body_snippet": "The subdued stock price reaction suggests that Amagi Media Labs Limited's ( NSE:AMAGI ) strong earnings didn't offer...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": 1,
-              "intensity": 2
-            },
-            {
-              "ticker": "AURIONPRO",
-              "date": "2026-11-04T12:07:25.000Z",
-              "title": "AURIONPRO: Bigger AI Orders Support Growth, Margin Pressure Now Sets The Pace",
-              "body_snippet": "The thesis on Aurionpro Solutions has shifted from focusing mainly on execution risk and cash flow sensitivity in new AI platforms to a more cautious view that sustained high R&D spend and a heavier mix of AI centric data center projects could cap margins and earnings, even with a larger order book. What’s Changed Previously, the focus was on execution risk, revenue timing and cash conversion across banking, mobility and data center projects.",
-              "route_hint": "",
-              "theme": "MARGIN_MOVE",
-              "sign": -1,
-              "intensity": 2
-            },
-            {
-              "ticker": "BLACKBUCK",
-              "date": "2026-11-02T00:50:33.000Z",
-              "title": "Revenue Beat: BlackBuck Limited Beat Analyst Estimates By 21%",
-              "body_snippet": "It's been a good week for BlackBuck Limited ( NSE:BLACKBUCK ) shareholders, because the company has just released its...",
-              "route_hint": "",
-              "theme": "EARNINGS_MOVE",
-              "sign": 1,
-              "intensity": 2
-            }
-          ]
-        }
-      }
     }
   ],
   "audit": {
@@ -5440,7 +5440,7 @@
     "synthesizer_version": "sector-outlook-synthesizer-v3-growth",
     "trust_model_version": "sector-outlook-trust-v1",
     "orphaned_tickers": 0,
-    "total_entries": 17579,
+    "total_entries": 17538,
     "observed_sector_count": 19,
     "sector_universe_count": 18,
     "sector_count": 19,
@@ -5452,8 +5452,8 @@
       "regime_hint": null
     },
     "sector_price_available": 0,
-    "stale_tickers": 4020,
-    "elapsed_ms": 996
+    "stale_tickers": 4030,
+    "elapsed_ms": 1248
   },
   "gate_met": false,
   "caveats": [
