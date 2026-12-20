@@ -1,32 +1,32 @@
 {
   "schema_version": "earnings-watch-stats-v4",
-  "built_at": "2026-12-18T06:33:47.711Z",
-  "today_iso": "2026-12-18",
+  "built_at": "2026-12-20T05:40:48.088Z",
+  "today_iso": "2026-12-20",
   "window_days": 60,
-  "upstream_event_count": 27,
-  "upstream_fetched_at": "2026-12-17T19:00:25.119Z",
-  "event_count": 10,
+  "upstream_event_count": 28,
+  "upstream_fetched_at": "2026-12-19T19:00:28.571Z",
+  "event_count": 13,
   "recent_results_count": 3,
   "past_window_days": 14,
   "bucket_by_days": {
-    "d0": 1,
-    "d1to3": 2,
+    "d0": 0,
+    "d1to3": 4,
     "d4to7": 1,
-    "d8to14": 0,
-    "d15to30": 2,
+    "d8to14": 1,
+    "d15to30": 3,
     "d31to60": 4
   },
   "signals": {
     "by_data_quality": {
-      "HIGH": 9,
-      "MEDIUM": 0,
-      "LOW": 1
+      "HIGH": 8,
+      "MEDIUM": 1,
+      "LOW": 4
     },
     "by_pre_runup": {
-      "spike": 3,
+      "spike": 0,
       "smooth": 2,
       "lagging": 2,
-      "neutral": 3
+      "neutral": 9
     },
     "sector_count": 4,
     "top_sectors": [
@@ -35,12 +35,12 @@
         "count": 4
       },
       {
-        "sector": "Materials",
-        "count": 3
+        "sector": "Diversified Financials",
+        "count": 2
       },
       {
-        "sector": "Diversified Financials",
-        "count": 1
+        "sector": "Materials",
+        "count": 2
       },
       {
         "sector": "Automobiles",
@@ -51,11 +51,11 @@
   "predictions": {
     "by_verdict": {
       "BEAT": 0,
-      "INLINE": 6,
-      "MISS": 3,
-      "INSUFFICIENT_DATA": 1
+      "INLINE": 7,
+      "MISS": 2,
+      "INSUFFICIENT_DATA": 4
     },
-    "avg_confidence_pct": 56,
+    "avg_confidence_pct": 54,
     "confidence_cap_pct": 65,
     "predictor_version": "earnings-predict-v3-2026-05"
   },
@@ -63,16 +63,16 @@
     "tradable_count": 9,
     "by_highlighted_branch": {
       "RAISE": 4,
-      "MAINTAIN": 2,
-      "CUT": 3,
-      "none": 1
+      "MAINTAIN": 5,
+      "CUT": 0,
+      "none": 4
     },
     "playbook_version": "earnings-playbook-v1-2026-05"
   },
   "llm_stats": {
-    "total": 10,
+    "total": 13,
     "classified": 9,
-    "cache_hits": 2,
+    "cache_hits": 1,
     "llm_calls": 1,
     "heuristic": 1,
     "heuristic_cache_invalidations": 0,
