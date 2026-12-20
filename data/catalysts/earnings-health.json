@@ -1,24 +1,24 @@
 {
   "schema_version": "earnings-health-v1",
-  "generated_at": "2026-12-18T10:02:33.922Z",
+  "generated_at": "2026-12-20T05:43:02.458Z",
   "resolved": {
-    "count": 1699,
-    "delta_vs_prior": 0,
+    "count": 1700,
+    "delta_vs_prior": 1,
     "prior_count": 1699
   },
   "llm_providers": {
     "groq": 0,
-    "gemini": 6,
-    "heuristic": 3,
-    "none": 1,
-    "total": 10
+    "gemini": 7,
+    "heuristic": 2,
+    "none": 4,
+    "total": 13
   },
   "llm_offline": false,
   "llm_heuristic_share_pct": 0,
   "llm_stats": {
-    "total": 10,
+    "total": 13,
     "classified": 9,
-    "cache_hits": 2,
+    "cache_hits": 1,
     "llm_calls": 1,
     "heuristic": 1,
     "heuristic_cache_invalidations": 0,
@@ -31,9 +31,9 @@
   "cap_lift_gate": {
     "state": false,
     "enough_data_to_lift_cap": false,
-    "days_in_current_state": 166,
+    "days_in_current_state": 167,
     "current_resolved": 0,
-    "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1699 across all versions)",
+    "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1700 across all versions)",
     "detail": {
       "resolved_required": 30,
       "bucket_60_64_hit_rate_required": 55,
@@ -46,7 +46,7 @@
   },
   "weight_tuning_gate": {
     "met": true,
-    "resolved_count": 1591,
+    "resolved_count": 1592,
     "distinct_quarters": 3,
     "sectors_with_min_events": 21,
     "detail": {
@@ -63,7 +63,7 @@
         "Pharmaceuticals & Biotech": 120,
         "Consumer Durables": 101,
         "Capital Goods": 239,
-        "Food, Beverage & Tobacco": 65,
+        "Food, Beverage & Tobacco": 66,
         "Materials": 247,
         "Consumer Services": 66,
         "Diversified Financials": 147,
@@ -97,9 +97,9 @@
       "gate": {
         "state": false,
         "enough_data_to_lift_cap": false,
-        "days_in_current_state": 166,
+        "days_in_current_state": 167,
         "current_resolved": 0,
-        "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1699 across all versions)",
+        "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1700 across all versions)",
         "detail": {
           "resolved_required": 30,
           "bucket_60_64_hit_rate_required": 55,
@@ -117,7 +117,7 @@
       "reason": "Weight tuning review is eligible from the separate tuning sample gate.",
       "gate": {
         "met": true,
-        "resolved_count": 1591,
+        "resolved_count": 1592,
         "distinct_quarters": 3,
         "sectors_with_min_events": 21,
         "detail": {
@@ -134,7 +134,7 @@
             "Pharmaceuticals & Biotech": 120,
             "Consumer Durables": 101,
             "Capital Goods": 239,
-            "Food, Beverage & Tobacco": 65,
+            "Food, Beverage & Tobacco": 66,
             "Materials": 247,
             "Consumer Services": 66,
             "Diversified Financials": 147,
@@ -172,10 +172,10 @@
     }
   },
   "archive_schema": {
-    "earnings-history-v5": 147
+    "earnings-history-v5": 148
   },
   "predictor_versions": {
-    "earnings-predict-v3-2026-05": 10
+    "earnings-predict-v3-2026-05": 13
   },
   "restatements": {
     "count": 0,
@@ -188,49 +188,49 @@
     "examples": []
   },
   "insufficient_data": {
-    "count_total": 236,
-    "count_7d": 2,
-    "count_30d": 5,
-    "count_prior_30d": 93,
-    "trend_pct_30d_vs_prior": -94.6
+    "count_total": 239,
+    "count_7d": 5,
+    "count_30d": 8,
+    "count_prior_30d": 90,
+    "trend_pct_30d_vs_prior": -91.1
   },
   "macro_regime": {
     "present": true,
-    "generated_at": "2026-12-17T10:30:33.459Z",
-    "age_hours": 24,
-    "classifier_provider": "groq",
-    "regime": "OIL_SHOCK",
-    "stale": true,
-    "alert": "Macro regime is 24h old (threshold 18h) — com.starbhai.macro-only cron is unhealthy; check data/macroRegime-refresh.log"
+    "generated_at": "2026-12-19T16:44:04.784Z",
+    "age_hours": 13,
+    "classifier_provider": "gemini",
+    "regime": "CALM",
+    "stale": false,
+    "alert": null
   },
   "picks_snapshot_fv_drift": {
     "pipeline": null,
     "runtime_24h": null,
     "alert": null
   },
-  "history_files": 147,
+  "history_files": 148,
   "hit_rate_summary": {
     "schema_version": "hit-rate-summary-v1",
-    "generated_at": "2026-12-18T10:02:34.827Z",
-    "resolved_count": 1576,
-    "unresolved_count": 4956,
+    "generated_at": "2026-12-20T05:43:03.290Z",
+    "resolved_count": 1577,
+    "unresolved_count": 4960,
     "strict": {
-      "hit_rate_pct": 39.7,
+      "hit_rate_pct": 39.6,
       "ci_low_pct": 37.2,
-      "ci_high_pct": 42.2,
-      "sample_size": 1576
+      "ci_high_pct": 42,
+      "sample_size": 1577
     },
     "lenient": {
       "hit_rate_pct": 77.4,
-      "ci_low_pct": 75.2,
+      "ci_low_pct": 75.3,
       "ci_high_pct": 79.5,
-      "sample_size": 1570
+      "sample_size": 1571
     },
     "catastrophic": {
       "rate_pct": 22.6,
       "ci_low_pct": 20.6,
-      "ci_high_pct": 24.6,
-      "sample_size": 1570
+      "ci_high_pct": 24.7,
+      "sample_size": 1571
     },
     "rolling_30": {
       "window": 30,
@@ -241,7 +241,6 @@
     "catastrophic_alert_threshold_pct": 12
   },
   "alerts": [
-    "Macro regime is 24h old (threshold 18h) — com.starbhai.macro-only cron is unhealthy; check data/macroRegime-refresh.log",
     "Catastrophic rate alert: rolling-30 23.3% (7/30) exceeds 12% threshold — Risk Lab promotion gate cannot clear"
   ],
   "healthy": false
