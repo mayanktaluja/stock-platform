@@ -1,20 +1,21 @@
 {
   "schema_version": "macro-thesis-v1",
-  "generated_at": "2026-12-18T10:02:51.119Z",
+  "generated_at": "2026-12-22T01:08:09.228Z",
   "regime": {
-    "regime": "OIL_SHOCK",
+    "regime": "REGULATORY_SHOCK",
     "severity": 3,
-    "confidence": 0.72,
-    "label": "Oil Shock",
-    "generated_at": "2026-12-17T10:30:33.459Z",
+    "confidence": 0.78,
+    "label": "Regulatory Shock",
+    "generated_at": "2026-12-21T14:30:31.483Z",
     "days_in_state": 0,
     "stale": false,
-    "reasoning": "Rising Brent prices and related bond, rupee and inflation concerns dominate recent headlines",
+    "reasoning": "Multiple corporate and banking scandals, SEBI warnings and tax penalties dominate headlines, pressuring financials and real estate.",
     "key_events": [
-      "Reliance and Repsol join forces to drill Venezuelan oil (FT Markets)",
-      "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries (Business Standard)",
-      "Rupee falls 28 paise to 92.41 against US dollar in early trade (Economic Times)",
-      "Sebi issues warning to PNB's former CFO over trading norms violations (Business Standard)"
+      "IIFL Finance shares plunge 12.3% amid ₹9,292 crore tax penalty concerns (Business Standard)",
+      "Nifty PSU Bank index tumbles 4% as cyberattack fears add to sector woes (Business Standard)",
+      "SEBI warns investors against unregulated fractional real estate platforms (Business Standard)",
+      "Nifty India Defence index rallies 14% in 1 month, hits new high (Business Standard)",
+      "Bank of Maharashtra tanks 6% on ₹92‑cr cyber fraud (Business Standard)"
     ],
     "classifier_provider": "groq",
     "source_health": {
@@ -41,19 +42,34 @@
     },
     "sector_impacts": [
       {
-        "sector": "Oil & Gas",
-        "impact": 3,
-        "reason": "Higher oil prices and new drilling venture boost earnings outlook"
-      },
-      {
-        "sector": "Power",
-        "impact": -1,
-        "reason": "Rising fuel costs pressure generation margins"
-      },
-      {
         "sector": "Banking",
+        "impact": -3,
+        "reason": "Cyber‑attack fears and fraud hit PSU banks and private lenders"
+      },
+      {
+        "sector": "NBFC",
+        "impact": -2,
+        "reason": "IIFL Finance hit by massive tax penalty"
+      },
+      {
+        "sector": "Real Estate",
+        "impact": -2,
+        "reason": "SEBI crackdown on unregulated fractional platforms"
+      },
+      {
+        "sector": "Defence",
+        "impact": 2,
+        "reason": "Defence index surges 14% on strong order flow"
+      },
+      {
+        "sector": "Automobile",
         "impact": -1,
-        "reason": "Inflation and higher rates may erode loan growth and asset quality"
+        "reason": "Hyundai Motor India slides fourth straight day"
+      },
+      {
+        "sector": "Retail",
+        "impact": -1,
+        "reason": "Analyst warns retail flow moderation could spark volatility"
       }
     ]
   },
@@ -63,52 +79,86 @@
   "branches": [
     {
       "key": "continue",
-      "label": "OIL_SHOCK continues at current severity",
+      "label": "REGULATORY_SHOCK continues at current severity",
       "probability": 0.55,
       "duration_days": 14,
-      "n_analogs": 6,
+      "n_analogs": 5,
       "indeterminate": false,
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
-          "expected_return_pct": null,
-          "template_delta": 3,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "BENEFICIARY",
-          "stock_candidates": {
-            "sector": "Energy",
-            "candidates_total": 0,
-            "passed_filters": 0,
-            "excluded_conglomerates": [],
-            "stocks": []
-          }
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Software",
+          "sector_bucket": "Software",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Consumer Staples",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Software",
+            "candidates_total": 92,
+            "passed_filters": 26,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "INTELLECT",
+                "name": "Intellect Design Arena Limited",
+                "sector": "Software",
+                "v4_score_100": 60.1,
+                "composite_score": 50.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 45.8,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ESDS",
+                "name": "ESDS Software Solution Limited",
+                "sector": "Software",
+                "v4_score_100": 63.3,
+                "composite_score": 50,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 48.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "RATEGAIN",
+                "name": "RateGain Travel Technologies Limited",
+                "sector": "Software",
+                "v4_score_100": 60.9,
+                "composite_score": 48.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 91.7,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ZAGGLE",
+                "name": "Zaggle Prepaid Ocean Services Limited",
+                "sector": "Software",
+                "v4_score_100": 58.2,
+                "composite_score": 48.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 136.2,
+                "verdict": "STRONG"
+              },
+              {
+                "ticker": "EXPLEOSOL",
+                "name": "Expleo Solutions Limited",
+                "sector": "Software",
+                "v4_score_100": 56.6,
+                "composite_score": 46.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.3,
+                "verdict": "STRONG"
+              }
+            ]
           }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Automobiles",
-          "sector_bucket": "Automobiles",
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
           "expected_return_pct": null,
           "template_delta": -2,
           "n_analogs": 0,
@@ -117,18 +167,18 @@
         },
         {
           "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "Consumer Staples",
+          "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
-          "template_delta": -1,
+          "template_delta": -2,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
         },
         {
           "sector_index_key": null,
-          "sector_label": "Real Estate",
-          "sector_bucket": "Real Estate",
+          "sector_label": "Banks",
+          "sector_bucket": "Banks",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -139,38 +189,38 @@
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.55,
-        "analog_pool_regime": "OIL_SHOCK",
+        "analog_pool_regime": "REGULATORY_SHOCK",
         "analog_warnings": [
           "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
         ],
         "analogs": [
           {
-            "date": "2026-05-20",
-            "label": "Oil Shock",
-            "severity": 2,
-            "source": "heuristic"
+            "date": "2016-11-08",
+            "label": "Demonetisation (India)",
+            "severity": 4,
+            "source": "manual-seed"
           },
           {
-            "date": "2026-05-26",
-            "label": "Oil Shock",
+            "date": "2017-07-01",
+            "label": "GST rollout (India)",
             "severity": 2,
-            "source": "heuristic"
+            "source": "manual-seed"
           },
           {
-            "date": "2026-05-28",
-            "label": "Oil Shock",
-            "severity": 2,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-05-31",
-            "label": "Oil Shock",
+            "date": "2026-05-29",
+            "label": "Regulatory Shock",
             "severity": 2,
             "source": "heuristic"
           },
           {
             "date": "2026-06-02",
-            "label": "Oil Shock",
+            "label": "Regulatory Shock",
+            "severity": 2,
+            "source": "heuristic"
+          },
+          {
+            "date": "2026-06-04",
+            "label": "Regulatory Shock",
             "severity": 2,
             "source": "heuristic"
           }
@@ -179,52 +229,86 @@
     },
     {
       "key": "escalate",
-      "label": "OIL_SHOCK escalates (severity +1)",
+      "label": "REGULATORY_SHOCK escalates (severity +1)",
       "probability": 0.15,
       "duration_days": 7,
-      "n_analogs": 0,
+      "n_analogs": 1,
       "indeterminate": true,
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
-          "expected_return_pct": null,
-          "template_delta": 3,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "BENEFICIARY",
-          "stock_candidates": {
-            "sector": "Energy",
-            "candidates_total": 0,
-            "passed_filters": 0,
-            "excluded_conglomerates": [],
-            "stocks": []
-          }
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Software",
+          "sector_bucket": "Software",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Consumer Staples",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Software",
+            "candidates_total": 92,
+            "passed_filters": 26,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "INTELLECT",
+                "name": "Intellect Design Arena Limited",
+                "sector": "Software",
+                "v4_score_100": 60.1,
+                "composite_score": 50.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 45.8,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ESDS",
+                "name": "ESDS Software Solution Limited",
+                "sector": "Software",
+                "v4_score_100": 63.3,
+                "composite_score": 50,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 48.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "RATEGAIN",
+                "name": "RateGain Travel Technologies Limited",
+                "sector": "Software",
+                "v4_score_100": 60.9,
+                "composite_score": 48.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 91.7,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ZAGGLE",
+                "name": "Zaggle Prepaid Ocean Services Limited",
+                "sector": "Software",
+                "v4_score_100": 58.2,
+                "composite_score": 48.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 136.2,
+                "verdict": "STRONG"
+              },
+              {
+                "ticker": "EXPLEOSOL",
+                "name": "Expleo Solutions Limited",
+                "sector": "Software",
+                "v4_score_100": 56.6,
+                "composite_score": 46.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.3,
+                "verdict": "STRONG"
+              }
+            ]
           }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Automobiles",
-          "sector_bucket": "Automobiles",
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
           "expected_return_pct": null,
           "template_delta": -2,
           "n_analogs": 0,
@@ -233,18 +317,18 @@
         },
         {
           "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "Consumer Staples",
+          "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
-          "template_delta": -1,
+          "template_delta": -2,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
         },
         {
           "sector_index_key": null,
-          "sector_label": "Real Estate",
-          "sector_bucket": "Real Estate",
+          "sector_label": "Banks",
+          "sector_bucket": "Banks",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -255,17 +339,24 @@
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.15,
-        "analog_pool_regime": "OIL_SHOCK (severity +1)",
+        "analog_pool_regime": "REGULATORY_SHOCK (severity +1)",
         "analog_warnings": [
-          "n_analogs=0 < 3 — INDETERMINATE; do not act on these sector ranges",
-          "only 0/15 sectors had data — partial analog"
+          "n_analogs=1 < 3 — INDETERMINATE; do not act on these sector ranges",
+          "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
         ],
-        "analogs": []
+        "analogs": [
+          {
+            "date": "2016-11-08",
+            "label": "Demonetisation (India)",
+            "severity": 4,
+            "source": "manual-seed"
+          }
+        ]
       }
     },
     {
       "key": "de_escalate",
-      "label": "OIL_SHOCK de-escalates → CALM",
+      "label": "REGULATORY_SHOCK de-escalates → CALM",
       "probability": 0.2,
       "duration_days": 21,
       "n_analogs": 9,
@@ -315,7 +406,7 @@
     },
     {
       "key": "new_shock",
-      "label": "New unrelated shock supersedes OIL_SHOCK",
+      "label": "New unrelated shock supersedes REGULATORY_SHOCK",
       "probability": 0.1,
       "duration_days": 7,
       "n_analogs": 0,
@@ -323,44 +414,78 @@
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
-          "expected_return_pct": null,
-          "template_delta": 3,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "BENEFICIARY",
-          "stock_candidates": {
-            "sector": "Energy",
-            "candidates_total": 0,
-            "passed_filters": 0,
-            "excluded_conglomerates": [],
-            "stocks": []
-          }
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Software",
+          "sector_bucket": "Software",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Consumer Staples",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Software",
+            "candidates_total": 92,
+            "passed_filters": 26,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "INTELLECT",
+                "name": "Intellect Design Arena Limited",
+                "sector": "Software",
+                "v4_score_100": 60.1,
+                "composite_score": 50.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 45.8,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ESDS",
+                "name": "ESDS Software Solution Limited",
+                "sector": "Software",
+                "v4_score_100": 63.3,
+                "composite_score": 50,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 48.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "RATEGAIN",
+                "name": "RateGain Travel Technologies Limited",
+                "sector": "Software",
+                "v4_score_100": 60.9,
+                "composite_score": 48.6,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 91.7,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ZAGGLE",
+                "name": "Zaggle Prepaid Ocean Services Limited",
+                "sector": "Software",
+                "v4_score_100": 58.2,
+                "composite_score": 48.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 136.2,
+                "verdict": "STRONG"
+              },
+              {
+                "ticker": "EXPLEOSOL",
+                "name": "Expleo Solutions Limited",
+                "sector": "Software",
+                "v4_score_100": 56.6,
+                "composite_score": 46.1,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 49.3,
+                "verdict": "STRONG"
+              }
+            ]
           }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Automobiles",
-          "sector_bucket": "Automobiles",
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
           "expected_return_pct": null,
           "template_delta": -2,
           "n_analogs": 0,
@@ -369,18 +494,18 @@
         },
         {
           "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "Consumer Staples",
+          "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
-          "template_delta": -1,
+          "template_delta": -2,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
         },
         {
           "sector_index_key": null,
-          "sector_label": "Real Estate",
-          "sector_bucket": "Real Estate",
+          "sector_label": "Banks",
+          "sector_bucket": "Banks",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -405,7 +530,7 @@
   "indeterminate": false,
   "audit": {
     "thesis_schema": "macro-thesis-v1",
-    "regime_generated_at": "2026-12-17T10:30:33.459Z",
+    "regime_generated_at": "2026-12-21T14:30:31.483Z",
     "regime_classifier": "groq",
     "scenario_engine_version": "scenario-prob-v1"
   }
