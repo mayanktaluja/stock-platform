@@ -1,21 +1,21 @@
 {
   "schema_version": "macro-thesis-v1",
-  "generated_at": "2026-12-23T14:45:20.450Z",
+  "generated_at": "2026-12-24T10:16:31.222Z",
   "regime": {
-    "regime": "GLOBAL_RISK_OFF",
+    "regime": "OIL_SHOCK",
     "severity": 3,
-    "confidence": 0.78,
-    "label": "Global Risk-Off",
-    "generated_at": "2026-12-22T18:30:47.604Z",
-    "days_in_state": 0,
+    "confidence": 0.71,
+    "label": "Oil Shock",
+    "generated_at": "2026-12-23T08:55:56.277Z",
+    "days_in_state": 1,
     "stale": false,
-    "reasoning": "Multiple headlines show global sell‑off, US chip curbs, Euro slump and rupee weakness driving risk‑off sentiment.",
+    "reasoning": "Multiple headlines link Iran war and oil price volatility to market moves, outweighing other factors",
     "key_events": [
-      "US stocks fall as chip export curbs trigger AI trade selloff (Economic Times)",
-      "Euro set for biggest yearly drop in more than a decade (FT Markets)",
-      "Rupee logs 5th straight session of loss as Brent spikes (Economic Times)",
-      "Bank stocks sell‑off intensifies (FT Markets)",
-      "Sensex tanks 1125 pts, Nifty below 25,300 (Business Standard)"
+      "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA (FT Markets)",
+      "India bonds boxed in; oil spike adds to caution (Economic Times)",
+      "Nayara Energy cuts petrol price by ₹5, diesel by ₹3 as global rates ease (Business Standard)",
+      "Rupee falls 13 paise to 92.95 against US dollar in early trade (Economic Times)",
+      "FIIs withdraw over Rs 10,000 crore each from 6 sectors including power, oil and auto (Economic Times)"
     ],
     "classifier_provider": "groq",
     "source_health": {
@@ -42,9 +42,29 @@
     },
     "sector_impacts": [
       {
+        "sector": "Oil & Gas",
+        "impact": 2,
+        "reason": "Higher oil prices boost margins"
+      },
+      {
+        "sector": "Energy",
+        "impact": 2,
+        "reason": "Supply concerns lift sector outlook"
+      },
+      {
+        "sector": "Automobile",
+        "impact": -2,
+        "reason": "Fuel cost rise dents demand"
+      },
+      {
+        "sector": "Power",
+        "impact": -1,
+        "reason": "Higher input costs pressure earnings"
+      },
+      {
         "sector": "Banking",
-        "impact": -3,
-        "reason": "Broad sell‑off in bank stocks"
+        "impact": -1,
+        "reason": "Rate‑sensitive credit risk and FII outflows"
       }
     ]
   },
@@ -54,18 +74,35 @@
   "branches": [
     {
       "key": "continue",
-      "label": "GLOBAL_RISK_OFF continues at current severity",
+      "label": "OIL_SHOCK continues at current severity",
       "probability": 0.55,
       "duration_days": 14,
-      "n_analogs": 11,
+      "n_analogs": 6,
       "indeterminate": false,
       "beneficiaries": [
+        {
+          "sector_index_key": null,
+          "sector_label": "Energy",
+          "sector_bucket": "Energy",
+          "expected_return_pct": null,
+          "template_delta": 3,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "Energy",
+            "candidates_total": 0,
+            "passed_filters": 0,
+            "excluded_conglomerates": [],
+            "stocks": []
+          }
+        },
         {
           "sector_index_key": null,
           "sector_label": "Consumer Staples",
           "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
-          "template_delta": 2,
+          "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
@@ -76,103 +113,35 @@
             "excluded_conglomerates": [],
             "stocks": []
           }
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Pharmaceuticals",
-          "sector_bucket": "Pharmaceuticals",
-          "expected_return_pct": null,
-          "template_delta": 1,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "BENEFICIARY",
-          "stock_candidates": {
-            "sector": "Pharmaceuticals",
-            "candidates_total": 68,
-            "passed_filters": 30,
-            "excluded_conglomerates": [],
-            "stocks": [
-              {
-                "ticker": "VIYASH",
-                "name": "Viyash Scientific Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.5,
-                "composite_score": 56,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 50.1,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "IOLCP",
-                "name": "IOL Chemicals and Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.1,
-                "composite_score": 52.8,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 43.7,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "CONCORDBIO",
-                "name": "Concord Biotech Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 57.7,
-                "composite_score": 46.4,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.4,
-                "verdict": "STRONG"
-              },
-              {
-                "ticker": "SENORES",
-                "name": "Senores Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 66.8,
-                "composite_score": 44.7,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 35.1,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "SAKAR",
-                "name": "Sakar Healthcare Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 62.8,
-                "composite_score": 43.5,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 33.8,
-                "verdict": "TOP_PICK"
-              }
-            ]
-          }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Software",
+          "sector_bucket": "Software",
+          "expected_return_pct": null,
+          "template_delta": -1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
           "sector_label": "Real Estate",
           "sector_bucket": "Real Estate",
           "expected_return_pct": null,
-          "template_delta": -3,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Banks",
-          "sector_bucket": "Banks",
-          "expected_return_pct": null,
-          "template_delta": -2,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Metals & Mining",
-          "sector_bucket": "Metals & Mining",
-          "expected_return_pct": null,
-          "template_delta": -2,
+          "template_delta": -1,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
@@ -181,38 +150,38 @@
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.55,
-        "analog_pool_regime": "GLOBAL_RISK_OFF",
+        "analog_pool_regime": "OIL_SHOCK",
         "analog_warnings": [
           "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
         ],
         "analogs": [
           {
-            "date": "2021-04-20",
-            "label": "COVID Delta 2nd wave peak",
-            "severity": 3,
-            "source": "manual-seed"
-          },
-          {
-            "date": "2023-03-10",
-            "label": "SVB collapse + global banking stress",
-            "severity": 3,
-            "source": "manual-seed"
-          },
-          {
-            "date": "2024-08-05",
-            "label": "Yen carry-trade unwind (global vol spike)",
-            "severity": 2,
-            "source": "manual-seed"
-          },
-          {
-            "date": "2026-05-29",
-            "label": "Global Risk-Off",
+            "date": "2026-05-20",
+            "label": "Oil Shock",
             "severity": 2,
             "source": "heuristic"
           },
           {
-            "date": "2026-05-30",
-            "label": "Global Risk-Off",
+            "date": "2026-05-26",
+            "label": "Oil Shock",
+            "severity": 2,
+            "source": "heuristic"
+          },
+          {
+            "date": "2026-05-28",
+            "label": "Oil Shock",
+            "severity": 2,
+            "source": "heuristic"
+          },
+          {
+            "date": "2026-05-31",
+            "label": "Oil Shock",
+            "severity": 2,
+            "source": "heuristic"
+          },
+          {
+            "date": "2026-06-02",
+            "label": "Oil Shock",
             "severity": 2,
             "source": "heuristic"
           }
@@ -221,18 +190,35 @@
     },
     {
       "key": "escalate",
-      "label": "GLOBAL_RISK_OFF escalates (severity +1)",
+      "label": "OIL_SHOCK escalates (severity +1)",
       "probability": 0.15,
       "duration_days": 7,
-      "n_analogs": 7,
-      "indeterminate": false,
+      "n_analogs": 0,
+      "indeterminate": true,
       "beneficiaries": [
+        {
+          "sector_index_key": null,
+          "sector_label": "Energy",
+          "sector_bucket": "Energy",
+          "expected_return_pct": null,
+          "template_delta": 3,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "Energy",
+            "candidates_total": 0,
+            "passed_filters": 0,
+            "excluded_conglomerates": [],
+            "stocks": []
+          }
+        },
         {
           "sector_index_key": null,
           "sector_label": "Consumer Staples",
           "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
-          "template_delta": 2,
+          "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
@@ -243,103 +229,35 @@
             "excluded_conglomerates": [],
             "stocks": []
           }
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Pharmaceuticals",
-          "sector_bucket": "Pharmaceuticals",
-          "expected_return_pct": null,
-          "template_delta": 1,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "BENEFICIARY",
-          "stock_candidates": {
-            "sector": "Pharmaceuticals",
-            "candidates_total": 68,
-            "passed_filters": 30,
-            "excluded_conglomerates": [],
-            "stocks": [
-              {
-                "ticker": "VIYASH",
-                "name": "Viyash Scientific Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.5,
-                "composite_score": 56,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 50.1,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "IOLCP",
-                "name": "IOL Chemicals and Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.1,
-                "composite_score": 52.8,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 43.7,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "CONCORDBIO",
-                "name": "Concord Biotech Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 57.7,
-                "composite_score": 46.4,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.4,
-                "verdict": "STRONG"
-              },
-              {
-                "ticker": "SENORES",
-                "name": "Senores Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 66.8,
-                "composite_score": 44.7,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 35.1,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "SAKAR",
-                "name": "Sakar Healthcare Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 62.8,
-                "composite_score": 43.5,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 33.8,
-                "verdict": "TOP_PICK"
-              }
-            ]
-          }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Software",
+          "sector_bucket": "Software",
+          "expected_return_pct": null,
+          "template_delta": -1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
           "sector_label": "Real Estate",
           "sector_bucket": "Real Estate",
           "expected_return_pct": null,
-          "template_delta": -3,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Banks",
-          "sector_bucket": "Banks",
-          "expected_return_pct": null,
-          "template_delta": -2,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Metals & Mining",
-          "sector_bucket": "Metals & Mining",
-          "expected_return_pct": null,
-          "template_delta": -2,
+          "template_delta": -1,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
@@ -348,47 +266,17 @@
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.15,
-        "analog_pool_regime": "GLOBAL_RISK_OFF (severity +1)",
+        "analog_pool_regime": "OIL_SHOCK (severity +1)",
         "analog_warnings": [
-          "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
+          "n_analogs=0 < 3 — INDETERMINATE; do not act on these sector ranges",
+          "only 0/15 sectors had data — partial analog"
         ],
-        "analogs": [
-          {
-            "date": "2008-09-15",
-            "label": "Lehman Brothers collapse",
-            "severity": 5,
-            "source": "manual-seed"
-          },
-          {
-            "date": "2020-03-16",
-            "label": "COVID-19 circuit-breaker crash",
-            "severity": 5,
-            "source": "manual-seed"
-          },
-          {
-            "date": "2021-04-20",
-            "label": "COVID Delta 2nd wave peak",
-            "severity": 3,
-            "source": "manual-seed"
-          },
-          {
-            "date": "2023-03-10",
-            "label": "SVB collapse + global banking stress",
-            "severity": 3,
-            "source": "manual-seed"
-          },
-          {
-            "date": "2026-06-06",
-            "label": "Global Risk-Off",
-            "severity": 3,
-            "source": "heuristic"
-          }
-        ]
+        "analogs": []
       }
     },
     {
       "key": "de_escalate",
-      "label": "GLOBAL_RISK_OFF de-escalates → CALM",
+      "label": "OIL_SHOCK de-escalates → CALM",
       "probability": 0.2,
       "duration_days": 21,
       "n_analogs": 9,
@@ -438,7 +326,7 @@
     },
     {
       "key": "new_shock",
-      "label": "New unrelated shock supersedes GLOBAL_RISK_OFF",
+      "label": "New unrelated shock supersedes OIL_SHOCK",
       "probability": 0.1,
       "duration_days": 7,
       "n_analogs": 0,
@@ -446,10 +334,27 @@
       "beneficiaries": [
         {
           "sector_index_key": null,
+          "sector_label": "Energy",
+          "sector_bucket": "Energy",
+          "expected_return_pct": null,
+          "template_delta": 3,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "BENEFICIARY",
+          "stock_candidates": {
+            "sector": "Energy",
+            "candidates_total": 0,
+            "passed_filters": 0,
+            "excluded_conglomerates": [],
+            "stocks": []
+          }
+        },
+        {
+          "sector_index_key": null,
           "sector_label": "Consumer Staples",
           "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
-          "template_delta": 2,
+          "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
@@ -460,103 +365,35 @@
             "excluded_conglomerates": [],
             "stocks": []
           }
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Pharmaceuticals",
-          "sector_bucket": "Pharmaceuticals",
-          "expected_return_pct": null,
-          "template_delta": 1,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "BENEFICIARY",
-          "stock_candidates": {
-            "sector": "Pharmaceuticals",
-            "candidates_total": 68,
-            "passed_filters": 30,
-            "excluded_conglomerates": [],
-            "stocks": [
-              {
-                "ticker": "VIYASH",
-                "name": "Viyash Scientific Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.5,
-                "composite_score": 56,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 50.1,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "IOLCP",
-                "name": "IOL Chemicals and Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.1,
-                "composite_score": 52.8,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 43.7,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "CONCORDBIO",
-                "name": "Concord Biotech Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 57.7,
-                "composite_score": 46.4,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.4,
-                "verdict": "STRONG"
-              },
-              {
-                "ticker": "SENORES",
-                "name": "Senores Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 66.8,
-                "composite_score": 44.7,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 35.1,
-                "verdict": "TOP_PICK"
-              },
-              {
-                "ticker": "SAKAR",
-                "name": "Sakar Healthcare Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 62.8,
-                "composite_score": 43.5,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 33.8,
-                "verdict": "TOP_PICK"
-              }
-            ]
-          }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Software",
+          "sector_bucket": "Software",
+          "expected_return_pct": null,
+          "template_delta": -1,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
           "sector_label": "Real Estate",
           "sector_bucket": "Real Estate",
           "expected_return_pct": null,
-          "template_delta": -3,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Banks",
-          "sector_bucket": "Banks",
-          "expected_return_pct": null,
-          "template_delta": -2,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Metals & Mining",
-          "sector_bucket": "Metals & Mining",
-          "expected_return_pct": null,
-          "template_delta": -2,
+          "template_delta": -1,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
@@ -573,12 +410,13 @@
   ],
   "caveats": [
     "Position-sizing cap: max 10% of portfolio per thesis — multi-thesis diversification mandatory.",
+    "INDETERMINATE branches (n<3 analogs): escalate — sector projections suppressed for these branches.",
     "Analog backtester is heuristic-seeded (~12 events); recommendations require user judgement, not auto-trading."
   ],
   "indeterminate": false,
   "audit": {
     "thesis_schema": "macro-thesis-v1",
-    "regime_generated_at": "2026-12-22T18:30:47.604Z",
+    "regime_generated_at": "2026-12-23T08:55:56.277Z",
     "regime_classifier": "groq",
     "scenario_engine_version": "scenario-prob-v1"
   }
