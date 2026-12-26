@@ -1,6 +1,6 @@
 {
   "schema_version": "earnings-health-v1",
-  "generated_at": "2026-12-24T23:55:27.283Z",
+  "generated_at": "2026-12-26T22:13:10.334Z",
   "resolved": {
     "count": 1700,
     "delta_vs_prior": 0,
@@ -8,22 +8,22 @@
   },
   "llm_providers": {
     "groq": 0,
-    "gemini": 23,
-    "heuristic": 20,
+    "gemini": 25,
+    "heuristic": 21,
     "none": 5,
-    "total": 48
+    "total": 51
   },
   "llm_offline": false,
   "llm_heuristic_share_pct": 0,
   "llm_stats": {
-    "total": 48,
-    "classified": 43,
+    "total": 51,
+    "classified": 46,
     "cache_hits": 2,
-    "llm_calls": 3,
-    "heuristic": 18,
+    "llm_calls": 4,
+    "heuristic": 19,
     "heuristic_cache_invalidations": 0,
     "cross_floor_invalidations": 0,
-    "below_v3_floor": 18,
+    "below_v3_floor": 19,
     "composite_floor": 47,
     "llm_available": true,
     "skip_llm": false
@@ -31,7 +31,7 @@
   "cap_lift_gate": {
     "state": false,
     "enough_data_to_lift_cap": false,
-    "days_in_current_state": 171,
+    "days_in_current_state": 172,
     "current_resolved": 0,
     "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1700 across all versions)",
     "detail": {
@@ -97,7 +97,7 @@
       "gate": {
         "state": false,
         "enough_data_to_lift_cap": false,
-        "days_in_current_state": 171,
+        "days_in_current_state": 172,
         "current_resolved": 0,
         "current_resolved_note": "0 of latest predictor version (earnings-predict-v3-2026-05) (1700 across all versions)",
         "detail": {
@@ -172,10 +172,10 @@
     }
   },
   "archive_schema": {
-    "earnings-history-v5": 152
+    "earnings-history-v5": 153
   },
   "predictor_versions": {
-    "earnings-predict-v3-2026-05": 48
+    "earnings-predict-v3-2026-05": 51
   },
   "restatements": {
     "count": 0,
@@ -188,18 +188,18 @@
     "examples": []
   },
   "insufficient_data": {
-    "count_total": 243,
-    "count_7d": 9,
-    "count_30d": 11,
-    "count_prior_30d": 86,
-    "trend_pct_30d_vs_prior": -87.2
+    "count_total": 244,
+    "count_7d": 8,
+    "count_30d": 12,
+    "count_prior_30d": 85,
+    "trend_pct_30d_vs_prior": -85.9
   },
   "macro_regime": {
     "present": true,
-    "generated_at": "2026-12-24T18:30:37.938Z",
-    "age_hours": 5,
+    "generated_at": "2026-12-26T16:32:49.295Z",
+    "age_hours": 6,
     "classifier_provider": "groq",
-    "regime": "GLOBAL_RISK_OFF",
+    "regime": "REGULATORY_SHOCK",
     "stale": false,
     "alert": null
   },
@@ -208,28 +208,28 @@
     "runtime_24h": null,
     "alert": null
   },
-  "history_files": 152,
+  "history_files": 153,
   "hit_rate_summary": {
     "schema_version": "hit-rate-summary-v1",
-    "generated_at": "2026-12-24T23:55:27.826Z",
+    "generated_at": "2026-12-26T22:13:11.222Z",
     "resolved_count": 1577,
-    "unresolved_count": 5000,
+    "unresolved_count": 5005,
     "strict": {
       "hit_rate_pct": 39.6,
-      "ci_low_pct": 37.3,
+      "ci_low_pct": 37.2,
       "ci_high_pct": 42,
       "sample_size": 1577
     },
     "lenient": {
       "hit_rate_pct": 77.4,
-      "ci_low_pct": 75.3,
+      "ci_low_pct": 75.4,
       "ci_high_pct": 79.4,
       "sample_size": 1571
     },
     "catastrophic": {
       "rate_pct": 22.6,
       "ci_low_pct": 20.6,
-      "ci_high_pct": 24.7,
+      "ci_high_pct": 24.8,
       "sample_size": 1571
     },
     "rolling_30": {
