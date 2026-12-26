@@ -1,7 +1,7 @@
 {
   "schemaVersion": "fo-screener-v1",
   "asOf": "2026-12-24",
-  "fetchedAt": "2026-12-24T19:01:19.679Z",
+  "fetchedAt": "2026-12-26T19:01:38.751Z",
   "urlUsed": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261224_F_0000.csv.zip",
   "methodology": "OI aggregated across all stock-futures expiries (avoids rollover-Thursday phantoms); Δ vs prior session = ChngInOpnIntrst / (OI − ChngInOpnIntrst). Volume confirmation: today's vol vs 20-session mean. Decoupling co-flag: |OI Δ| ≥ 20% with |price Δ| < 0.5%. Score 0–100 = scaled OI move × volume confirmation × decouple boost × direction consistency. Educational content only.",
   "stats": {
@@ -74,6 +74,25 @@
         "decoupled": false,
         "score": 16,
         "interpretation": "Shorts covering — OI falling as price recovers."
+      },
+      {
+        "underlying": "HINDZINC",
+        "instrumentType": "STF",
+        "expiryCount": 3,
+        "nearMonthExpiry": "2026-12-29",
+        "nearMonthSettle": 535.2,
+        "underlyingPrice": 534.48,
+        "oiTotal": 21730275,
+        "oiChangeTotal": 2623950,
+        "volumeTotal": 11753,
+        "oiDeltaPct": 13.733410271206,
+        "priceDeltaPct": 0.7150922092585751,
+        "volumeRatio": null,
+        "volumeBucket": "unknown",
+        "signal": "long_buildup",
+        "decoupled": false,
+        "score": 16,
+        "interpretation": "Bulls adding fresh longs — OI up with price."
       },
       {
         "underlying": "BDL",
@@ -190,25 +209,6 @@
         "interpretation": "Bears adding fresh shorts — OI up while price drops."
       },
       {
-        "underlying": "360ONE",
-        "instrumentType": "STF",
-        "expiryCount": 3,
-        "nearMonthExpiry": "2026-12-29",
-        "nearMonthSettle": 1241.1,
-        "underlyingPrice": 1233.7,
-        "oiTotal": 6137000,
-        "oiChangeTotal": -421500,
-        "volumeTotal": 9828,
-        "oiDeltaPct": -6.426774414881452,
-        "priceDeltaPct": -1.6483081068230587,
-        "volumeRatio": null,
-        "volumeBucket": "unknown",
-        "signal": "long_unwinding",
-        "decoupled": false,
-        "score": 8,
-        "interpretation": "Longs being booked — OI falling with price."
-      },
-      {
         "underlying": "WAAREEENER",
         "instrumentType": "STF",
         "expiryCount": 3,
@@ -305,25 +305,6 @@
       }
     ],
     "broader": [
-      {
-        "underlying": "HINDZINC",
-        "instrumentType": "STF",
-        "expiryCount": 3,
-        "nearMonthExpiry": "2026-12-29",
-        "nearMonthSettle": 535.2,
-        "underlyingPrice": 534.48,
-        "oiTotal": 21730275,
-        "oiChangeTotal": 2623950,
-        "volumeTotal": 11753,
-        "oiDeltaPct": 13.733410271206,
-        "priceDeltaPct": 0.7150922092585751,
-        "volumeRatio": null,
-        "volumeBucket": "unknown",
-        "signal": "long_buildup",
-        "decoupled": false,
-        "score": 16,
-        "interpretation": "Bulls adding fresh longs — OI up with price."
-      },
       {
         "underlying": "TATAELXSI",
         "instrumentType": "STF",
@@ -475,6 +456,25 @@
         "decoupled": false,
         "score": 8,
         "interpretation": "No meaningful conviction — OI/price moves both within noise."
+      },
+      {
+        "underlying": "360ONE",
+        "instrumentType": "STF",
+        "expiryCount": 3,
+        "nearMonthExpiry": "2026-12-29",
+        "nearMonthSettle": 1241.1,
+        "underlyingPrice": 1233.7,
+        "oiTotal": 6137000,
+        "oiChangeTotal": -421500,
+        "volumeTotal": 9828,
+        "oiDeltaPct": -6.426774414881452,
+        "priceDeltaPct": -1.6483081068230587,
+        "volumeRatio": null,
+        "volumeBucket": "unknown",
+        "signal": "long_unwinding",
+        "decoupled": false,
+        "score": 8,
+        "interpretation": "Longs being booked — OI falling with price."
       },
       {
         "underlying": "AUBANK",
