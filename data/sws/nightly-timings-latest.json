@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T23:58:23.000Z",
-  "started_at": "2026-12-24T19:00:21.000Z",
-  "finished_at": "2026-12-24T23:58:23.000Z",
-  "duration_seconds": 17882,
+  "generated_at": "2026-12-28T15:36:59.000Z",
+  "started_at": "2026-12-27T19:08:58.000Z",
+  "finished_at": "2026-12-28T15:36:59.000Z",
+  "duration_seconds": 73681,
   "target_publish_by_ist": "08:45",
   "stages": [
     {
       "stage": "early_aux_branch",
       "dependency": "git_sync",
-      "started_at": "2026-12-24T19:00:27.000Z",
-      "finished_at": "2026-12-24T19:22:56.000Z",
-      "duration_seconds": 1349,
+      "started_at": "2026-12-27T19:24:19.000Z",
+      "finished_at": "2026-12-28T10:07:56.000Z",
+      "duration_seconds": 53017,
       "status": "ok",
       "exit_code": 0
     },
     {
       "stage": "sws_primary_branch",
       "dependency": "git_sync",
-      "started_at": "2026-12-24T19:00:27.000Z",
-      "finished_at": "2026-12-24T23:53:52.000Z",
-      "duration_seconds": 17605,
+      "started_at": "2026-12-27T19:24:19.000Z",
+      "finished_at": "2026-12-28T15:31:10.000Z",
+      "duration_seconds": 72411,
       "status": "ok",
       "exit_code": 0
     },
     {
       "stage": "earnings_watch",
       "dependency": "sws_primary_branch,early_aux_branch",
-      "started_at": "2026-12-24T23:53:52.000Z",
-      "finished_at": "2026-12-24T23:54:16.000Z",
+      "started_at": "2026-12-28T15:31:11.000Z",
+      "finished_at": "2026-12-28T15:31:35.000Z",
       "duration_seconds": 24,
       "status": "ok",
       "exit_code": 0
@@ -36,26 +36,26 @@
     {
       "stage": "pack_deep_tarball",
       "dependency": "sanity_gate",
-      "started_at": "2026-12-24T23:56:40.000Z",
-      "finished_at": "2026-12-24T23:57:05.000Z",
-      "duration_seconds": 25,
+      "started_at": "2026-12-28T15:34:55.000Z",
+      "finished_at": "2026-12-28T15:35:26.000Z",
+      "duration_seconds": 31,
       "status": "ok",
       "exit_code": 0
     },
     {
       "stage": "packed_price_freshness_gate",
       "dependency": "pack_deep_tarball",
-      "started_at": "2026-12-24T23:57:06.000Z",
-      "finished_at": "2026-12-24T23:58:15.000Z",
-      "duration_seconds": 69,
+      "started_at": "2026-12-28T15:35:26.000Z",
+      "finished_at": "2026-12-28T15:36:49.000Z",
+      "duration_seconds": 83,
       "status": "ok",
       "exit_code": 0
     },
     {
       "stage": "coverage_gap_analysis",
       "dependency": "packed_price_freshness_gate",
-      "started_at": "2026-12-24T23:58:15.000Z",
-      "finished_at": "2026-12-24T23:58:17.000Z",
+      "started_at": "2026-12-28T15:36:49.000Z",
+      "finished_at": "2026-12-28T15:36:51.000Z",
       "duration_seconds": 2,
       "status": "ok",
       "exit_code": 0
@@ -63,8 +63,8 @@
     {
       "stage": "local_publish_ready",
       "dependency": "coverage_gap_analysis",
-      "started_at": "2026-12-24T23:58:22.000Z",
-      "finished_at": "2026-12-24T23:58:22.000Z",
+      "started_at": "2026-12-28T15:36:59.000Z",
+      "finished_at": "2026-12-28T15:36:59.000Z",
       "duration_seconds": 0,
       "status": "ok",
       "exit_code": 0
@@ -74,26 +74,26 @@
     "early_aux_branch": {
       "stage": "early_aux_branch",
       "dependency": "git_sync",
-      "started_at": "2026-12-24T19:00:27.000Z",
-      "finished_at": "2026-12-24T19:22:56.000Z",
-      "duration_seconds": 1349,
+      "started_at": "2026-12-27T19:24:19.000Z",
+      "finished_at": "2026-12-28T10:07:56.000Z",
+      "duration_seconds": 53017,
       "status": "ok",
       "exit_code": 0
     },
     "sws_primary_branch": {
       "stage": "sws_primary_branch",
       "dependency": "git_sync",
-      "started_at": "2026-12-24T19:00:27.000Z",
-      "finished_at": "2026-12-24T23:53:52.000Z",
-      "duration_seconds": 17605,
+      "started_at": "2026-12-27T19:24:19.000Z",
+      "finished_at": "2026-12-28T15:31:10.000Z",
+      "duration_seconds": 72411,
       "status": "ok",
       "exit_code": 0
     },
     "earnings_watch": {
       "stage": "earnings_watch",
       "dependency": "sws_primary_branch,early_aux_branch",
-      "started_at": "2026-12-24T23:53:52.000Z",
-      "finished_at": "2026-12-24T23:54:16.000Z",
+      "started_at": "2026-12-28T15:31:11.000Z",
+      "finished_at": "2026-12-28T15:31:35.000Z",
       "duration_seconds": 24,
       "status": "ok",
       "exit_code": 0
@@ -101,26 +101,26 @@
     "pack_deep_tarball": {
       "stage": "pack_deep_tarball",
       "dependency": "sanity_gate",
-      "started_at": "2026-12-24T23:56:40.000Z",
-      "finished_at": "2026-12-24T23:57:05.000Z",
-      "duration_seconds": 25,
+      "started_at": "2026-12-28T15:34:55.000Z",
+      "finished_at": "2026-12-28T15:35:26.000Z",
+      "duration_seconds": 31,
       "status": "ok",
       "exit_code": 0
     },
     "packed_price_freshness_gate": {
       "stage": "packed_price_freshness_gate",
       "dependency": "pack_deep_tarball",
-      "started_at": "2026-12-24T23:57:06.000Z",
-      "finished_at": "2026-12-24T23:58:15.000Z",
-      "duration_seconds": 69,
+      "started_at": "2026-12-28T15:35:26.000Z",
+      "finished_at": "2026-12-28T15:36:49.000Z",
+      "duration_seconds": 83,
       "status": "ok",
       "exit_code": 0
     },
     "coverage_gap_analysis": {
       "stage": "coverage_gap_analysis",
       "dependency": "packed_price_freshness_gate",
-      "started_at": "2026-12-24T23:58:15.000Z",
-      "finished_at": "2026-12-24T23:58:17.000Z",
+      "started_at": "2026-12-28T15:36:49.000Z",
+      "finished_at": "2026-12-28T15:36:51.000Z",
       "duration_seconds": 2,
       "status": "ok",
       "exit_code": 0
@@ -128,8 +128,8 @@
     "local_publish_ready": {
       "stage": "local_publish_ready",
       "dependency": "coverage_gap_analysis",
-      "started_at": "2026-12-24T23:58:22.000Z",
-      "finished_at": "2026-12-24T23:58:22.000Z",
+      "started_at": "2026-12-28T15:36:59.000Z",
+      "finished_at": "2026-12-28T15:36:59.000Z",
       "duration_seconds": 0,
       "status": "ok",
       "exit_code": 0
