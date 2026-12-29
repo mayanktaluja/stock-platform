@@ -1,21 +1,21 @@
 {
   "schema_version": "macro-thesis-v1",
-  "generated_at": "2026-12-28T15:33:37.495Z",
+  "generated_at": "2026-12-29T09:34:55.224Z",
   "regime": {
-    "regime": "OIL_SHOCK",
+    "regime": "CURRENCY_WEAKNESS",
     "severity": 3,
-    "confidence": 0.72,
-    "label": "Oil Shock",
-    "generated_at": "2026-12-27T12:30:30.872Z",
-    "days_in_state": 1,
+    "confidence": 0.68,
+    "label": "Currency Weakness",
+    "generated_at": "2026-12-28T16:30:33.675Z",
+    "days_in_state": 0,
     "stale": false,
-    "reasoning": "Recent Hormuz attacks and oil price focus dominate headlines, driving sector moves",
+    "reasoning": "Rupee weakening on a strong dollar dominates headlines, affecting imports, debt costs and export‑oriented stocks.",
     "key_events": [
-      "Hormuz attacks cause ‘catastrophic’ oil spills (FT Markets)",
-      "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027 (Business Standard)",
-      "Oil prices, foreign investors' trading activity may drive markets this week (Economic Times)",
-      "Bharat Electronics eyes growth from strong order pipeline, new products (Business Standard)",
-      "EM stocks, currencies gain as US-China trade truce extended (Economic Times)"
+      "Upbeat dollar drags rupee to one-month low, forward premiums slide (Economic Times)",
+      "Rupee falls 9 paise to 93.10 against US dollar in early trade (Economic Times)",
+      "RBI measures on debt to draw foreign money, lower borrowing costs for firms (Economic Times)",
+      "India bonds hemmed in by oil risks, cash crunch (Economic Times)",
+      "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall (Economic Times)"
     ],
     "classifier_provider": "groq",
     "source_health": {
@@ -42,44 +42,34 @@
     },
     "sector_impacts": [
       {
-        "sector": "Oil & Gas",
-        "impact": 3,
-        "reason": "Higher oil prices boost earnings"
+        "sector": "IT Services",
+        "impact": 2,
+        "reason": "Weaker rupee boosts export earnings"
       },
       {
-        "sector": "Energy",
+        "sector": "Pharma",
         "impact": 2,
-        "reason": "Supply concerns lift sector outlook"
+        "reason": "Export‑oriented pharma gains from currency weakness"
       },
       {
-        "sector": "Defence",
-        "impact": 2,
-        "reason": "Order pipeline and defence rally amid security worries"
+        "sector": "Automobile",
+        "impact": -1,
+        "reason": "Higher import costs for components"
+      },
+      {
+        "sector": "Capital Goods",
+        "impact": -1,
+        "reason": "Rising dollar‑denominated input costs"
       },
       {
         "sector": "Banking",
-        "impact": -2,
-        "reason": "Large FPI outflows pressure banks"
-      },
-      {
-        "sector": "NBFC",
-        "impact": -2,
-        "reason": "Capital outflows hurt funding"
-      },
-      {
-        "sector": "IT Services",
         "impact": -1,
-        "reason": "Risk‑off sentiment curtails corporate spend"
+        "reason": "Higher foreign‑currency debt servicing"
       },
       {
         "sector": "Metals",
         "impact": 1,
-        "reason": "Oil‑price driven demand supports metals"
-      },
-      {
-        "sector": "Real Estate",
-        "impact": -1,
-        "reason": "Investor outflows dampen property demand"
+        "reason": "Export competitiveness improves"
       }
     ]
   },
@@ -89,62 +79,154 @@
   "branches": [
     {
       "key": "continue",
-      "label": "OIL_SHOCK continues at current severity",
+      "label": "CURRENCY_WEAKNESS continues at current severity",
       "probability": 0.55,
       "duration_days": 14,
-      "n_analogs": 6,
-      "indeterminate": false,
+      "n_analogs": 0,
+      "indeterminate": true,
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
+          "sector_label": "Software",
+          "sector_bucket": "Software",
           "expected_return_pct": null,
-          "template_delta": 3,
+          "template_delta": 2,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Energy",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Software",
+            "candidates_total": 95,
+            "passed_filters": 26,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "INTELLECT",
+                "name": "Intellect Design Arena Limited",
+                "sector": "Software",
+                "v4_score_100": 59.8,
+                "composite_score": 52.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 56.1,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ESDS",
+                "name": "ESDS Software Solution Limited",
+                "sector": "Software",
+                "v4_score_100": 63,
+                "composite_score": 50.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 52.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "RATEGAIN",
+                "name": "RateGain Travel Technologies Limited",
+                "sector": "Software",
+                "v4_score_100": 65.3,
+                "composite_score": 49.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 110.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "AURIONPRO",
+                "name": "Aurionpro Solutions Limited",
+                "sector": "Software",
+                "v4_score_100": 59.8,
+                "composite_score": 48.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 63,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ZAGGLE",
+                "name": "Zaggle Prepaid Ocean Services Limited",
+                "sector": "Software",
+                "v4_score_100": 58.4,
+                "composite_score": 48.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 129.8,
+                "verdict": "STRONG"
+              }
+            ]
           }
         },
         {
           "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Pharmaceuticals",
+          "sector_bucket": "Pharmaceuticals",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Consumer Staples",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Pharmaceuticals",
+            "candidates_total": 69,
+            "passed_filters": 30,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "VIYASH",
+                "name": "Viyash Scientific Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 72,
+                "composite_score": 56,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 51.5,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "IOLCP",
+                "name": "IOL Chemicals and Pharmaceuticals Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 73.7,
+                "composite_score": 51.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 40.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CONCORDBIO",
+                "name": "Concord Biotech Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 58,
+                "composite_score": 46.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 36.1,
+                "verdict": "STRONG"
+              },
+              {
+                "ticker": "SENORES",
+                "name": "Senores Pharmaceuticals Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 66.3,
+                "composite_score": 45.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 36.6,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "PGHL",
+                "name": "Procter & Gamble Health Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 69.3,
+                "composite_score": 43.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 27.1,
+                "verdict": "TOP_PICK"
+              }
+            ]
           }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Automobiles",
-          "sector_bucket": "Automobiles",
-          "expected_return_pct": null,
-          "template_delta": -2,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "Energy",
+          "sector_bucket": "Energy",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -153,8 +235,8 @@
         },
         {
           "sector_index_key": null,
-          "sector_label": "Real Estate",
-          "sector_bucket": "Real Estate",
+          "sector_label": "Consumer Staples",
+          "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -165,47 +247,17 @@
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.55,
-        "analog_pool_regime": "OIL_SHOCK",
+        "analog_pool_regime": "CURRENCY_WEAKNESS",
         "analog_warnings": [
-          "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
+          "n_analogs=0 < 3 — INDETERMINATE; do not act on these sector ranges",
+          "only 0/15 sectors had data — partial analog"
         ],
-        "analogs": [
-          {
-            "date": "2026-05-20",
-            "label": "Oil Shock",
-            "severity": 2,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-05-26",
-            "label": "Oil Shock",
-            "severity": 2,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-05-28",
-            "label": "Oil Shock",
-            "severity": 2,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-05-31",
-            "label": "Oil Shock",
-            "severity": 2,
-            "source": "heuristic"
-          },
-          {
-            "date": "2026-06-02",
-            "label": "Oil Shock",
-            "severity": 2,
-            "source": "heuristic"
-          }
-        ]
+        "analogs": []
       }
     },
     {
       "key": "escalate",
-      "label": "OIL_SHOCK escalates (severity +1)",
+      "label": "CURRENCY_WEAKNESS escalates (severity +1)",
       "probability": 0.15,
       "duration_days": 7,
       "n_analogs": 0,
@@ -213,54 +265,146 @@
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
+          "sector_label": "Software",
+          "sector_bucket": "Software",
           "expected_return_pct": null,
-          "template_delta": 3,
+          "template_delta": 2,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Energy",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Software",
+            "candidates_total": 95,
+            "passed_filters": 26,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "INTELLECT",
+                "name": "Intellect Design Arena Limited",
+                "sector": "Software",
+                "v4_score_100": 59.8,
+                "composite_score": 52.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 56.1,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ESDS",
+                "name": "ESDS Software Solution Limited",
+                "sector": "Software",
+                "v4_score_100": 63,
+                "composite_score": 50.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 52.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "RATEGAIN",
+                "name": "RateGain Travel Technologies Limited",
+                "sector": "Software",
+                "v4_score_100": 65.3,
+                "composite_score": 49.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 110.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "AURIONPRO",
+                "name": "Aurionpro Solutions Limited",
+                "sector": "Software",
+                "v4_score_100": 59.8,
+                "composite_score": 48.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 63,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ZAGGLE",
+                "name": "Zaggle Prepaid Ocean Services Limited",
+                "sector": "Software",
+                "v4_score_100": 58.4,
+                "composite_score": 48.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 129.8,
+                "verdict": "STRONG"
+              }
+            ]
           }
         },
         {
           "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Pharmaceuticals",
+          "sector_bucket": "Pharmaceuticals",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Consumer Staples",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Pharmaceuticals",
+            "candidates_total": 69,
+            "passed_filters": 30,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "VIYASH",
+                "name": "Viyash Scientific Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 72,
+                "composite_score": 56,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 51.5,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "IOLCP",
+                "name": "IOL Chemicals and Pharmaceuticals Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 73.7,
+                "composite_score": 51.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 40.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CONCORDBIO",
+                "name": "Concord Biotech Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 58,
+                "composite_score": 46.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 36.1,
+                "verdict": "STRONG"
+              },
+              {
+                "ticker": "SENORES",
+                "name": "Senores Pharmaceuticals Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 66.3,
+                "composite_score": 45.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 36.6,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "PGHL",
+                "name": "Procter & Gamble Health Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 69.3,
+                "composite_score": 43.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 27.1,
+                "verdict": "TOP_PICK"
+              }
+            ]
           }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Automobiles",
-          "sector_bucket": "Automobiles",
-          "expected_return_pct": null,
-          "template_delta": -2,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "Energy",
+          "sector_bucket": "Energy",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -269,8 +413,8 @@
         },
         {
           "sector_index_key": null,
-          "sector_label": "Real Estate",
-          "sector_bucket": "Real Estate",
+          "sector_label": "Consumer Staples",
+          "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -281,7 +425,7 @@
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.15,
-        "analog_pool_regime": "OIL_SHOCK (severity +1)",
+        "analog_pool_regime": "CURRENCY_WEAKNESS (severity +1)",
         "analog_warnings": [
           "n_analogs=0 < 3 — INDETERMINATE; do not act on these sector ranges",
           "only 0/15 sectors had data — partial analog"
@@ -291,7 +435,7 @@
     },
     {
       "key": "de_escalate",
-      "label": "OIL_SHOCK de-escalates → CALM",
+      "label": "CURRENCY_WEAKNESS de-escalates → CALM",
       "probability": 0.2,
       "duration_days": 21,
       "n_analogs": 9,
@@ -341,7 +485,7 @@
     },
     {
       "key": "new_shock",
-      "label": "New unrelated shock supersedes OIL_SHOCK",
+      "label": "New unrelated shock supersedes CURRENCY_WEAKNESS",
       "probability": 0.1,
       "duration_days": 7,
       "n_analogs": 0,
@@ -349,54 +493,146 @@
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
+          "sector_label": "Software",
+          "sector_bucket": "Software",
           "expected_return_pct": null,
-          "template_delta": 3,
+          "template_delta": 2,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Energy",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Software",
+            "candidates_total": 95,
+            "passed_filters": 26,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "INTELLECT",
+                "name": "Intellect Design Arena Limited",
+                "sector": "Software",
+                "v4_score_100": 59.8,
+                "composite_score": 52.2,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 56.1,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ESDS",
+                "name": "ESDS Software Solution Limited",
+                "sector": "Software",
+                "v4_score_100": 63,
+                "composite_score": 50.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 52.3,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "RATEGAIN",
+                "name": "RateGain Travel Technologies Limited",
+                "sector": "Software",
+                "v4_score_100": 65.3,
+                "composite_score": 49.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 110.2,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "AURIONPRO",
+                "name": "Aurionpro Solutions Limited",
+                "sector": "Software",
+                "v4_score_100": 59.8,
+                "composite_score": 48.4,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 63,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "ZAGGLE",
+                "name": "Zaggle Prepaid Ocean Services Limited",
+                "sector": "Software",
+                "v4_score_100": 58.4,
+                "composite_score": 48.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 129.8,
+                "verdict": "STRONG"
+              }
+            ]
           }
         },
         {
           "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Pharmaceuticals",
+          "sector_bucket": "Pharmaceuticals",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Consumer Staples",
-            "candidates_total": 0,
-            "passed_filters": 0,
+            "sector": "Pharmaceuticals",
+            "candidates_total": 69,
+            "passed_filters": 30,
             "excluded_conglomerates": [],
-            "stocks": []
+            "stocks": [
+              {
+                "ticker": "VIYASH",
+                "name": "Viyash Scientific Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 72,
+                "composite_score": 56,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 51.5,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "IOLCP",
+                "name": "IOL Chemicals and Pharmaceuticals Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 73.7,
+                "composite_score": 51.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 40.4,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "CONCORDBIO",
+                "name": "Concord Biotech Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 58,
+                "composite_score": 46.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 36.1,
+                "verdict": "STRONG"
+              },
+              {
+                "ticker": "SENORES",
+                "name": "Senores Pharmaceuticals Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 66.3,
+                "composite_score": 45.3,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 36.6,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "PGHL",
+                "name": "Procter & Gamble Health Limited",
+                "sector": "Pharmaceuticals & Biotech",
+                "v4_score_100": 69.3,
+                "composite_score": 43.7,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 27.1,
+                "verdict": "TOP_PICK"
+              }
+            ]
           }
         }
       ],
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Automobiles",
-          "sector_bucket": "Automobiles",
-          "expected_return_pct": null,
-          "template_delta": -2,
-          "n_analogs": 0,
-          "source": "template",
-          "direction": "HIT"
-        },
-        {
-          "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "Energy",
+          "sector_bucket": "Energy",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -405,8 +641,8 @@
         },
         {
           "sector_index_key": null,
-          "sector_label": "Real Estate",
-          "sector_bucket": "Real Estate",
+          "sector_label": "Consumer Staples",
+          "sector_bucket": "Consumer Staples",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -425,13 +661,13 @@
   ],
   "caveats": [
     "Position-sizing cap: max 10% of portfolio per thesis — multi-thesis diversification mandatory.",
-    "INDETERMINATE branches (n<3 analogs): escalate — sector projections suppressed for these branches.",
+    "INDETERMINATE branches (n<3 analogs): continue, escalate — sector projections suppressed for these branches.",
     "Analog backtester is heuristic-seeded (~12 events); recommendations require user judgement, not auto-trading."
   ],
   "indeterminate": false,
   "audit": {
     "thesis_schema": "macro-thesis-v1",
-    "regime_generated_at": "2026-12-27T12:30:30.872Z",
+    "regime_generated_at": "2026-12-28T16:30:33.675Z",
     "regime_classifier": "groq",
     "scenario_engine_version": "scenario-prob-v1"
   }
