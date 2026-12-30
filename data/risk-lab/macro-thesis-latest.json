@@ -1,21 +1,21 @@
 {
   "schema_version": "macro-thesis-v1",
-  "generated_at": "2026-12-29T09:34:55.224Z",
+  "generated_at": "2026-12-30T00:28:59.371Z",
   "regime": {
-    "regime": "CURRENCY_WEAKNESS",
+    "regime": "RATE_HIKE",
     "severity": 3,
-    "confidence": 0.68,
-    "label": "Currency Weakness",
-    "generated_at": "2026-12-28T16:30:33.675Z",
+    "confidence": 0.62,
+    "label": "Rate Hike",
+    "generated_at": "2026-12-29T16:30:28.252Z",
     "days_in_state": 0,
     "stale": false,
-    "reasoning": "Rupee weakening on a strong dollar dominates headlines, affecting imports, debt costs and export‑oriented stocks.",
+    "reasoning": "US yield rise and bond slide dominate headlines, pressuring rupee and financials",
     "key_events": [
-      "Upbeat dollar drags rupee to one-month low, forward premiums slide (Economic Times)",
-      "Rupee falls 9 paise to 93.10 against US dollar in early trade (Economic Times)",
-      "RBI measures on debt to draw foreign money, lower borrowing costs for firms (Economic Times)",
-      "India bonds hemmed in by oil risks, cash crunch (Economic Times)",
-      "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall (Economic Times)"
+      "India bonds slide as US debt selloff compounds supply pain (Economic Times)",
+      "Rupee slides 2 paise to settle at 93.60 against US dollar (Economic Times)",
+      "Crude oil prices fall as prospects of US-Iran talks offset supply risks (Business Standard)",
+      "Higher US yields, oil drag India bonds in muted trade (Economic Times)",
+      "Tanker profits soar as freight rates hit records amid conflicts and droughts (FT Markets)"
     ],
     "classifier_provider": "groq",
     "source_health": {
@@ -42,34 +42,29 @@
     },
     "sector_impacts": [
       {
+        "sector": "Banking",
+        "impact": -2,
+        "reason": "Higher yields hurt margins; cyber woes hit PSU banks"
+      },
+      {
+        "sector": "NBFC",
+        "impact": -2,
+        "reason": "Stocks down sharply, credit stress"
+      },
+      {
         "sector": "IT Services",
         "impact": 2,
-        "reason": "Weaker rupee boosts export earnings"
+        "reason": "Foreign inflows into IT sector strong"
       },
       {
-        "sector": "Pharma",
+        "sector": "Defence",
         "impact": 2,
-        "reason": "Export‑oriented pharma gains from currency weakness"
+        "reason": "New defence orders boost outlook"
       },
       {
-        "sector": "Automobile",
+        "sector": "Oil & Gas",
         "impact": -1,
-        "reason": "Higher import costs for components"
-      },
-      {
-        "sector": "Capital Goods",
-        "impact": -1,
-        "reason": "Rising dollar‑denominated input costs"
-      },
-      {
-        "sector": "Banking",
-        "impact": -1,
-        "reason": "Higher foreign‑currency debt servicing"
-      },
-      {
-        "sector": "Metals",
-        "impact": 1,
-        "reason": "Export competitiveness improves"
+        "reason": "Oil price fall pressures sector"
       }
     ]
   },
@@ -79,143 +74,143 @@
   "branches": [
     {
       "key": "continue",
-      "label": "CURRENCY_WEAKNESS continues at current severity",
+      "label": "RATE_HIKE continues at current severity",
       "probability": 0.55,
       "duration_days": 14,
-      "n_analogs": 0,
-      "indeterminate": true,
+      "n_analogs": 9,
+      "indeterminate": false,
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "PSU Banks",
+          "sector_bucket": "PSU Banks",
           "expected_return_pct": null,
           "template_delta": 2,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Software",
-            "candidates_total": 95,
-            "passed_filters": 26,
+            "sector": "PSU Banks",
+            "candidates_total": 17,
+            "passed_filters": 13,
             "excluded_conglomerates": [],
             "stocks": [
               {
-                "ticker": "INTELLECT",
-                "name": "Intellect Design Arena Limited",
-                "sector": "Software",
-                "v4_score_100": 59.8,
-                "composite_score": 52.2,
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 56.1,
+                "upside_pct": 69.1,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "ESDS",
-                "name": "ESDS Software Solution Limited",
-                "sector": "Software",
-                "v4_score_100": 63,
-                "composite_score": 50.7,
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.4,
+                "composite_score": 56.6,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 52.3,
+                "upside_pct": 53.2,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "RATEGAIN",
-                "name": "RateGain Travel Technologies Limited",
-                "sector": "Software",
-                "v4_score_100": 65.3,
-                "composite_score": 49.7,
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 50.3,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 110.2,
+                "upside_pct": 57.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "AURIONPRO",
-                "name": "Aurionpro Solutions Limited",
-                "sector": "Software",
-                "v4_score_100": 59.8,
-                "composite_score": 48.4,
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 66.1,
+                "composite_score": 46.4,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 63,
+                "upside_pct": 37.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "ZAGGLE",
-                "name": "Zaggle Prepaid Ocean Services Limited",
-                "sector": "Software",
-                "v4_score_100": 58.4,
-                "composite_score": 48.3,
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 61.1,
+                "composite_score": 43.5,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 129.8,
-                "verdict": "STRONG"
+                "upside_pct": 65.5,
+                "verdict": "TOP_PICK"
               }
             ]
           }
         },
         {
           "sector_index_key": null,
-          "sector_label": "Pharmaceuticals",
-          "sector_bucket": "Pharmaceuticals",
+          "sector_label": "Private Banks",
+          "sector_bucket": "Private Banks",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Pharmaceuticals",
-            "candidates_total": 69,
-            "passed_filters": 30,
+            "sector": "Private Banks",
+            "candidates_total": 17,
+            "passed_filters": 13,
             "excluded_conglomerates": [],
             "stocks": [
               {
-                "ticker": "VIYASH",
-                "name": "Viyash Scientific Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 72,
-                "composite_score": 56,
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 51.5,
+                "upside_pct": 69.1,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "IOLCP",
-                "name": "IOL Chemicals and Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.7,
-                "composite_score": 51.5,
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.4,
+                "composite_score": 56.6,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 40.4,
+                "upside_pct": 53.2,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "CONCORDBIO",
-                "name": "Concord Biotech Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 58,
-                "composite_score": 46.3,
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 50.3,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.1,
-                "verdict": "STRONG"
-              },
-              {
-                "ticker": "SENORES",
-                "name": "Senores Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 66.3,
-                "composite_score": 45.3,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.6,
+                "upside_pct": 57.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "PGHL",
-                "name": "Procter & Gamble Health Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 69.3,
-                "composite_score": 43.7,
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 66.1,
+                "composite_score": 46.4,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 27.1,
+                "upside_pct": 37.7,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 61.1,
+                "composite_score": 43.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 65.5,
                 "verdict": "TOP_PICK"
               }
             ]
@@ -225,18 +220,28 @@
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
           "expected_return_pct": null,
-          "template_delta": -1,
+          "template_delta": -3,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
         },
         {
           "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Capital Goods",
+          "sector_bucket": "Capital Goods",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -247,153 +252,183 @@
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.55,
-        "analog_pool_regime": "CURRENCY_WEAKNESS",
+        "analog_pool_regime": "RATE_HIKE",
         "analog_warnings": [
-          "n_analogs=0 < 3 — INDETERMINATE; do not act on these sector ranges",
-          "only 0/15 sectors had data — partial analog"
+          "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
         ],
-        "analogs": []
+        "analogs": [
+          {
+            "date": "2022-05-04",
+            "label": "RBI surprise repo rate hike",
+            "severity": 3,
+            "source": "manual-seed"
+          },
+          {
+            "date": "2026-05-20",
+            "label": "Rate Hike",
+            "severity": 2,
+            "source": "heuristic"
+          },
+          {
+            "date": "2026-05-23",
+            "label": "Rate Hike",
+            "severity": 2,
+            "source": "heuristic"
+          },
+          {
+            "date": "2026-06-04",
+            "label": "Rate Hike",
+            "severity": 2,
+            "source": "heuristic"
+          },
+          {
+            "date": "2026-06-05",
+            "label": "Rate Hike",
+            "severity": 2,
+            "source": "heuristic"
+          }
+        ]
       }
     },
     {
       "key": "escalate",
-      "label": "CURRENCY_WEAKNESS escalates (severity +1)",
+      "label": "RATE_HIKE escalates (severity +1)",
       "probability": 0.15,
       "duration_days": 7,
-      "n_analogs": 0,
-      "indeterminate": true,
+      "n_analogs": 3,
+      "indeterminate": false,
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "PSU Banks",
+          "sector_bucket": "PSU Banks",
           "expected_return_pct": null,
           "template_delta": 2,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Software",
-            "candidates_total": 95,
-            "passed_filters": 26,
+            "sector": "PSU Banks",
+            "candidates_total": 17,
+            "passed_filters": 13,
             "excluded_conglomerates": [],
             "stocks": [
               {
-                "ticker": "INTELLECT",
-                "name": "Intellect Design Arena Limited",
-                "sector": "Software",
-                "v4_score_100": 59.8,
-                "composite_score": 52.2,
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 56.1,
+                "upside_pct": 69.1,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "ESDS",
-                "name": "ESDS Software Solution Limited",
-                "sector": "Software",
-                "v4_score_100": 63,
-                "composite_score": 50.7,
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.4,
+                "composite_score": 56.6,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 52.3,
+                "upside_pct": 53.2,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "RATEGAIN",
-                "name": "RateGain Travel Technologies Limited",
-                "sector": "Software",
-                "v4_score_100": 65.3,
-                "composite_score": 49.7,
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 50.3,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 110.2,
+                "upside_pct": 57.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "AURIONPRO",
-                "name": "Aurionpro Solutions Limited",
-                "sector": "Software",
-                "v4_score_100": 59.8,
-                "composite_score": 48.4,
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 66.1,
+                "composite_score": 46.4,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 63,
+                "upside_pct": 37.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "ZAGGLE",
-                "name": "Zaggle Prepaid Ocean Services Limited",
-                "sector": "Software",
-                "v4_score_100": 58.4,
-                "composite_score": 48.3,
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 61.1,
+                "composite_score": 43.5,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 129.8,
-                "verdict": "STRONG"
+                "upside_pct": 65.5,
+                "verdict": "TOP_PICK"
               }
             ]
           }
         },
         {
           "sector_index_key": null,
-          "sector_label": "Pharmaceuticals",
-          "sector_bucket": "Pharmaceuticals",
+          "sector_label": "Private Banks",
+          "sector_bucket": "Private Banks",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Pharmaceuticals",
-            "candidates_total": 69,
-            "passed_filters": 30,
+            "sector": "Private Banks",
+            "candidates_total": 17,
+            "passed_filters": 13,
             "excluded_conglomerates": [],
             "stocks": [
               {
-                "ticker": "VIYASH",
-                "name": "Viyash Scientific Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 72,
-                "composite_score": 56,
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 51.5,
+                "upside_pct": 69.1,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "IOLCP",
-                "name": "IOL Chemicals and Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.7,
-                "composite_score": 51.5,
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.4,
+                "composite_score": 56.6,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 40.4,
+                "upside_pct": 53.2,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "CONCORDBIO",
-                "name": "Concord Biotech Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 58,
-                "composite_score": 46.3,
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 50.3,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.1,
-                "verdict": "STRONG"
-              },
-              {
-                "ticker": "SENORES",
-                "name": "Senores Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 66.3,
-                "composite_score": 45.3,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.6,
+                "upside_pct": 57.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "PGHL",
-                "name": "Procter & Gamble Health Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 69.3,
-                "composite_score": 43.7,
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 66.1,
+                "composite_score": 46.4,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 27.1,
+                "upside_pct": 37.7,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 61.1,
+                "composite_score": 43.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 65.5,
                 "verdict": "TOP_PICK"
               }
             ]
@@ -403,18 +438,28 @@
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
           "expected_return_pct": null,
-          "template_delta": -1,
+          "template_delta": -3,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
         },
         {
           "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Capital Goods",
+          "sector_bucket": "Capital Goods",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -425,17 +470,35 @@
       "reasoning": {
         "modulator_applied": 1,
         "base_probability": 0.15,
-        "analog_pool_regime": "CURRENCY_WEAKNESS (severity +1)",
+        "analog_pool_regime": "RATE_HIKE (severity +1)",
         "analog_warnings": [
-          "n_analogs=0 < 3 — INDETERMINATE; do not act on these sector ranges",
-          "only 0/15 sectors had data — partial analog"
+          "no sector-index data found for any analog date — run scripts/refresh-sector-indices.mjs --backfill-months=24"
         ],
-        "analogs": []
+        "analogs": [
+          {
+            "date": "2022-05-04",
+            "label": "RBI surprise repo rate hike",
+            "severity": 3,
+            "source": "manual-seed"
+          },
+          {
+            "date": "2026-06-05",
+            "label": "Rate Hike",
+            "severity": 3,
+            "source": "heuristic"
+          },
+          {
+            "date": "2026-06-06",
+            "label": "Rate Hike",
+            "severity": 3,
+            "source": "heuristic"
+          }
+        ]
       }
     },
     {
       "key": "de_escalate",
-      "label": "CURRENCY_WEAKNESS de-escalates → CALM",
+      "label": "RATE_HIKE de-escalates → CALM",
       "probability": 0.2,
       "duration_days": 21,
       "n_analogs": 9,
@@ -485,7 +548,7 @@
     },
     {
       "key": "new_shock",
-      "label": "New unrelated shock supersedes CURRENCY_WEAKNESS",
+      "label": "New unrelated shock supersedes RATE_HIKE",
       "probability": 0.1,
       "duration_days": 7,
       "n_analogs": 0,
@@ -493,135 +556,135 @@
       "beneficiaries": [
         {
           "sector_index_key": null,
-          "sector_label": "Software",
-          "sector_bucket": "Software",
+          "sector_label": "PSU Banks",
+          "sector_bucket": "PSU Banks",
           "expected_return_pct": null,
           "template_delta": 2,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Software",
-            "candidates_total": 95,
-            "passed_filters": 26,
+            "sector": "PSU Banks",
+            "candidates_total": 17,
+            "passed_filters": 13,
             "excluded_conglomerates": [],
             "stocks": [
               {
-                "ticker": "INTELLECT",
-                "name": "Intellect Design Arena Limited",
-                "sector": "Software",
-                "v4_score_100": 59.8,
-                "composite_score": 52.2,
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 56.1,
+                "upside_pct": 69.1,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "ESDS",
-                "name": "ESDS Software Solution Limited",
-                "sector": "Software",
-                "v4_score_100": 63,
-                "composite_score": 50.7,
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.4,
+                "composite_score": 56.6,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 52.3,
+                "upside_pct": 53.2,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "RATEGAIN",
-                "name": "RateGain Travel Technologies Limited",
-                "sector": "Software",
-                "v4_score_100": 65.3,
-                "composite_score": 49.7,
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 50.3,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 110.2,
+                "upside_pct": 57.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "AURIONPRO",
-                "name": "Aurionpro Solutions Limited",
-                "sector": "Software",
-                "v4_score_100": 59.8,
-                "composite_score": 48.4,
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 66.1,
+                "composite_score": 46.4,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 63,
+                "upside_pct": 37.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "ZAGGLE",
-                "name": "Zaggle Prepaid Ocean Services Limited",
-                "sector": "Software",
-                "v4_score_100": 58.4,
-                "composite_score": 48.3,
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 61.1,
+                "composite_score": 43.5,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 129.8,
-                "verdict": "STRONG"
+                "upside_pct": 65.5,
+                "verdict": "TOP_PICK"
               }
             ]
           }
         },
         {
           "sector_index_key": null,
-          "sector_label": "Pharmaceuticals",
-          "sector_bucket": "Pharmaceuticals",
+          "sector_label": "Private Banks",
+          "sector_bucket": "Private Banks",
           "expected_return_pct": null,
           "template_delta": 1,
           "n_analogs": 0,
           "source": "template",
           "direction": "BENEFICIARY",
           "stock_candidates": {
-            "sector": "Pharmaceuticals",
-            "candidates_total": 69,
-            "passed_filters": 30,
+            "sector": "Private Banks",
+            "candidates_total": 17,
+            "passed_filters": 13,
             "excluded_conglomerates": [],
             "stocks": [
               {
-                "ticker": "VIYASH",
-                "name": "Viyash Scientific Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 72,
-                "composite_score": 56,
+                "ticker": "SURYODAY",
+                "name": "Suryoday Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 69.7,
+                "composite_score": 57.2,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 51.5,
+                "upside_pct": 69.1,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "IOLCP",
-                "name": "IOL Chemicals and Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 73.7,
-                "composite_score": 51.5,
+                "ticker": "CAPITALSFB",
+                "name": "Capital Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 71.4,
+                "composite_score": 56.6,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 40.4,
+                "upside_pct": 53.2,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "CONCORDBIO",
-                "name": "Concord Biotech Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 58,
-                "composite_score": 46.3,
+                "ticker": "UJJIVANSFB",
+                "name": "Ujjivan Small Finance Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 68.2,
+                "composite_score": 50.3,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.1,
-                "verdict": "STRONG"
-              },
-              {
-                "ticker": "SENORES",
-                "name": "Senores Pharmaceuticals Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 66.3,
-                "composite_score": 45.3,
-                "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 36.6,
+                "upside_pct": 57.7,
                 "verdict": "TOP_PICK"
               },
               {
-                "ticker": "PGHL",
-                "name": "Procter & Gamble Health Limited",
-                "sector": "Pharmaceuticals & Biotech",
-                "v4_score_100": 69.3,
-                "composite_score": 43.7,
+                "ticker": "CSBBANK",
+                "name": "CSB Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 66.1,
+                "composite_score": 46.4,
                 "valuation_band": "DEEP_DISCOUNT",
-                "upside_pct": 27.1,
+                "upside_pct": 37.7,
+                "verdict": "TOP_PICK"
+              },
+              {
+                "ticker": "J&KBANK",
+                "name": "Jammu and Kashmir Bank Limited",
+                "sector": "Banks",
+                "v4_score_100": 61.1,
+                "composite_score": 43.5,
+                "valuation_band": "DEEP_DISCOUNT",
+                "upside_pct": 65.5,
                 "verdict": "TOP_PICK"
               }
             ]
@@ -631,18 +694,28 @@
       "losers": [
         {
           "sector_index_key": null,
-          "sector_label": "Energy",
-          "sector_bucket": "Energy",
+          "sector_label": "Real Estate",
+          "sector_bucket": "Real Estate",
           "expected_return_pct": null,
-          "template_delta": -1,
+          "template_delta": -3,
           "n_analogs": 0,
           "source": "template",
           "direction": "HIT"
         },
         {
           "sector_index_key": null,
-          "sector_label": "Consumer Staples",
-          "sector_bucket": "Consumer Staples",
+          "sector_label": "Automobiles",
+          "sector_bucket": "Automobiles",
+          "expected_return_pct": null,
+          "template_delta": -2,
+          "n_analogs": 0,
+          "source": "template",
+          "direction": "HIT"
+        },
+        {
+          "sector_index_key": null,
+          "sector_label": "Capital Goods",
+          "sector_bucket": "Capital Goods",
           "expected_return_pct": null,
           "template_delta": -1,
           "n_analogs": 0,
@@ -661,13 +734,12 @@
   ],
   "caveats": [
     "Position-sizing cap: max 10% of portfolio per thesis — multi-thesis diversification mandatory.",
-    "INDETERMINATE branches (n<3 analogs): continue, escalate — sector projections suppressed for these branches.",
     "Analog backtester is heuristic-seeded (~12 events); recommendations require user judgement, not auto-trading."
   ],
   "indeterminate": false,
   "audit": {
     "thesis_schema": "macro-thesis-v1",
-    "regime_generated_at": "2026-12-28T16:30:33.675Z",
+    "regime_generated_at": "2026-12-29T16:30:28.252Z",
     "regime_classifier": "groq",
     "scenario_engine_version": "scenario-prob-v1"
   }

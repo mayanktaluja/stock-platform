@@ -1,87 +1,87 @@
 {
   "schema_version": "earnings-watch-stats-v4",
-  "built_at": "2026-12-29T09:31:47.268Z",
-  "today_iso": "2026-12-29",
+  "built_at": "2026-12-30T00:26:09.109Z",
+  "today_iso": "2026-12-30",
   "window_days": 60,
-  "upstream_event_count": 78,
-  "upstream_fetched_at": "2026-12-29T04:34:29.421Z",
-  "event_count": 66,
+  "upstream_event_count": 96,
+  "upstream_fetched_at": "2026-12-29T19:00:38.182Z",
+  "event_count": 83,
   "recent_results_count": 10,
   "past_window_days": 14,
   "bucket_by_days": {
-    "d0": 0,
-    "d1to3": 5,
+    "d0": 3,
+    "d1to3": 4,
     "d4to7": 0,
-    "d8to14": 7,
-    "d15to30": 36,
-    "d31to60": 18
+    "d8to14": 13,
+    "d15to30": 46,
+    "d31to60": 17
   },
   "signals": {
     "by_data_quality": {
-      "HIGH": 61,
+      "HIGH": 76,
       "MEDIUM": 0,
-      "LOW": 5
+      "LOW": 7
     },
     "by_pre_runup": {
       "spike": 5,
-      "smooth": 13,
-      "lagging": 15,
-      "neutral": 33
+      "smooth": 18,
+      "lagging": 22,
+      "neutral": 38
     },
     "sector_count": 13,
     "top_sectors": [
       {
-        "sector": "Materials",
-        "count": 10
+        "sector": "Diversified Financials",
+        "count": 15
       },
       {
-        "sector": "Diversified Financials",
-        "count": 9
+        "sector": "Materials",
+        "count": 13
       },
       {
         "sector": "Software",
-        "count": 8
+        "count": 9
       },
       {
         "sector": "Automobiles",
         "count": 7
       },
       {
-        "sector": "Capital Goods",
-        "count": 5
+        "sector": "Banks",
+        "count": 6
       }
     ]
   },
   "predictions": {
     "by_verdict": {
-      "BEAT": 8,
-      "INLINE": 45,
-      "MISS": 8,
-      "INSUFFICIENT_DATA": 5
+      "BEAT": 14,
+      "INLINE": 52,
+      "MISS": 10,
+      "INSUFFICIENT_DATA": 7
     },
-    "avg_confidence_pct": 55,
+    "avg_confidence_pct": 54,
     "confidence_cap_pct": 65,
     "predictor_version": "earnings-predict-v3-2026-05"
   },
   "playbooks": {
-    "tradable_count": 61,
+    "tradable_count": 76,
     "by_highlighted_branch": {
-      "RAISE": 28,
-      "MAINTAIN": 28,
+      "RAISE": 40,
+      "MAINTAIN": 31,
       "CUT": 5,
-      "none": 5
+      "none": 7
     },
     "playbook_version": "earnings-playbook-v1-2026-05"
   },
   "llm_stats": {
-    "total": 66,
-    "classified": 61,
-    "cache_hits": 4,
-    "llm_calls": 5,
-    "heuristic": 19,
+    "total": 83,
+    "classified": 76,
+    "cache_hits": 3,
+    "llm_calls": 7,
+    "heuristic": 24,
     "heuristic_cache_invalidations": 0,
     "cross_floor_invalidations": 0,
-    "below_v3_floor": 19,
+    "below_v3_floor": 24,
     "composite_floor": 47,
     "llm_available": true,
     "skip_llm": false
